@@ -1,3 +1,4 @@
+import { monterInterface } from './interface/interface';
 import Phaser from 'phaser';
 
 class SceneVide extends Phaser.Scene {
@@ -16,3 +17,5 @@ new Phaser.Game({
   scale: { mode: Phaser.Scale.FIT, autoCenter: Phaser.Scale.CENTER_BOTH },
   scene: [SceneVide],
 });
+
+monterInterface(document.body);
