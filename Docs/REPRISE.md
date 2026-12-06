@@ -78,3 +78,8 @@ Copie de travail git (worktree ou clone) : `node_modules` n'est pas dans git. Re
 - **Adresse électronique dans les commits** : la config globale de git porte l'adresse personnelle ; le dépôt a sa propre
   adresse noreply. Vérifier `git log --format=%ae` avant tout push.
 - **Un site qui bloque les robots ne se contourne pas** : on le note et on demande un clic au propriétaire.
+
+## Livraison (J0-I)
+- `npm run livrer:preprod` : `npm run auto`, construction avec `--base=/lumis/preprod/`, version `0.1.N` (N monte, stockée dans `outils/livraison/version.json`, écrite dans `dist/version.json` et la balise `lumis-version`), publication sur la branche `gh-pages` (jamais de force). Adresse : https://vialou07.github.io/lumis/preprod/
+- `npm run livrer:prod -- --grille-verte` : même chose à la racine https://vialou07.github.io/lumis/ ; refuse sans le drapeau. Seulement sur ordre. Non essayé.
+- Pièges : après livraison, commiter `outils/livraison/version.json` et ajouter la ligne dans `Docs/LIVRAISONS.md` ; le CDN met quelques secondes à servir ; le garde-fou refuse tout envoi si l'historique contient une autre adresse que la noreply ou si une donnée personnelle est dans git.
