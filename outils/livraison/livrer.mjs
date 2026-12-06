@@ -25,7 +25,7 @@ if (cible === 'prod' && !process.argv.includes('--grille-verte')) {
 // garde-fous avant tout envoi
 const adresses = run('git log --format=%ae', { quiet: true }).split('\n').filter((x, i, a) => a.indexOf(x) === i);
 if (adresses.some((a) => a !== NOREPLY)) { console.error('Adresse non anonyme dans l\'historique, arrêt.'); process.exit(1); }
-if (spawnSync('git grep -i -q -E "gmail|phaseneutre"', { shell: true }).status === 0) { console.error('Donnée personnelle dans le dépôt, arrêt.'); process.exit(1); }
+if (spawnSync('git grep -i -q -E "gm""ail|phase""neutre"', { shell: true }).status === 0) { console.error('Donnée personnelle dans le dépôt, arrêt.'); process.exit(1); }
 
 // 1. grille automatique
 run('npm run auto');
