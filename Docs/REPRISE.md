@@ -18,9 +18,11 @@ Mis à jour le 2026-12-06 (session 1, vague 0.2 en cours). À tenir à jour à c
 - Extrait officiel Ninja Adventure récupéré depuis GitHub (`ressources/_depot/ninja-adventure-github`, 5 tuiles, 5 persos, 4 musiques) ;
   pack complet toujours derrière itch.io.
 - Fait aussi : J0-F2 (carte sous-bois de nuit avec tuiles Kenney, marche animée), J0-H2 (4 musiques Ninja dans l'écoute).
-- **Le propriétaire a rejeté le pixel art 16 px** (« Pokémon Rouge, on est en 2026 »). En cours : six propositions de style
-  générées en local (SDXL sur la carte graphique, venv `Desktop/Code/_ia_locale`, hors dépôt), copie `.claude/worktrees/styles`.
-  Le moteur (carte en texte, marche, nuit, collisions) reste valable quel que soit le style.
+- **Le propriétaire a rejeté le pixel art 16 px** (« Pokémon Rouge, on est en 2026 »). Six propositions de style en ligne
+  (préproduction 0.1.3, `/styles/`), générées en local avec SDXL (venv et cache 6,5 Go dans `Desktop/Code/_ia_locale`, hors dépôt).
+  **On attend son choix de style** et ses choix de musique (`/ecoute/index.html`). Le moteur (carte texte, marche, nuit) reste valable.
+- Limite connue : SDXL ne garde pas un même personnage d'une image à l'autre. Le style retenu demandera une chaîne de production
+  cohérente (fiche de style, modèle ou LoRA, retouche) : c'est le premier lot après son choix.
 
 ## Prochaine action
 
