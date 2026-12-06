@@ -21,7 +21,7 @@ function carte(sit, c, cartes) {
   const maj = () => { const g = choix[sit.id] === c.id; d.classList.toggle('garde', g); b.classList.toggle('garde', g); b.textContent = g ? 'gardee' : 'je garde'; };
   b.onclick = () => { if (choix[sit.id] === c.id) delete choix[sit.id]; else choix[sit.id] = c.id; cartes.forEach((f) => f()); exporter(); };
   cartes.push(maj);
-  d.append(tete, audio(`pistes/${c.id}`), el('div', 'info', `${c.id} - ${c.origine === 'kenney' ? 'pack Kenney (CC0)' : 'composition originale'}`), b);
+  d.append(tete, audio(`pistes/${c.id}`), el('div', 'info', `${c.id} - ${{ kenney: 'pack Kenney (CC0)', ninja: 'composée (Ninja Adventure)' }[c.origine] || 'composition originale'}`), b);
   maj(); return d;
 }
 fetch('pistes/liste.json').then((r) => r.json()).then((liste) => {

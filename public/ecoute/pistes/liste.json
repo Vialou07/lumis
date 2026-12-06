@@ -20,9 +20,9 @@
      "origine": "synthese",
      "formats": {
       "m4a": {
-       "octets": 308590,
-       "decalageMs": 10,
-       "dureeS": 25.263,
+       "octets": 205391,
+       "decalageMs": 37,
+       "dureeS": 25.31,
        "rmsDb": -19
       },
       "mp3": {
@@ -48,9 +48,9 @@
      "origine": "synthese",
      "formats": {
       "m4a": {
-       "octets": 266715,
-       "decalageMs": 10,
-       "dureeS": 21.827,
+       "octets": 177728,
+       "decalageMs": 42,
+       "dureeS": 21.873,
        "rmsDb": -19
       },
       "mp3": {
@@ -76,9 +76,9 @@
      "origine": "synthese",
      "formats": {
       "m4a": {
-       "octets": 335176,
-       "decalageMs": 10,
-       "dureeS": 27.446,
+       "octets": 223094,
+       "decalageMs": 38,
+       "dureeS": 27.492,
        "rmsDb": -19
       },
       "mp3": {
@@ -86,6 +86,34 @@
        "decalageMs": 12,
        "dureeS": 27.429,
        "rmsDb": -19
+      }
+     }
+    },
+    {
+     "id": "titre_d",
+     "situation": "titre",
+     "titre": "Reve (Ninja Adventure)",
+     "bpm": 70,
+     "boucle": true,
+     "dureeS": 96,
+     "rmsDb": -18.9,
+     "picDb": -0.5,
+     "raccord": 4.16,
+     "silenceMaxS": 0,
+     "couche": false,
+     "origine": "ninja",
+     "formats": {
+      "m4a": {
+       "octets": 777679,
+       "decalageMs": 43,
+       "dureeS": 96.084,
+       "rmsDb": -18.9
+      },
+      "mp3": {
+       "octets": 1150080,
+       "decalageMs": 12,
+       "dureeS": 95.933,
+       "rmsDb": -18.9
       }
      }
     }
@@ -110,9 +138,9 @@
      "origine": "synthese",
      "formats": {
       "m4a": {
-       "octets": 209951,
-       "decalageMs": 10,
-       "dureeS": 17.16,
+       "octets": 140029,
+       "decalageMs": 43,
+       "dureeS": 17.229,
        "rmsDb": -19
       },
       "mp3": {
@@ -138,9 +166,9 @@
      "origine": "synthese",
      "formats": {
       "m4a": {
-       "octets": 234737,
-       "decalageMs": 10,
-       "dureeS": 19.203,
+       "octets": 156552,
+       "decalageMs": 37,
+       "dureeS": 19.273,
        "rmsDb": -19
       },
       "mp3": {
@@ -166,9 +194,9 @@
      "origine": "synthese",
      "formats": {
       "m4a": {
-       "octets": 196091,
-       "decalageMs": 10,
-       "dureeS": 16.022,
+       "octets": 130703,
+       "decalageMs": 43,
+       "dureeS": 16.068,
        "rmsDb": -19
       },
       "mp3": {
@@ -176,6 +204,34 @@
        "decalageMs": 12,
        "dureeS": 16.001,
        "rmsDb": -19
+      }
+     }
+    },
+    {
+     "id": "village_d",
+     "situation": "village",
+     "titre": "Village perdu (Ninja Adventure)",
+     "bpm": 176,
+     "boucle": true,
+     "dureeS": 36,
+     "rmsDb": -18.9,
+     "picDb": -4,
+     "raccord": 2.95,
+     "silenceMaxS": 0,
+     "couche": false,
+     "origine": "ninja",
+     "formats": {
+      "m4a": {
+       "octets": 292551,
+       "decalageMs": 42,
+       "dureeS": 36.084,
+       "rmsDb": -18.9
+      },
+      "mp3": {
+       "octets": 431119,
+       "decalageMs": 12,
+       "dureeS": 35.929,
+       "rmsDb": -18.9
       }
      }
     }
@@ -200,9 +256,9 @@
      "origine": "synthese",
      "formats": {
       "m4a": {
-       "octets": 189583,
-       "decalageMs": 10,
-       "dureeS": 15.488,
+       "octets": 126510,
+       "decalageMs": 37,
+       "dureeS": 15.557,
        "rmsDb": -19
       },
       "mp3": {
@@ -228,9 +284,9 @@
      "origine": "synthese",
      "formats": {
       "m4a": {
-       "octets": 178297,
-       "decalageMs": 11,
-       "dureeS": 14.559,
+       "octets": 119000,
+       "decalageMs": 42,
+       "dureeS": 14.629,
        "rmsDb": -19
       },
       "mp3": {
@@ -256,15 +312,43 @@
      "origine": "synthese",
      "formats": {
       "m4a": {
-       "octets": 202532,
-       "decalageMs": 10,
-       "dureeS": 16.556,
+       "octets": 135147,
+       "decalageMs": 38,
+       "dureeS": 16.625,
        "rmsDb": -19
       },
       "mp3": {
        "octets": 199499,
        "decalageMs": 10,
        "dureeS": 16.553,
+       "rmsDb": -19
+      }
+     }
+    },
+    {
+     "id": "route_d",
+     "situation": "route",
+     "titre": "Plaine (Ninja Adventure)",
+     "bpm": 60,
+     "boucle": true,
+     "dureeS": 40,
+     "rmsDb": -18.9,
+     "picDb": -2.7,
+     "raccord": 8.29,
+     "silenceMaxS": 0.22,
+     "couche": false,
+     "origine": "ninja",
+     "formats": {
+      "m4a": {
+       "octets": 324890,
+       "decalageMs": 37,
+       "dureeS": 40.078,
+       "rmsDb": -19
+      },
+      "mp3": {
+       "octets": 479008,
+       "decalageMs": 11,
+       "dureeS": 39.926,
        "rmsDb": -19
       }
      }
@@ -290,9 +374,9 @@
      "origine": "synthese",
      "formats": {
       "m4a": {
-       "octets": 150864,
-       "decalageMs": 10,
-       "dureeS": 12.307,
+       "octets": 100622,
+       "decalageMs": 35,
+       "dureeS": 12.353,
        "rmsDb": -19
       },
       "mp3": {
@@ -318,9 +402,9 @@
      "origine": "synthese",
      "formats": {
       "m4a": {
-       "octets": 140537,
-       "decalageMs": 10,
-       "dureeS": 11.447,
+       "octets": 94036,
+       "decalageMs": 42,
+       "dureeS": 11.517,
        "rmsDb": -19
       },
       "mp3": {
@@ -346,9 +430,9 @@
      "origine": "synthese",
      "formats": {
       "m4a": {
-       "octets": 157058,
-       "decalageMs": 10,
-       "dureeS": 12.817,
+       "octets": 104730,
+       "decalageMs": 37,
+       "dureeS": 12.864,
        "rmsDb": -19
       },
       "mp3": {
@@ -380,9 +464,9 @@
      "origine": "synthese",
      "formats": {
       "m4a": {
-       "octets": 168194,
-       "decalageMs": 10,
-       "dureeS": 13.723,
+       "octets": 112416,
+       "decalageMs": 37,
+       "dureeS": 13.793,
        "rmsDb": -19
       },
       "mp3": {
@@ -408,9 +492,9 @@
      "origine": "synthese",
      "formats": {
       "m4a": {
-       "octets": 178250,
-       "decalageMs": 10,
-       "dureeS": 14.559,
+       "octets": 119000,
+       "decalageMs": 37,
+       "dureeS": 14.629,
        "rmsDb": -19
       },
       "mp3": {
@@ -436,9 +520,9 @@
      "origine": "synthese",
      "formats": {
       "m4a": {
-       "octets": 159035,
-       "decalageMs": 10,
-       "dureeS": 12.98,
+       "octets": 106282,
+       "decalageMs": 37,
+       "dureeS": 13.05,
        "rmsDb": -19
       },
       "mp3": {
@@ -470,9 +554,9 @@
      "origine": "synthese",
      "formats": {
       "m4a": {
-       "octets": 106417,
-       "decalageMs": 10,
-       "dureeS": 8.684,
+       "octets": 71309,
+       "decalageMs": 33,
+       "dureeS": 8.731,
        "rmsDb": -19
       },
       "mp3": {
@@ -498,9 +582,9 @@
      "origine": "synthese",
      "formats": {
       "m4a": {
-       "octets": 115179,
-       "decalageMs": 9,
-       "dureeS": 9.404,
+       "octets": 77317,
+       "decalageMs": 33,
+       "dureeS": 9.474,
        "rmsDb": -19
       },
       "mp3": {
@@ -526,10 +610,10 @@
      "origine": "kenney",
      "formats": {
       "m4a": {
-       "octets": 22089,
-       "decalageMs": 10,
-       "dureeS": 1.741,
-       "rmsDb": -19
+       "octets": 15357,
+       "decalageMs": 34,
+       "dureeS": 1.811,
+       "rmsDb": -19.2
       },
       "mp3": {
        "octets": 21715,
@@ -554,10 +638,10 @@
      "origine": "kenney",
      "formats": {
       "m4a": {
-       "octets": 13393,
-       "decalageMs": 11,
-       "dureeS": 1.022,
-       "rmsDb": -19
+       "octets": 9348,
+       "decalageMs": 36,
+       "dureeS": 1.068,
+       "rmsDb": -19.2
       },
       "mp3": {
        "octets": 13264,
@@ -588,9 +672,9 @@
      "origine": "synthese",
      "formats": {
       "m4a": {
-       "octets": 366209,
-       "decalageMs": 10,
-       "dureeS": 30,
+       "octets": 243694,
+       "decalageMs": 37,
+       "dureeS": 30.047,
        "rmsDb": -19
       },
       "mp3": {
@@ -616,9 +700,9 @@
      "origine": "synthese",
      "formats": {
       "m4a": {
-       "octets": 403900,
-       "decalageMs": 10,
-       "dureeS": 33.112,
+       "octets": 268832,
+       "decalageMs": 42,
+       "dureeS": 33.158,
        "rmsDb": -18.9
       },
       "mp3": {
@@ -644,15 +728,43 @@
      "origine": "synthese",
      "formats": {
       "m4a": {
-       "octets": 325764,
-       "decalageMs": 10,
-       "dureeS": 26.68,
+       "octets": 217028,
+       "decalageMs": 37,
+       "dureeS": 26.749,
        "rmsDb": -19
       },
       "mp3": {
        "octets": 320630,
        "decalageMs": 12,
        "dureeS": 26.668,
+       "rmsDb": -19
+      }
+     }
+    },
+    {
+     "id": "grotte_d",
+     "situation": "grotte",
+     "titre": "Marais (Ninja Adventure)",
+     "bpm": 60,
+     "boucle": true,
+     "dureeS": 60,
+     "rmsDb": -18.9,
+     "picDb": -2,
+     "raccord": 1.46,
+     "silenceMaxS": 0,
+     "couche": false,
+     "origine": "ninja",
+     "formats": {
+      "m4a": {
+       "octets": 486378,
+       "decalageMs": 43,
+       "dureeS": 60.047,
+       "rmsDb": -19
+      },
+      "mp3": {
+       "octets": 718453,
+       "decalageMs": 12,
+       "dureeS": 59.91,
        "rmsDb": -19
       }
      }
@@ -780,10 +892,10 @@
      "rmsDb": -24.2
     },
     "mp3": {
-     "octets": 2933,
+     "octets": 1682,
      "decalageMs": 10,
-     "dureeS": 0.115,
-     "rmsDb": -21.8
+     "dureeS": 0.063,
+     "rmsDb": -19.2
     }
    }
   },

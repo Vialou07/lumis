@@ -118,10 +118,10 @@
     "rmsDb": -24.2
    },
    "mp3": {
-    "octets": 2933,
+    "octets": 1682,
     "decalageMs": 10,
-    "dureeS": 0.115,
-    "rmsDb": -21.8
+    "dureeS": 0.063,
+    "rmsDb": -19.2
    }
   }
  },
