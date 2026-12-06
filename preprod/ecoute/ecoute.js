@@ -1,0 +1,45 @@
+// Page d'ecoute : se remplit depuis pistes/liste.json (candidates par situation + bruitages). Aucun paquet externe.
+const CLE = 'lumis.ecoute.choix';
+const choix = JSON.parse(localStorage.getItem(CLE) || '{}');
+const $ = (s) => document.querySelector(s);
+const el = (t, c, txt) => { const e = document.createElement(t); if (c) e.className = c; if (txt != null) e.textContent = txt; return e; };
+
+function exporter() {
+  const t = JSON.stringify(choix);
+  $('#texte').value = t; localStorage.setItem(CLE, t);
+}
+function audio(base) {
+  const a = el('audio'); a.controls = true; a.loop = true; a.preload = 'none';
+  for (const [f, type] of [['m4a', 'audio/mp4'], ['mp3', 'audio/mpeg']]) { const s = el('source'); s.src = `${base}.${f}`; s.type = type; a.append(s); }
+  a.addEventListener('play', () => document.querySelectorAll('audio').forEach((o) => { if (o !== a) o.pause(); }));
+  return a;
+}
+function carte(sit, c, cartes) {
+  const d = el('div', 'carte'); const tete = el('div', 'tete');
+  tete.append(el('span', 'nom', c.titre), el('span', 'info', `${c.bpm ? c.bpm + ' bpm, ' : ''}${c.dureeS} s, ${c.boucle ? 'boucle' : 'une fois'}`));
+  const b = el('button', 'gris', 'je garde');
+  const maj = () => { const g = choix[sit.id] === c.id; d.classList.toggle('garde', g); b.classList.toggle('garde', g); b.textContent = g ? 'gardee' : 'je garde'; };
+  b.onclick = () => { if (choix[sit.id] === c.id) delete choix[sit.id]; else choix[sit.id] = c.id; cartes.forEach((f) => f()); exporter(); };
+  cartes.push(maj);
+  d.append(tete, audio(`pistes/${c.id}`), el('div', 'info', `${c.id} - ${{ kenney: 'pack Kenney (CC0)', ninja: 'composée (Ninja Adventure)' }[c.origine] || 'composition originale'}`), b);
+  maj(); return d;
+}
+fetch('pistes/liste.json').then((r) => r.json()).then((liste) => {
+  const cont = $('#contenu'); cont.textContent = ''; const cartes = [];
+  for (const sit of liste.situations) {
+    cont.append(el('h2', '', sit.libelle));
+    if (!sit.candidates.length) cont.append(el('p', 'aide', 'Aucune candidate pour le moment.'));
+    sit.candidates.forEach((c) => cont.append(carte(sit, c, cartes)));
+  }
+  if (liste.effets?.length) {
+    cont.append(el('h2', '', 'Bruitages'), el('p', 'aide', 'Un bruitage par action : touche pour ecouter. Dis lesquels changer.'));
+    const ef = el('div', 'effets');
+    for (const e of liste.effets) { const b = el('button', 'gris', e.titre); b.onclick = () => { const a = new Audio(`pistes/effets/${e.id}.${new Audio().canPlayType('audio/mp4') ? 'm4a' : 'mp3'}`); a.play(); }; ef.append(b); }
+    cont.append(ef);
+  }
+  exporter();
+}).catch((e) => { $('#contenu').textContent = 'Liste introuvable : ' + e.message; });
+$('#copier').onclick = async () => {
+  const t = $('#texte'); t.select();
+  try { await navigator.clipboard.writeText(t.value); $('#etat').textContent = 'copie'; } catch { document.execCommand('copy'); $('#etat').textContent = 'copie (ou selectionne a la main)'; }
+};
