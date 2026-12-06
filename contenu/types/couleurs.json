@@ -1,0 +1,9 @@
+[
+  { "id": "rouge", "nom": "Rouge (braise)", "composantes": ["rouge"], "position": 0, "symbole": "flamme", "fort_contre": ["jaune", "vert"], "faible_contre": ["magenta", "bleu"] },
+  { "id": "jaune", "nom": "Jaune (aube)", "composantes": ["rouge", "vert"], "position": 1, "symbole": "etoile", "fort_contre": ["vert", "cyan"], "faible_contre": ["rouge", "magenta"] },
+  { "id": "vert", "nom": "Vert (sève)", "composantes": ["vert"], "position": 2, "symbole": "feuille", "fort_contre": ["cyan", "bleu"], "faible_contre": ["jaune", "rouge"] },
+  { "id": "cyan", "nom": "Cyan (source)", "composantes": ["vert", "bleu"], "position": 3, "symbole": "goutte", "fort_contre": ["bleu", "magenta"], "faible_contre": ["vert", "jaune"] },
+  { "id": "bleu", "nom": "Bleu (onde)", "composantes": ["bleu"], "position": 4, "symbole": "vague", "fort_contre": ["magenta", "rouge"], "faible_contre": ["cyan", "vert"] },
+  { "id": "magenta", "nom": "Magenta (crépuscule)", "composantes": ["rouge", "bleu"], "position": 5, "symbole": "croissant", "fort_contre": ["rouge", "jaune"], "faible_contre": ["bleu", "cyan"] },
+  { "id": "blanc", "nom": "Blanc (toute la lumière)", "composantes": ["rouge", "vert", "bleu"], "position": null, "symbole": "soleil", "fort_contre": [], "faible_contre": [] }
+]

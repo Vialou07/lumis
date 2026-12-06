@@ -1,0 +1,22 @@
+[
+  { "id": "etincelle", "nom": "Étincelle", "type": "rouge", "puissance": 40, "tempo": "vif" },
+  { "id": "gerbe_braise", "nom": "Gerbe de braise", "type": "rouge", "puissance": 55, "tempo": "standard" },
+  { "id": "brasier", "nom": "Brasier", "type": "rouge", "puissance": 75, "tempo": "lourd" },
+  { "id": "bourgeon", "nom": "Bourgeon", "type": "vert", "puissance": 40, "tempo": "vif" },
+  { "id": "fouet_lierre", "nom": "Fouet de lierre", "type": "vert", "puissance": 55, "tempo": "standard" },
+  { "id": "etreinte_ronces", "nom": "Étreinte de ronces", "type": "vert", "puissance": 75, "tempo": "lourd" },
+  { "id": "ricochet", "nom": "Ricochet", "type": "bleu", "puissance": 40, "tempo": "vif" },
+  { "id": "vague", "nom": "Vague", "type": "bleu", "puissance": 55, "tempo": "standard" },
+  { "id": "maree", "nom": "Marée", "type": "bleu", "puissance": 75, "tempo": "lourd" },
+  { "id": "eclat_dore", "nom": "Éclat doré", "type": "jaune", "puissance": 45, "tempo": "vif" },
+  { "id": "rayon_aube", "nom": "Rayon d'aube", "type": "jaune", "puissance": 60, "tempo": "standard" },
+  { "id": "soleil_levant", "nom": "Soleil levant", "type": "jaune", "puissance": 78, "tempo": "lourd" },
+  { "id": "brume_claire", "nom": "Brume claire", "type": "cyan", "puissance": 45, "tempo": "vif" },
+  { "id": "source_vive", "nom": "Source vive", "type": "cyan", "puissance": 60, "tempo": "standard" },
+  { "id": "cascade", "nom": "Cascade", "type": "cyan", "puissance": 78, "tempo": "lourd" },
+  { "id": "voile_pourpre", "nom": "Voile pourpre", "type": "magenta", "puissance": 45, "tempo": "vif" },
+  { "id": "crepuscule", "nom": "Crépuscule", "type": "magenta", "puissance": 60, "tempo": "standard" },
+  { "id": "eclipse", "nom": "Éclipse", "type": "magenta", "puissance": 78, "tempo": "lourd" },
+  { "id": "eblouissement", "nom": "Éblouissement", "type": "blanc", "puissance": 55, "tempo": "standard" },
+  { "id": "prisme", "nom": "Prisme", "type": "blanc", "puissance": 82, "tempo": "lourd" }
+]
