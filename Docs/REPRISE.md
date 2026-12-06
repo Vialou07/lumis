@@ -12,15 +12,17 @@ Mis à jour le 2026-12-06 (session 1, vague 0.2 en cours). À tenir à jour à c
 
 ## En cours (2026-12-06, session 1)
 
-- Fait et commité : J0-A, J0-B, J0-C, J0-F, J0-G, J0-I. Préproduction 0.1.2 en ligne et vue dans un vrai Chrome (titre, marche dans
-  le noir, dialogue, barre). Dépôt public : https://github.com/Vialou07/lumis. Commits en adresse noreply : ne jamais la changer.
-- Packs : les 4 Kenney sont dans `ressources/_depot/`. Ninja Adventure et Music Loop Bundle (itch.io) demandés au propriétaire.
-- En cours : J0-E (copie `.claude/worktrees/j0e`), J0-H (copie `.claude/worktrees/j0h`).
+- Fait et commité : J0-A à J0-I (sauf livraison de fin de jalon). Base graphique Kenney (planche vue, belle) ; personnages dessinés
+  par code ; audio : lecteur, 20 bruitages, 22 candidates GÉNÉRÉES par script (jamais écoutées), page `/ecoute/index.html`.
+- Propriétaire sur son téléphone (remote control), plus au PC. Il a trouvé les formes provisoires « moches, façon Minecraft ».
+- Extrait officiel Ninja Adventure récupéré depuis GitHub (`ressources/_depot/ninja-adventure-github`, 5 tuiles, 5 persos, 4 musiques) ;
+  pack complet toujours derrière itch.io.
+- En cours : J0-F2 (vraies images dans la carte, copie `j0m`), J0-H2 (4 musiques Ninja dans la page d'écoute, copie `j0h2`).
 
 ## Prochaine action
 
 1. À chaque compte rendu : `npm run auto` dans la copie, fusion dans main, `npm run auto` + `npm run build`, commit, cocher `PLAN.md`.
-2. J0-D dès que Ninja Adventure est dans `ressources/_depot/`.
+2. Après J0-F2 et J0-H2 : livraison préproduction, joueur critique sur la capture, puis lien au propriétaire.
 3. Fin du jalon 0 : `npm run livrer:preprod`, ligne dans `LIVRAISONS.md`, lien au propriétaire avec les quatre demandes de `PLAN.md`.
 
 ## Commandes
