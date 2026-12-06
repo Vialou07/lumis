@@ -1,0 +1,33 @@
+.lm { position: fixed; inset: 0; pointer-events: none; font: 18px/1.35 system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color: #fff8e8; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none; }
+.lm * { box-sizing: border-box; }
+.lm button { font: inherit; color: inherit; border: 2px solid #ffd479; background: #1d2338; min-height: 48px; min-width: 48px;
+  border-radius: 10px; padding: 0 14px; pointer-events: auto; touch-action: manipulation; cursor: pointer; }
+.lm button:active { background: #ffd479; color: #141a2a; }
+.lm [hidden] { display: none !important; }
+.lm-titre { position: absolute; inset: 0; pointer-events: auto; background: #0b0d14; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 24px; touch-action: manipulation; }
+.lm-titre h1 { margin: 0; font-size: 64px; letter-spacing: 4px; color: #ffd479; }
+.lm-titre p { margin: 0; font-size: 20px; }
+.lm-install { position: absolute; left: 16px; right: 16px; bottom: calc(24px + env(safe-area-inset-bottom)); display: flex;
+  flex-direction: column; gap: 10px; text-align: center; font-size: 16px; }
+.lm-objectif { position: absolute; top: env(safe-area-inset-top); left: 0; right: 0; padding: 8px 14px; background: #141a2add;
+  font-size: 16px; border-bottom: 1px solid #ffd47955; }
+.lm-objectif b { color: #ffd479; font-weight: 700; }
+.lm-barre { position: absolute; left: 0; right: 0; bottom: 0; display: flex; background: #141a2a; border-top: 2px solid #ffd479;
+  padding-bottom: env(safe-area-inset-bottom); pointer-events: auto; }
+.lm-barre button { flex: 1; min-height: 56px; border: 0; border-radius: 0; background: transparent; display: flex;
+  flex-direction: column; align-items: center; justify-content: center; padding: 0; font-size: 14px; }
+.lm-barre button span { font-size: 22px; line-height: 1; }
+.lm-barre button[aria-pressed=true] { background: #ffd479; color: #141a2a; }
+.lm-panneau { position: absolute; left: 0; right: 0; bottom: calc(56px + env(safe-area-inset-bottom)); height: 55%; background: #141a2a;
+  border-top: 2px solid #ffd479; padding: 16px; pointer-events: auto; display: flex; flex-direction: column; gap: 10px; }
+.lm-panneau h2 { margin: 0; font-size: 22px; color: #ffd479; }
+.lm-dialogue { position: absolute; left: 10px; right: 10px; bottom: calc(66px + env(safe-area-inset-bottom)); background: #141a2a;
+  border: 2px solid #ffd479; border-radius: 12px; padding: 12px; pointer-events: auto; display: flex; flex-direction: column; gap: 10px; }
+.lm-qui { font-weight: 700; color: #ffd479; min-height: 1.35em; }
+.lm-texte { min-height: 2.7em; font-size: 19px; }
+.lm-actions { display: flex; gap: 8px; justify-content: space-between; }
+.lm-actions .lm-suivant { flex: 1; }
+.lm-choix { display: flex; flex-direction: column; gap: 8px; }
+.lm-choix button { text-align: left; padding: 8px 14px; }
