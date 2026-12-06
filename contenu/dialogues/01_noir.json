@@ -1,0 +1,11 @@
+{ "id": "01_noir", "temps": "0:10",
+  "scenes": [
+    { "id": "reveil", "question": "Où suis-je, et qu'est-ce qui brille ?",
+      "lignes": [
+        { "qui": "narration", "texte": "Noir. Une seule lueur, dans ta main." },
+        { "qui": "narration", "texte": "Touche le sol pour avancer vers elle." } ] },
+    { "id": "voix", "question": "Qui m'appelle dans le noir ?",
+      "lignes": [
+        { "qui": "mirabelle", "texte": "Chhht ! Ici ! Suis ta lueur, elle sait où aller." },
+        { "qui": "mirabelle", "texte": "Moi je vois tout. Enfin, je vois toi. Un peu." } ] }
+  ] }

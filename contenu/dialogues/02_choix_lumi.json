@@ -1,0 +1,21 @@
+{ "id": "02_choix_lumi", "temps": "0:45",
+  "scenes": [
+    { "id": "trois_lueurs", "question": "Quel Lumi me suivra ?",
+      "lignes": [
+        { "qui": "mirabelle", "texte": "Trois Lumis ! Un rouge, un vert, un bleu. Choisis !" },
+        { "qui": "mirabelle", "texte": "Regarde comme chacun éclaire autrement le décor." } ],
+      "choix": [
+        { "texte": "Le rouge, chaud comme la braise", "va": "rouge", "donne": "{lumi_rouge}" },
+        { "texte": "Le vert, doux comme la sève", "va": "vert", "donne": "{lumi_vert}" },
+        { "texte": "Le bleu, frais comme l'onde", "va": "bleu", "donne": "{lumi_bleu}" } ] },
+    { "id": "rouge", "question": "Le choix est-il bon ?",
+      "lignes": [ { "qui": "mirabelle", "texte": "{lumi_rouge} ! Il brûle les ronces. Ça sert beaucoup." } ], "suite": "adieu" },
+    { "id": "vert", "question": "Le choix est-il bon ?",
+      "lignes": [ { "qui": "mirabelle", "texte": "{lumi_vert} ! Il fait pousser des ponts. Tout à fait." } ], "suite": "adieu" },
+    { "id": "bleu", "question": "Le choix est-il bon ?",
+      "lignes": [ { "qui": "mirabelle", "texte": "{lumi_bleu} ! Il remplit les bassins. Très pratique." } ], "suite": "adieu" },
+    { "id": "adieu", "question": "Et maintenant ?",
+      "lignes": [
+        { "qui": "mirabelle", "texte": "Va au village de Veillée. Vers la lueur lointaine !" },
+        { "qui": "mirabelle", "texte": "Je te suis. De loin. Très loin. Derrière." } ] }
+  ] }

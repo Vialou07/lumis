@@ -1,0 +1,9 @@
+{ "id": "q01_premiere_lueur", "titre": "La première lueur", "chapitre": 1,
+  "question": "Que murmure le fanal ?",
+  "etapes": [
+    { "id": "e1", "objectif": "Choisir un Lumi", "dialogue": "02_choix_lumi" },
+    { "id": "e2", "objectif": "Apprivoiser une créature sauvage", "dialogue": "03_apprivoise" },
+    { "id": "e3", "objectif": "Ouvrir la porte de ronces", "dialogue": "04_quinquet_porte" },
+    { "id": "e4", "objectif": "Rallumer le fanal", "dialogue": "05_bruyere_fanal" },
+    { "id": "e5", "objectif": "Gagner le village de Veillée", "dialogue": "06_village" } ],
+  "accroche": "Un vieillard à la lanterne éteinte sait pourquoi le fanal t'a nommé." }

@@ -1,0 +1,1 @@
+[{"id":"feu","nom":"Braise","fort_contre":["plante"]},{"id":"plante","nom":"Mousse","faible_contre":["feu"]}]

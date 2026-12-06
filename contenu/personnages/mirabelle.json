@@ -1,0 +1,7 @@
+{ "id": "mirabelle", "nom": "Mirabelle", "role": "enfant du village, guide du début, tableau des missions",
+  "silhouette": "petite, tresses hérissées, perchée sur tout ce qui dépasse, une écharpe orange trop longue",
+  "role_visible": "elle est toujours en hauteur (caisse, mur, branche) et agite le bras : un guide qui te voit venir",
+  "desir": "voir un Lumi blanc, une fois, et le raconter à tout le monde",
+  "defaut": "ment pour paraître importante, et se fait toujours prendre",
+  "facon_de_parler": "exclamations, superlatifs, « j'ai tout vu » avant d'avoir regardé",
+  "repliques": ["Chhht ! Moi je sais tout, mais là j'ai peur.", "Trois Lumis ! Prends le plus beau. Enfin, le tien.", "J'ai déjà battu dix dragons. Petits. Dans ma tête."] }

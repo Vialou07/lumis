@@ -1,0 +1,27 @@
+{
+  "name": "lumis-mobile",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "verif": "tsx outils/verif.ts",
+    "test": "vitest run",
+    "auto": "tsx outils/auto.ts",
+    "preparer": "node outils/preparer.mjs",
+    "capture": "node outils/capture.mjs"
+  },
+  "dependencies": {
+    "phaser": "^4.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "ajv": "^8.20.0",
+    "playwright": "1.65",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}

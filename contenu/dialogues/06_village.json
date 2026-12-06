@@ -1,0 +1,29 @@
+{ "id": "06_village", "temps": "6:00",
+  "scenes": [
+    { "id": "aubette_soin", "question": "Où puis-je soigner mon équipe ?",
+      "lignes": [
+        { "qui": "aubette", "texte": "Assieds-toi, mon petit chou. Tes Lumis sont tout pâles." },
+        { "qui": "aubette", "texte": "Une tisane ? Ce n'était pas une question." },
+        { "qui": "narration", "texte": "Ton équipe est soignée. Le soin est toujours gratuit ici." } ] },
+    { "id": "quinquet_boutique", "question": "Que puis-je acheter ?",
+      "lignes": [
+        { "qui": "quinquet", "texte": "Lampes, baies, filets. Tu m'en dois déjà trois." } ] },
+    { "id": "mirabelle_tableau", "question": "Que reste-t-il à faire ?",
+      "lignes": [
+        { "qui": "mirabelle", "texte": "Le tableau des missions ! J'en ai lu trois. Et demie." },
+        { "qui": "narration", "texte": "Nouvelle mission : le sous-bois de Mousse-Lente." } ] },
+    { "id": "enigme_detour", "question": "Pourquoi la nouvelle porte contredit-elle la première ?",
+      "lignes": [
+        { "qui": "narration", "texte": "Cette porte aime une autre couleur que celle d'avant." },
+        { "qui": "mirabelle", "texte": "Quoi ? Ça ne marche plus comme tout à l'heure ?" },
+        { "qui": "narration", "texte": "Astuce : change de soutien. Le meneur ne change pas." } ] },
+    { "id": "evolution", "question": "Mon Lumi peut-il changer ?",
+      "lignes": [
+        { "qui": "aubette", "texte": "Ton {lumi_depart} brille plus fort. Il va bientôt changer." },
+        { "qui": "narration", "texte": "{lumi_depart} approche de son évolution." } ] },
+    { "id": "question_ouverte", "question": "Pourquoi le fanal connaissait-il mon nom ?",
+      "lignes": [
+        { "qui": "cierge", "texte": "Allume, petit. Mais allume doucement. Une mèche ne se presse pas." },
+        { "qui": "cierge", "texte": "Qui t'a dit que la nuit volait quelque chose ?" },
+        { "qui": "narration", "texte": "Il disparaît. Sa lanterne est éteinte. Que sait-il ?" } ] }
+  ] }

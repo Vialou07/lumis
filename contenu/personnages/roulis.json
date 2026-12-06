@@ -1,0 +1,7 @@
+{ "id": "roulis", "nom": "Capitaine Roulis", "role": "passeur du gué (chapitre 3)",
+  "silhouette": "trapu comme un tonneau, ciré jaune trop grand, ancre rouillée dans le dos",
+  "role_visible": "ciré jaune et rame sur l'épaule : un passage se trouve toujours derrière lui",
+  "desir": "retraverser le marais pour revoir sa femme, restée sur l'autre rive",
+  "defaut": "pessimisme : il voit un naufrage dans chaque flaque",
+  "facon_de_parler": "lent, grincheux, vocabulaire de marin, blagues tristes qui font rire malgré lui",
+  "repliques": ["On passera. Ou pas. Mais on coulera ensemble.", "Ma barque tient. Mon moral, moins.", "Chaque ride sur l'eau me dit quelque chose. Rien de bon."] }

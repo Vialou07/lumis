@@ -1,0 +1,5 @@
+{ "$comment": "PROVISOIRE (J0-A). Références : type -> types ; attaques[] -> attaques.",
+  "type": "object", "required": ["id", "nom", "type", "attaques"],
+  "properties": { "id": {"type": "string", "pattern": "^[a-z0-9_]+$"}, "nom": {"type": "string", "minLength": 1},
+    "type": {"type": "string"}, "attaques": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "stats": {"type": "object", "additionalProperties": {"type": "number"}} } }

@@ -1,0 +1,7 @@
+{ "id": "quinquet", "nom": "Quinquet", "role": "marchand de lampes et de provisions",
+  "silhouette": "minuscule sous une hotte monstrueuse de lampes qui tintent à chaque pas",
+  "role_visible": "on l'entend avant de le voir : le tintement de la hotte, l'enseigne de lampe sur le chapeau",
+  "desir": "vendre une dernière lampe avant le retour du jour (il sait que l'aube lui coûterait sa clientèle)",
+  "defaut": "facture tout, même les conseils et les bonjours",
+  "facon_de_parler": "rapide, chiffres partout, finit chaque phrase par un prix",
+  "repliques": ["Bonjour ! Gratuit, pour cette fois. Enfin, deux pièces.", "Une lampe, ça rassure. Ça coûte, aussi.", "Tu m'en dois trois. Je compte pour toi."] }

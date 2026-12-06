@@ -1,0 +1,7 @@
+{ "id": "aubette", "nom": "Mère Aubette", "role": "soigneuse du village",
+  "silhouette": "ronde et large, immense fichu blanc à pompon jaune, une théière-lanterne fumante à la main",
+  "role_visible": "la théière fumante et la croix de tissu sur le tablier : on la reconnaît de loin, comme un soin",
+  "desir": "que personne ne quitte sa table le ventre ou le coeur vide",
+  "defaut": "ne laisse personne refuser une tisane, même en plein combat",
+  "facon_de_parler": "tendre, des diminutifs, des ordres déguisés en câlins",
+  "repliques": ["Assieds-toi, mon petit chou. Tes Lumis ont l'air tout pâles.", "Une tisane ? Ce n'était pas une question.", "Ça ne se soigne pas en courant, mon grand."] }

@@ -1,0 +1,7 @@
+{ "id": "bruyere", "nom": "Bruyère", "role": "rivale",
+  "silhouette": "longue et sèche, cape gris-rouge à capuche rabattue, lunettes de forgeron relevées sur le front",
+  "role_visible": "la capuche et le pas pressé : elle traverse la scène sans jamais s'arrêter, sauf pour toi",
+  "desir": "protéger son Lumi {lumi_rivale}, qui fond à la lumière vive, sans que personne le sache",
+  "defaut": "orgueil : elle ne demande jamais d'aide, même noyée",
+  "facon_de_parler": "sec, ironique, phrases courtes, tutoie sans y penser, ne finit jamais ses aveux",
+  "repliques": ["Encore toi. Tu as une étincelle, pas un plan.", "Ce fanal reste éteint. Demande-moi pas pourquoi.", "Je n'ai pas peur du noir. J'ai peur de... laisse."] }

@@ -10,6 +10,13 @@ Mis à jour le 2026-12-06 (préparation du dossier). À tenir à jour à chaque 
   (`CRITIQUE_2026-12-06.md`). Elle sert de réserve d'idées et de leçons, pas de base de code.
 - Quatre recherches ont été faites le 2026-12-06 (`recherche/`). Elles ont des trous, signalés « non vérifié » dans chaque fichier.
 
+## En cours (2026-12-06, session 1)
+
+- Accords du propriétaire donnés : paquets npm, téléchargement des packs, dépôt GitHub public « lumis ».
+- Vague 0.1 lancée deux fois : la première coupée par un changement de compte Claude (fichiers partiels laissés, non commités),
+  relancée avec des agents neufs (J0-A, J0-B, J0-C). J0-D attend les packs dans `ressources/_depot/`.
+- Si la session s'arrête ici : `git status` montre le travail partiel ; relancer les lots dont le compte rendu n'est pas arrivé.
+
 ## Prochaine action
 
 1. Vérifier ce que le propriétaire a accordé dans son premier message (`PROPRIETAIRE.md`) : installation des paquets npm,
@@ -21,7 +28,19 @@ Mis à jour le 2026-12-06 (préparation du dossier). À tenir à jour à chaque 
 
 ## Commandes
 
-Aucune n'existe encore : elles sont définies dans `TECHNIQUE.md` et créées par le lot J0-A. Les recopier ici dès qu'elles marchent.
+| Commande | Effet |
+|---|---|
+| `npm run dev` | le jeu en local (rechargement à chaud) |
+| `npm run build` | contrôle des types puis construction dans `dist/` |
+| `npm run verif` | étage 0 : contenu contre `contenu/_schemas/` + références ; `tsx outils/verif.ts <dossier>` pour un autre dossier |
+| `npm test` | étage 2 : Vitest (`tests/**/*.test.ts`) |
+| `npm run auto` | choisit verif / test / build d'après `git status` |
+| `npm run capture` | capture 390x844 du jeu construit (`tests/capture.png`) ; lance et arrête seul le serveur |
+| `npm run preparer` | copie de travail neuve : `npm ci` puis verif et test |
+
+Copie de travail git (worktree ou clone) : `node_modules` n'est pas dans git. Recette essayée sous Windows (7 s) :
+`npm run preparer` dans la copie. Pour la capture, les navigateurs Playwright sont installés une fois par machine
+(`npx playwright install chromium`). Les fichiers non commités n'existent pas dans un worktree : commiter avant de le créer.
 
 ## Ce qui n'est pas vérifié (à lever au jalon 0)
 
@@ -49,6 +68,7 @@ Aucune n'existe encore : elles sont définies dans `TECHNIQUE.md` et créées pa
 - **Une commande lourde qui n'aboutit pas : lire la mémoire avant de relancer** (voir `CLAUDE.md`, section machine).
 - **Un chemin Windows écrit dans une chaîne Python ou JavaScript** (`Tools\fenetre.ps1`) a été corrompu en caractères de contrôle
   dans la documentation. Écrire les chemins avec des barres obliques ou vérifier après écriture.
+- **Chemins Windows dans les expressions régulières** : un `/\/g` écrit par un agent est arrivé corrompu (`/\/g`) et a cassé `verif`. Utiliser `path.sep` et `split/join`, jamais d'antislash littéral.
 - **Un message de commit avec des guillemets doubles** passé à git depuis PowerShell 5 casse la commande : pas de guillemets doubles
   dans le message, ou `git commit -F fichier`.
 - **Un site qui bloque les robots ne se contourne pas** : on le note et on demande un clic au propriétaire.

@@ -21,3 +21,4 @@ ressources/_depot/
 # Fichiers de travail
 *.log
 Thumbs.db
+tests/*.png

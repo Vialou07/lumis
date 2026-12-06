@@ -1,0 +1,17 @@
+{ "id": "05_bruyere_fanal", "temps": "4:00",
+  "scenes": [
+    { "id": "rivale", "question": "Pourquoi cette inconnue me barre-t-elle la route ?",
+      "lignes": [
+        { "qui": "bruyere", "texte": "Encore toi. Tu as une étincelle, pas un plan." },
+        { "qui": "bruyere", "texte": "Ce fanal reste éteint. Demande-moi pas pourquoi." },
+        { "qui": "bruyere", "texte": "Un combat. Si tu gagnes, tu fais ce que tu veux." } ] },
+    { "id": "defaite_bruyere", "question": "Pourquoi cède-t-elle si vite ?",
+      "lignes": [
+        { "qui": "bruyere", "texte": "Joli mélange. {lumi_rivale}, viens. Ne regarde pas la lumière." },
+        { "qui": "bruyere", "texte": "Allume, alors. Mais ne dis pas que je ne t'ai pas prévenu." } ] },
+    { "id": "allumage", "question": "Que murmure le fanal ?",
+      "lignes": [
+        { "qui": "narration", "texte": "Le fanal s'allume. Les couleurs reviennent. La musique grandit." },
+        { "qui": "narration", "texte": "Dans la flamme, une voix murmure : « {joueur}... »" },
+        { "qui": "bruyere", "texte": "Il... il connaît ton nom ? Ce n'est pas normal." } ] }
+  ] }

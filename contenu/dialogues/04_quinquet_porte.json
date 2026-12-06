@@ -1,0 +1,16 @@
+{ "id": "04_quinquet_porte", "temps": "2:30",
+  "scenes": [
+    { "id": "tintement", "question": "Qui tinte comme mille clochettes ?",
+      "lignes": [
+        { "qui": "quinquet", "texte": "Bonjour ! Gratuit, pour cette fois. Enfin, deux pièces." },
+        { "qui": "quinquet", "texte": "Quinquet, marchand de lampes. Une lampe, ça rassure." } ] },
+    { "id": "objectif", "question": "Où dois-je aller, et comment ?",
+      "lignes": [
+        { "qui": "quinquet", "texte": "Le village est derrière la porte de ronces. Cadeau !" },
+        { "qui": "quinquet", "texte": "Facture : un conseil, trois pièces. Je mets sur ton ardoise." },
+        { "qui": "narration", "texte": "Objectif : brûler les ronces avec la bonne couleur." } ] },
+    { "id": "porte", "question": "La couleur peut-elle ouvrir un passage ?",
+      "lignes": [
+        { "qui": "narration", "texte": "Les ronces craquent. Le chemin s'ouvre devant ta lueur." },
+        { "qui": "quinquet", "texte": "Tu vois ? La bonne couleur, et plus de ronces !" } ] }
+  ] }

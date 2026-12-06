@@ -1,0 +1,4 @@
+{ "$comment": "PROVISOIRE (J0-A). Référence : type -> types.",
+  "type": "object", "required": ["id", "nom", "type", "puissance"],
+  "properties": { "id": {"type": "string", "pattern": "^[a-z0-9_]+$"}, "nom": {"type": "string", "minLength": 1},
+    "type": {"type": "string"}, "puissance": {"type": "number", "minimum": 0}, "precision": {"type": "number", "minimum": 0, "maximum": 100} } }

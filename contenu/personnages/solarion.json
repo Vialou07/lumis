@@ -1,0 +1,7 @@
+{ "id": "solarion", "nom": "Solarion", "role": "dernier des gardiens, endormi",
+  "silhouette": "immense, enroulé sur lui-même comme une braise sous la cendre, une crinière d'or pâle qui respire",
+  "role_visible": "on ne le voit qu'en rêve : une chaleur, un halo, un seul oeil qui se plisse",
+  "desir": "que l'île se repose assez pour que la lumière redevienne douce",
+  "defaut": "têtu : il a décidé de dormir pour tous, sans demander à personne",
+  "facon_de_parler": "très peu de mots, jamais plus de six, comme un souffle ; ne dit jamais un nom en entier",
+  "repliques": ["Encore... un peu. Dormez.", "Petite étincelle. Pas si fort.", "L'aube... pas le midi."] }

@@ -1,0 +1,7 @@
+{ "id": "opaline", "nom": "Dame Opaline", "role": "cartographe et archiviste (chapitre 2)",
+  "silhouette": "grande et menue, tout en rubans de papier et en cartes enroulées, une loupe grosse comme un plat",
+  "role_visible": "des rouleaux sortent de partout, et elle regarde le monde à travers sa loupe",
+  "desir": "finir la carte de l'île, y compris ce que personne n'a vu",
+  "defaut": "distraite : perd tout, y compris ce qu'elle tient dans la main",
+  "facon_de_parler": "précise, hésitante, s'interrompt pour chercher un papier, parle de l'île comme d'une personne",
+  "repliques": ["La côte nord est... où est ma côte nord ?", "L'île respire plus lentement que l'an dernier. Notez.", "Cette carte est fausse. Elle me plaît, pourtant."] }

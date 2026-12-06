@@ -1,0 +1,7 @@
+{ "id": "cierge", "nom": "Maître Cierge", "role": "ancien veilleur, guide énigmatique",
+  "silhouette": "très grand et maigre, robe pâle, bonnet de cire qui coule lentement sur une oreille",
+  "role_visible": "le bonnet qui fond et la lanterne éteinte qu'il porte toujours : un vieux gardien sans lumière",
+  "desir": "être pardonné d'avoir aidé Solarion à s'endormir",
+  "defaut": "honte : il parle en devinettes pour ne rien avouer",
+  "facon_de_parler": "lent, images de cire et de mèche, finit souvent par une question",
+  "repliques": ["Allume, petit. Mais allume doucement. Une mèche ne se presse pas.", "La nuit ne vole rien. Qui t'a dit le contraire ?", "J'ai oublié ce que je sais. Sauf ce que je regrette."] }

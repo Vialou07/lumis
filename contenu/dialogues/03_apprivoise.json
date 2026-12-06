@@ -1,0 +1,13 @@
+{ "id": "03_apprivoise", "temps": "1:30",
+  "scenes": [
+    { "id": "sauvage", "question": "Que veut cette créature ?",
+      "lignes": [
+        { "qui": "narration", "texte": "{lumi_sauvage} se recroqueville. Il fixe ta lueur." },
+        { "qui": "mirabelle", "texte": "Ne le frappe pas ! Il s'enfuirait. Montre-lui sa couleur." } ] },
+    { "id": "indice", "question": "Quelle couleur lui renvoyer ?",
+      "lignes": [ { "qui": "narration", "texte": "Il se détend quand ta lumière change. Observe-le." } ] },
+    { "id": "reussi", "question": "L'ai-je compris ?",
+      "lignes": [
+        { "qui": "narration", "texte": "{lumi_sauvage} rejoint ton équipe. Sa lueur s'ajoute à la tienne." },
+        { "qui": "mirabelle", "texte": "Tu as vu ? Compris, pas battu. Tu es doué." } ] }
+  ] }

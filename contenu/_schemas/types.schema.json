@@ -1,0 +1,4 @@
+{ "$comment": "PROVISOIRE (J0-A) : à aligner avec le concepteur. Une entrée par objet ; un fichier = un objet ou un tableau d'objets.",
+  "type": "object", "required": ["id", "nom"],
+  "properties": { "id": {"type": "string", "pattern": "^[a-z0-9_]+$"}, "nom": {"type": "string", "minLength": 1},
+    "fort_contre": {"type": "array", "items": {"type": "string"}}, "faible_contre": {"type": "array", "items": {"type": "string"}} } }
