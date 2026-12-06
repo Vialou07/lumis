@@ -1,0 +1,144 @@
+{
+ "taille": 16,
+ "colonnes": 12,
+ "images_par_direction": [
+  "repos",
+  "pas_a",
+  "pas_b"
+ ],
+ "personnages": {
+  "joueur": {
+   "bas": [
+    0,
+    1,
+    2
+   ],
+   "haut": [
+    3,
+    4,
+    5
+   ],
+   "gauche": [
+    6,
+    7,
+    8
+   ],
+   "droite": [
+    9,
+    10,
+    11
+   ]
+  },
+  "mirabelle": {
+   "bas": [
+    12,
+    13,
+    14
+   ],
+   "haut": [
+    15,
+    16,
+    17
+   ],
+   "gauche": [
+    18,
+    19,
+    20
+   ],
+   "droite": [
+    21,
+    22,
+    23
+   ]
+  },
+  "bruyere": {
+   "bas": [
+    24,
+    25,
+    26
+   ],
+   "haut": [
+    27,
+    28,
+    29
+   ],
+   "gauche": [
+    30,
+    31,
+    32
+   ],
+   "droite": [
+    33,
+    34,
+    35
+   ]
+  },
+  "aubette": {
+   "bas": [
+    36,
+    37,
+    38
+   ],
+   "haut": [
+    39,
+    40,
+    41
+   ],
+   "gauche": [
+    42,
+    43,
+    44
+   ],
+   "droite": [
+    45,
+    46,
+    47
+   ]
+  },
+  "quinquet": {
+   "bas": [
+    48,
+    49,
+    50
+   ],
+   "haut": [
+    51,
+    52,
+    53
+   ],
+   "gauche": [
+    54,
+    55,
+    56
+   ],
+   "droite": [
+    57,
+    58,
+    59
+   ]
+  },
+  "cierge": {
+   "bas": [
+    60,
+    61,
+    62
+   ],
+   "haut": [
+    63,
+    64,
+    65
+   ],
+   "gauche": [
+    66,
+    67,
+    68
+   ],
+   "droite": [
+    69,
+    70,
+    71
+   ]
+  }
+ },
+ "note": "index = ligne*12 + colonne ; marche : repos,pas_a,repos,pas_b"
+}
