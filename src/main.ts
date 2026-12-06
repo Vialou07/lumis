@@ -1,5 +1,6 @@
 import { monterInterface } from './interface/interface';
 import Phaser from 'phaser';
+import { monterAudio } from './audio';
 import { SceneMonde, type ModeLumiere } from './monde/SceneMonde';
 
 // ?lum=lumieres : variante lumières Phaser (pour la mesure) ; par défaut le masque, voir Docs/decisions/J0-F.md.
@@ -19,3 +20,4 @@ const jeu = new Phaser.Game({
 jeu.scene.add('monde', SceneMonde, true, { mode });
 
 monterInterface(document.body);
+monterAudio();

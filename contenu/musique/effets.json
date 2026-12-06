@@ -1,0 +1,422 @@
+[
+ {
+  "id": "tap",
+  "titre": "Toucher un bouton",
+  "dureeS": 0.1,
+  "picDb": -6.6,
+  "origine": "synthese",
+  "formats": {
+   "m4a": {
+    "octets": 2587,
+    "decalageMs": 10,
+    "dureeS": 0.116,
+    "rmsDb": -32.9
+   },
+   "mp3": {
+    "octets": 2933,
+    "decalageMs": 12,
+    "dureeS": 0.1,
+    "rmsDb": -23.3
+   }
+  }
+ },
+ {
+  "id": "valider",
+  "titre": "Valider",
+  "dureeS": 0.23,
+  "picDb": -9.8,
+  "origine": "synthese",
+  "formats": {
+   "m4a": {
+    "octets": 4465,
+    "decalageMs": 10,
+    "dureeS": 0.232,
+    "rmsDb": -22
+   },
+   "mp3": {
+    "octets": 5018,
+    "decalageMs": 9,
+    "dureeS": 0.23,
+    "rmsDb": -20.7
+   }
+  }
+ },
+ {
+  "id": "retour",
+  "titre": "Retour",
+  "dureeS": 0.15,
+  "picDb": -6.3,
+  "origine": "synthese",
+  "formats": {
+   "m4a": {
+    "octets": 3338,
+    "decalageMs": 10,
+    "dureeS": 0.163,
+    "rmsDb": -26.8
+   },
+   "mp3": {
+    "octets": 3767,
+    "decalageMs": 12,
+    "dureeS": 0.15,
+    "rmsDb": -22
+   }
+  }
+ },
+ {
+  "id": "ouvrir",
+  "titre": "Ouvrir un menu",
+  "dureeS": 0.21,
+  "picDb": -6,
+  "origine": "synthese",
+  "formats": {
+   "m4a": {
+    "octets": 4465,
+    "decalageMs": 10,
+    "dureeS": 0.232,
+    "rmsDb": -24.6
+   },
+   "mp3": {
+    "octets": 4601,
+    "decalageMs": 12,
+    "dureeS": 0.21,
+    "rmsDb": -21.4
+   }
+  }
+ },
+ {
+  "id": "fermer",
+  "titre": "Fermer un menu",
+  "dureeS": 0.19,
+  "picDb": -6,
+  "origine": "synthese",
+  "formats": {
+   "m4a": {
+    "octets": 4089,
+    "decalageMs": 10,
+    "dureeS": 0.209,
+    "rmsDb": -25.1
+   },
+   "mp3": {
+    "octets": 4184,
+    "decalageMs": 12,
+    "dureeS": 0.19,
+    "rmsDb": -21.6
+   }
+  }
+ },
+ {
+  "id": "dialogue",
+  "titre": "Page de dialogue",
+  "dureeS": 0.11,
+  "picDb": -11.8,
+  "origine": "synthese",
+  "formats": {
+   "m4a": {
+    "octets": 2587,
+    "decalageMs": 10,
+    "dureeS": 0.116,
+    "rmsDb": -24.2
+   },
+   "mp3": {
+    "octets": 2933,
+    "decalageMs": 10,
+    "dureeS": 0.115,
+    "rmsDb": -21.8
+   }
+  }
+ },
+ {
+  "id": "erreur",
+  "titre": "Action refusee",
+  "dureeS": 0.28,
+  "picDb": -9.8,
+  "origine": "synthese",
+  "formats": {
+   "m4a": {
+    "octets": 5591,
+    "decalageMs": 10,
+    "dureeS": 0.302,
+    "rmsDb": -22.1
+   },
+   "mp3": {
+    "octets": 5852,
+    "decalageMs": 9,
+    "dureeS": 0.28,
+    "rmsDb": -20.6
+   }
+  }
+ },
+ {
+  "id": "soin",
+  "titre": "Soin",
+  "dureeS": 0.46,
+  "picDb": -6.8,
+  "origine": "synthese",
+  "formats": {
+   "m4a": {
+    "octets": 8220,
+    "decalageMs": 10,
+    "dureeS": 0.464,
+    "rmsDb": -20.9
+   },
+   "mp3": {
+    "octets": 8771,
+    "decalageMs": 12,
+    "dureeS": 0.46,
+    "rmsDb": -20.3
+   }
+  }
+ },
+ {
+  "id": "capture",
+  "titre": "Capture reussie",
+  "dureeS": 0.76,
+  "picDb": -9.6,
+  "origine": "synthese",
+  "formats": {
+   "m4a": {
+    "octets": 13102,
+    "decalageMs": 10,
+    "dureeS": 0.766,
+    "rmsDb": -20.4
+   },
+   "mp3": {
+    "octets": 13358,
+    "decalageMs": 9,
+    "dureeS": 0.76,
+    "rmsDb": -20
+   }
+  }
+ },
+ {
+  "id": "niveau",
+  "titre": "Niveau gagne",
+  "dureeS": 0.85,
+  "picDb": -9.4,
+  "origine": "synthese",
+  "formats": {
+   "m4a": {
+    "octets": 14604,
+    "decalageMs": 10,
+    "dureeS": 0.859,
+    "rmsDb": -20.3
+   },
+   "mp3": {
+    "octets": 15026,
+    "decalageMs": 9,
+    "dureeS": 0.85,
+    "rmsDb": -19.9
+   }
+  }
+ },
+ {
+  "id": "fanal",
+  "titre": "Fanal rallume",
+  "dureeS": 1.35,
+  "picDb": -5.6,
+  "origine": "synthese",
+  "formats": {
+   "m4a": {
+    "octets": 22865,
+    "decalageMs": 10,
+    "dureeS": 1.37,
+    "rmsDb": -18.9
+   },
+   "mp3": {
+    "octets": 22949,
+    "decalageMs": 12,
+    "dureeS": 1.35,
+    "rmsDb": -18.5
+   }
+  }
+ },
+ {
+  "id": "coup",
+  "titre": "Coup recu",
+  "dureeS": 0.22,
+  "picDb": -3.7,
+  "origine": "synthese",
+  "formats": {
+   "m4a": {
+    "octets": 4537,
+    "decalageMs": 10,
+    "dureeS": 0.232,
+    "rmsDb": -22.3
+   },
+   "mp3": {
+    "octets": 4601,
+    "decalageMs": 8,
+    "dureeS": 0.22,
+    "rmsDb": -20.3
+   }
+  }
+ },
+ {
+  "id": "pas",
+  "titre": "Pas",
+  "dureeS": 0.23,
+  "picDb": -2,
+  "origine": "kenney",
+  "formats": {
+   "m4a": {
+    "octets": 4546,
+    "decalageMs": 2,
+    "dureeS": 0.232,
+    "rmsDb": -23.9
+   },
+   "mp3": {
+    "octets": 5018,
+    "decalageMs": 11,
+    "dureeS": 0.226,
+    "rmsDb": -23.2
+   }
+  }
+ },
+ {
+  "id": "porte",
+  "titre": "Porte qui s ouvre",
+  "dureeS": 0.91,
+  "picDb": -2,
+  "origine": "kenney",
+  "formats": {
+   "m4a": {
+    "octets": 15820,
+    "decalageMs": 23,
+    "dureeS": 0.929,
+    "rmsDb": -23.2
+   },
+   "mp3": {
+    "octets": 15860,
+    "decalageMs": 12,
+    "dureeS": 0.912,
+    "rmsDb": -23.1
+   }
+  }
+ },
+ {
+  "id": "porte_fermee",
+  "titre": "Porte qui se ferme",
+  "dureeS": 0.65,
+  "picDb": -2.4,
+  "origine": "kenney",
+  "formats": {
+   "m4a": {
+    "octets": 11600,
+    "decalageMs": 8,
+    "dureeS": 0.673,
+    "rmsDb": -21.2
+   },
+   "mp3": {
+    "octets": 11690,
+    "decalageMs": 12,
+    "dureeS": 0.651,
+    "rmsDb": -21.2
+   }
+  }
+ },
+ {
+  "id": "livre",
+  "titre": "Ouvrir un livre",
+  "dureeS": 0.14,
+  "picDb": -3.1,
+  "origine": "kenney",
+  "formats": {
+   "m4a": {
+    "octets": 3338,
+    "decalageMs": 11,
+    "dureeS": 0.163,
+    "rmsDb": -24.4
+   },
+   "mp3": {
+    "octets": 3350,
+    "decalageMs": 12,
+    "dureeS": 0.141,
+    "rmsDb": -23.7
+   }
+  }
+ },
+ {
+  "id": "page",
+  "titre": "Tourner une page",
+  "dureeS": 0.4,
+  "picDb": -2,
+  "origine": "kenney",
+  "formats": {
+   "m4a": {
+    "octets": 7597,
+    "decalageMs": 16,
+    "dureeS": 0.418,
+    "rmsDb": -29.5
+   },
+   "mp3": {
+    "octets": 7520,
+    "decalageMs": 12,
+    "dureeS": 0.402,
+    "rmsDb": -29.5
+   }
+  }
+ },
+ {
+  "id": "objet",
+  "titre": "Objet ramasse",
+  "dureeS": 0.72,
+  "picDb": -2,
+  "origine": "kenney",
+  "formats": {
+   "m4a": {
+    "octets": 12726,
+    "decalageMs": 9,
+    "dureeS": 0.743,
+    "rmsDb": -31.2
+   },
+   "mp3": {
+    "octets": 12941,
+    "decalageMs": 11,
+    "dureeS": 0.723,
+    "rmsDb": -31.1
+   }
+  }
+ },
+ {
+  "id": "equiper",
+  "titre": "Equiper",
+  "dureeS": 0.69,
+  "picDb": -2,
+  "origine": "kenney",
+  "formats": {
+   "m4a": {
+    "octets": 12191,
+    "decalageMs": 0,
+    "dureeS": 0.697,
+    "rmsDb": -29.1
+   },
+   "mp3": {
+    "octets": 10856,
+    "decalageMs": 12,
+    "dureeS": 0.638,
+    "rmsDb": -28.7
+   }
+  }
+ },
+ {
+  "id": "taille",
+  "titre": "Coup tranchant",
+  "dureeS": 0.24,
+  "picDb": -2.3,
+  "origine": "kenney",
+  "formats": {
+   "m4a": {
+    "octets": 4840,
+    "decalageMs": 0,
+    "dureeS": 0.255,
+    "rmsDb": -21.7
+   },
+   "mp3": {
+    "octets": 5018,
+    "decalageMs": 12,
+    "dureeS": 0.236,
+    "rmsDb": -21.4
+   }
+  }
+ }
+]
