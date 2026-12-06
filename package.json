@@ -10,7 +10,9 @@
     "test": "vitest run",
     "auto": "tsx outils/auto.ts",
     "preparer": "node outils/preparer.mjs",
-    "capture": "node outils/capture.mjs"
+    "capture": "node outils/capture.mjs",
+    "livrer:preprod": "node outils/livraison/livrer.mjs preprod",
+    "livrer:prod": "node outils/livraison/livrer.mjs prod"
   },
   "dependencies": {
     "phaser": "^4.2.1"
