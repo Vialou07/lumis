@@ -8,6 +8,7 @@
   :root { color-scheme: dark; }
   body { margin: 0; font: 16px/1.4 system-ui, sans-serif; background: #0b0d14; color: #e8e8f0; padding: 12px 12px 120px; }
   h1 { font-size: 20px; margin: 4px 0 2px; } h2 { font-size: 17px; margin: 22px 0 6px; border-bottom: 1px solid #2a2e44; padding-bottom: 4px; }
+  h3.manche { font-size: 14px; color: #f2c14e; margin: 14px 0 2px; font-weight: 600; }
   p.aide { color: #9aa0bd; margin: 2px 0 8px; font-size: 14px; }
   .carte { background: #151826; border: 2px solid #232842; border-radius: 10px; padding: 10px; margin: 8px 0; }
   .carte.garde { border-color: #f2c14e; background: #1d1c14; }
@@ -23,7 +24,7 @@
 </head>
 <body>
 <h1>Page d ecoute</h1>
-<p class="aide">Pour chaque situation, ecoute les candidates (le morceau tourne en boucle), puis touche « je garde » sur celle que tu preferes. Le texte en bas se copie et se colle dans la discussion. Les volumes sont egalises : si une candidate te parait plus forte, dis-le.</p>
+<p class="aide">Pour chaque situation, ecoute les candidates (le morceau tourne en boucle), puis touche « je garde » sur celle que tu preferes. Le texte en bas se copie et se colle dans la discussion. Chaque situation a deux manches : la premiere (morceaux generes ou de packs) et la nouvelle (morceaux composes par des musiciens, auteur et licence indiques sur la carte). Les volumes sont egalises : si une candidate te parait plus forte, dis-le.</p>
 <div id="contenu">Chargement…</div>
 <div id="export"><button id="copier">Copier mes choix</button> <span id="etat" class="info"></span><textarea id="texte" readonly></textarea></div>
 <script src="ecoute.js"></script>

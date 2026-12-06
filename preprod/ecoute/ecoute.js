@@ -21,7 +21,7 @@ function carte(sit, c, cartes) {
   const maj = () => { const g = choix[sit.id] === c.id; d.classList.toggle('garde', g); b.classList.toggle('garde', g); b.textContent = g ? 'gardee' : 'je garde'; };
   b.onclick = () => { if (choix[sit.id] === c.id) delete choix[sit.id]; else choix[sit.id] = c.id; cartes.forEach((f) => f()); exporter(); };
   cartes.push(maj);
-  d.append(tete, audio(`pistes/${c.id}`), el('div', 'info', `${c.id} - ${{ kenney: 'pack Kenney (CC0)', ninja: 'composée (Ninja Adventure)' }[c.origine] || 'composition originale'}`), b);
+  d.append(tete, audio(`pistes/${c.id}`), el('div', 'info', `${c.id} - ${c.auteur ? `composée, ${c.auteur}, ${String(c.licence).split(' (')[0]}` : ({ kenney: 'pack Kenney (CC0)', ninja: 'composée (Ninja Adventure)' }[c.origine] || 'composition originale')}`), b);
   maj(); return d;
 }
 fetch('pistes/liste.json').then((r) => r.json()).then((liste) => {
@@ -29,7 +29,11 @@ fetch('pistes/liste.json').then((r) => r.json()).then((liste) => {
   for (const sit of liste.situations) {
     cont.append(el('h2', '', sit.libelle));
     if (!sit.candidates.length) cont.append(el('p', 'aide', 'Aucune candidate pour le moment.'));
-    sit.candidates.forEach((c) => cont.append(carte(sit, c, cartes)));
+    const manches = [[1, 'Première manche (générées par script, Kenney, Ninja Adventure)'], [2, 'Nouvelle manche : morceaux composés par des musiciens, licence libre']];
+    for (const [n, titre] of manches) {
+      const liste2 = sit.candidates.filter((c) => (c.manche || 1) === n); if (!liste2.length) continue;
+      cont.append(el('h3', 'manche', titre)); liste2.forEach((c) => cont.append(carte(sit, c, cartes)));
+    }
   }
   if (liste.effets?.length) {
     cont.append(el('h2', '', 'Bruitages'), el('p', 'aide', 'Un bruitage par action : touche pour ecouter. Dis lesquels changer.'));
