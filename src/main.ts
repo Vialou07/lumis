@@ -1,18 +1,18 @@
 import Phaser from 'phaser';
+import { SceneMonde, type ModeLumiere } from './monde/SceneMonde';
 
-class SceneVide extends Phaser.Scene {
-  constructor() { super('vide'); }
-  create() {
-    this.cameras.main.setBackgroundColor('#141a2a');
-  }
-}
+// ?lum=lumieres : variante lumières Phaser (pour la mesure) ; par défaut le masque, voir Docs/decisions/J0-F.md.
+const mode: ModeLumiere = new URLSearchParams(location.search).get('lum') === 'lumieres' ? 'lumieres' : 'masque';
 
-new Phaser.Game({
+const jeu = new Phaser.Game({
   type: Phaser.AUTO,
   parent: 'jeu',
   width: 390,
   height: 844,
-  backgroundColor: '#141a2a',
+  backgroundColor: '#05060a',
+  pixelArt: true,
+  roundPixels: true,
   scale: { mode: Phaser.Scale.FIT, autoCenter: Phaser.Scale.CENTER_BOTH },
-  scene: [SceneVide],
+  scene: [],
 });
+jeu.scene.add('monde', SceneMonde, true, { mode });
