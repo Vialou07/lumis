@@ -12,18 +12,16 @@ Mis à jour le 2026-12-06 (session 1, vague 0.2 en cours). À tenir à jour à c
 
 ## En cours (2026-12-06, session 1)
 
-- Accords du propriétaire donnés : paquets npm, téléchargement des packs, dépôt GitHub public « lumis ».
-- Fait et commité : J0-A, J0-C. Les commits utilisent l'adresse noreply GitHub (config locale du dépôt) : ne jamais la changer.
-- En cours : J0-B (conception, dossier principal), J0-F (copie `.claude/worktrees/j0f`, branche j0f), J0-G (copie `j0g`),
-  J0-I (dépôt public et préproduction, dossier principal).
-- J0-D attend les packs : itch.io et kenney.nl refusent le téléchargement par script, l'extension Chrome n'était pas connectée.
-  Demandé au propriétaire (fichiers à déposer dans `ressources/_depot/`).
+- Fait et commité : J0-A, J0-B, J0-C, J0-F, J0-G, J0-I. Préproduction 0.1.2 en ligne et vue dans un vrai Chrome (titre, marche dans
+  le noir, dialogue, barre). Dépôt public : https://github.com/Vialou07/lumis. Commits en adresse noreply : ne jamais la changer.
+- Packs : les 4 Kenney sont dans `ressources/_depot/`. Ninja Adventure et Music Loop Bundle (itch.io) demandés au propriétaire.
+- En cours : J0-E (copie `.claude/worktrees/j0e`), J0-H (copie `.claude/worktrees/j0h`).
 
 ## Prochaine action
 
-1. À chaque compte rendu : vérifier (`npm run auto`), fusionner la branche dans main (j0f puis j0g), commiter, cocher `PLAN.md`.
-2. Ensuite : J0-E (outils cartes, robot, frise) et J0-H (audio, page d'écoute) ; J0-D dès que les packs sont là.
-3. Fin du jalon 0 : nouvelle livraison en préproduction, lien au propriétaire avec les quatre demandes de `PLAN.md`.
+1. À chaque compte rendu : `npm run auto` dans la copie, fusion dans main, `npm run auto` + `npm run build`, commit, cocher `PLAN.md`.
+2. J0-D dès que Ninja Adventure est dans `ressources/_depot/`.
+3. Fin du jalon 0 : `npm run livrer:preprod`, ligne dans `LIVRAISONS.md`, lien au propriétaire avec les quatre demandes de `PLAN.md`.
 
 ## Commandes
 
@@ -77,6 +75,9 @@ Copie de travail git (worktree ou clone) : `node_modules` n'est pas dans git. Re
   `git worktree add -b <lot> .claude/worktrees/<lot>` et donner le chemin absolu dans le brief.
 - **Adresse électronique dans les commits** : la config globale de git porte l'adresse personnelle ; le dépôt a sa propre
   adresse noreply. Vérifier `git log --format=%ae` avant tout push.
+- **Capture Playwright sans écran d'une page WebGL** : le 2026-12-06, la capture de la préproduction était uniformément vide (ni
+  canevas ni HTML) alors que le vrai Chrome affichait tout. Une capture vide ne prouve pas un bug : vérifier dans Chrome avant.
+- **Extension Chrome** : kenney.nl passe ; itch.io est refusé (« Navigation to this domain is not allowed »).
 - **Un site qui bloque les robots ne se contourne pas** : on le note et on demande un clic au propriétaire.
 
 ## Livraison (J0-I)
