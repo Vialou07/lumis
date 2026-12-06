@@ -11,7 +11,7 @@ const contenu = touche(/^(contenu|tests\/fixtures)\//);
 const coeur = touche(/^(src\/coeur|outils|tests|package\.json)/);
 const affichage = touche(/^(src\/(?!coeur)|index\.html|vite\.config)/);
 if (contenu || coeur || !fichiers.length) etages.push(['verif', 'npm run verif --silent']);
-if (coeur || contenu || !fichiers.length) etages.push(['test', 'npm test --silent']);
+if (coeur || contenu || affichage || !fichiers.length) etages.push(['test', 'npm test --silent']);
 if (affichage) etages.push(['build', 'npm run build --silent']);
 
 const ok: string[] = [];

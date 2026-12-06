@@ -1,0 +1,7 @@
+{ "duree": 300, "evenements": [
+  { "t": 4, "type": "action", "nom": "premier toucher" },
+  { "t": 30, "type": "nouveaute", "nom": "carte" },
+  { "t": 95, "type": "nouveaute", "nom": "porte rouge" },
+  { "t": 160, "type": "nouveaute", "nom": "premiere creature" },
+  { "t": 230, "type": "nouveaute", "nom": "fanal" },
+  { "t": 290, "type": "nouveaute", "nom": "dialogue" } ] }

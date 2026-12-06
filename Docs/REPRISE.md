@@ -34,6 +34,9 @@ Mis à jour le 2026-12-06 (session 1, vague 0.2 en cours). À tenir à jour à c
 | `npm run auto` | choisit verif / test / build d'après `git status` |
 | `npm run capture` | capture 390x844 du jeu construit (`tests/capture.png`) ; lance et arrête seul le serveur |
 | `npm run preparer` | copie de travail neuve : `npm ci` puis verif et test |
+| `npm run cartes` | compile `contenu/cartes/*` en JSON Tiled (`contenu/cartes/_compile/`), calcule les cases atteignables par étape, échoue si une porte se contourne ; `tsx outils/cartes.ts <dossier>` pour un autre dossier |
+| `npm run rythme` | frise du rythme (`captures/rythme.txt`) : première action < 10 s, du neuf toutes les 90 s ; `tsx outils/rythme.ts <parcours.json>` |
+| `npm run robot` | robot Playwright sur `dist/` : titre, toucher, case, capture `captures/robot.png` (construire avant) |
 
 Copie de travail git (worktree ou clone) : `node_modules` n'est pas dans git. Recette essayée sous Windows (7 s) :
 `npm run preparer` dans la copie. Pour la capture, les navigateurs Playwright sont installés une fois par machine
@@ -84,3 +87,5 @@ Copie de travail git (worktree ou clone) : `node_modules` n'est pas dans git. Re
 - `npm run livrer:preprod` : `npm run auto`, construction avec `--base=/lumis/preprod/`, version `0.1.N` (N monte, stockée dans `outils/livraison/version.json`, écrite dans `dist/version.json` et la balise `lumis-version`), publication sur la branche `gh-pages` (jamais de force). Adresse : https://vialou07.github.io/lumis/preprod/
 - `npm run livrer:prod -- --grille-verte` : même chose à la racine https://vialou07.github.io/lumis/ ; refuse sans le drapeau. Seulement sur ordre. Non essayé.
 - Pièges : après livraison, commiter `outils/livraison/version.json` et ajouter la ligne dans `Docs/LIVRAISONS.md` ; le CDN met quelques secondes à servir ; le garde-fou refuse tout envoi si l'historique contient une autre adresse que la noreply ou si une donnée personnelle est dans git.
+
+Piège (J0-E) : la capture headless WebGL vide du 2026-12-06 ne s'est pas reproduite ; `outils/navigateur.mjs` impose tout de même SwiftShader (`--use-angle=swiftshader --enable-unsafe-swiftshader`) à capture et robot. Si une capture est vide : lire la mémoire (voir CLAUDE.md) avant de relancer.

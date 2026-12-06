@@ -1,5 +1,5 @@
 // Capture en taille de téléphone : node outils/capture.mjs [url] [sortie.png]. Lance vite preview lui-même si pas d'url.
-import { chromium } from 'playwright';
+import { lancer } from './navigateur.mjs';
 import { spawn } from 'node:child_process';
 const sortie = process.argv[3] ?? 'tests/capture.png';
 let url = process.argv[2], srv;
@@ -10,8 +10,8 @@ if (!url) {
 }
 let code = 0;
 try {
-  const b = await chromium.launch();
-  const p = await b.newPage({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2 });
+  const b = await lancer();
+  const p = await b.newPage({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, hasTouch: true });
   const erreurs = [];
   p.on('pageerror', (e) => erreurs.push(e.message));
   await p.goto(url); await p.waitForSelector('canvas', { timeout: 10000 }); await p.waitForTimeout(500);

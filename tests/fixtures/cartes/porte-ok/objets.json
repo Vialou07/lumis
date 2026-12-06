@@ -1,0 +1,53 @@
+{
+ "depart": {
+  "x": 2,
+  "y": 2
+ },
+ "portes": [
+  {
+   "id": "porte-rouge",
+   "couleur": "rouge",
+   "x": 16,
+   "y": 5,
+   "derriere": {
+    "x": 16,
+    "y": 3
+   }
+  }
+ ],
+ "etapes": [
+  {
+   "id": "debut",
+   "ouvre": [],
+   "atteint": [
+    {
+     "x": 2,
+     "y": 2
+    },
+    {
+     "x": 16,
+     "y": 6
+    }
+   ],
+   "interdit": [
+    {
+     "x": 16,
+     "y": 3
+    }
+   ]
+  },
+  {
+   "id": "apres-cle",
+   "ouvre": [
+    "rouge"
+   ],
+   "atteint": [
+    {
+     "x": 16,
+     "y": 3
+    }
+   ],
+   "interdit": []
+  }
+ ]
+}

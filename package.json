@@ -11,6 +11,9 @@
     "auto": "tsx outils/auto.ts",
     "preparer": "node outils/preparer.mjs",
     "capture": "node outils/capture.mjs",
+    "cartes": "tsx outils/cartes.ts",
+    "rythme": "tsx outils/rythme.ts",
+    "robot": "node outils/robot.mjs",
     "livrer:preprod": "node outils/livraison/livrer.mjs preprod",
     "livrer:prod": "node outils/livraison/livrer.mjs prod"
   },

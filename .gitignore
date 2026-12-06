@@ -22,3 +22,4 @@ ressources/_depot/
 *.log
 Thumbs.db
 tests/*.png
+contenu/cartes/_compile/
