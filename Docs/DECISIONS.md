@@ -14,3 +14,5 @@ Une ligne par décision : la date, ce qui est décidé, pourquoi, et ce qu'il en
 | 2026-12-06 | Un seul pack graphique de base (Ninja Adventure, CC0) repassé dans notre palette | répondre à « posés au hasard, sans cohérence » et « tous les mêmes » | remplaçable pack par pack : les cartes sont en texte |
 | 2026-12-06 | Le nom « Lumis », l'île sans lumière, les gardiens et Solarion sont conservés | acceptés par lui le 2026-12-05 | le scénariste peut tout renommer : les noms sont en données |
 | 2026-12-06 | Les fonctions entre amis attendent le jalon 4 | d'abord un jeu amusant seul | les avancer si ses retours le demandent |
+
+| 2026-12-06 | Commits signés avec l adresse noreply GitHub du propriétaire (config locale) | son adresse personnelle aurait été publiée par le dépôt public | remettre une autre adresse dans .git/config |

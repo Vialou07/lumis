@@ -12,9 +12,9 @@ de la musique, la barre du bas ; une page d'écoute pour choisir les musiques.
 
 ### Vague 0.1 (quatre lots, aucun ne dépend d'un autre)
 
-- [ ] **J0-A** `dev-outils` — squelette du projet et contrats
+- [x] **J0-A** `dev-outils` — squelette du projet et contrats
 - [ ] **J0-B** `concepteur-jeu` — système de jeu, version 1
-- [ ] **J0-C** `scenariste` — histoire et personnages, version 1
+- [x] **J0-C** `scenariste` — histoire et personnages, version 1
 - [ ] **J0-D** `artiste-pixel` — inventaire du pack de base, palette, crédits (attend les téléchargements : `PROPRIETAIRE.md`)
 
 Briefs prêts à envoyer :

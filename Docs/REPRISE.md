@@ -1,11 +1,11 @@
 # Reprise — où on en est et quoi faire maintenant
 
-Mis à jour le 2026-12-06 (préparation du dossier). À tenir à jour à chaque lot.
+Mis à jour le 2026-12-06 (session 1, vague 0.2 en cours). À tenir à jour à chaque lot.
 
 ## État
 
-- **Rien n'est construit.** Le dossier contient les documents, les fiches d'agents et un dépôt git local (branche `main`).
-  Aucune dépendance n'est installée, aucun dépôt distant n'existe, aucun pack n'est téléchargé.
+- **Socle en place** (commit « Vague 0.1 ») : Vite + TS + Phaser, `verif`, tests, `auto`, capture ; histoire v1 (bible, 8 personnages,
+  dialogues des dix premières minutes, quête 1). Aucun pack téléchargé.
 - La première version du jeu (3D, Unreal) est en pause dans `Desktop/Code/Jeu_Unreal_Engine` après le verdict du propriétaire
   (`CRITIQUE_2026-12-06.md`). Elle sert de réserve d'idées et de leçons, pas de base de code.
 - Quatre recherches ont été faites le 2026-12-06 (`recherche/`). Elles ont des trous, signalés « non vérifié » dans chaque fichier.
@@ -13,18 +13,17 @@ Mis à jour le 2026-12-06 (préparation du dossier). À tenir à jour à chaque 
 ## En cours (2026-12-06, session 1)
 
 - Accords du propriétaire donnés : paquets npm, téléchargement des packs, dépôt GitHub public « lumis ».
-- Vague 0.1 lancée deux fois : la première coupée par un changement de compte Claude (fichiers partiels laissés, non commités),
-  relancée avec des agents neufs (J0-A, J0-B, J0-C). J0-D attend les packs dans `ressources/_depot/`.
-- Si la session s'arrête ici : `git status` montre le travail partiel ; relancer les lots dont le compte rendu n'est pas arrivé.
+- Fait et commité : J0-A, J0-C. Les commits utilisent l'adresse noreply GitHub (config locale du dépôt) : ne jamais la changer.
+- En cours : J0-B (conception, dossier principal), J0-F (copie `.claude/worktrees/j0f`, branche j0f), J0-G (copie `j0g`),
+  J0-I (dépôt public et préproduction, dossier principal).
+- J0-D attend les packs : itch.io et kenney.nl refusent le téléchargement par script, l'extension Chrome n'était pas connectée.
+  Demandé au propriétaire (fichiers à déposer dans `ressources/_depot/`).
 
 ## Prochaine action
 
-1. Vérifier ce que le propriétaire a accordé dans son premier message (`PROPRIETAIRE.md`) : installation des paquets npm,
-   téléchargement des packs, dépôt GitHub public. Ce qui manque se demande une fois, au moment où ça bloque.
-2. Lancer la **vague 0.1** de `PLAN.md` : les quatre briefs y sont prêts (J0-A, J0-B, J0-C, J0-D). J0-D attend les packs dans
-   `ressources/_depot/` ; s'ils n'y sont pas, lancer les trois autres et le signaler.
-3. À la fusion de J0-A, lancer la vague 0.2. J0-I (mise en ligne) attend l'accord pour le dépôt.
-4. Fin du jalon 0 : lien de préproduction au propriétaire, avec les quatre demandes de `PLAN.md` (trois minutes pour lui).
+1. À chaque compte rendu : vérifier (`npm run auto`), fusionner la branche dans main (j0f puis j0g), commiter, cocher `PLAN.md`.
+2. Ensuite : J0-E (outils cartes, robot, frise) et J0-H (audio, page d'écoute) ; J0-D dès que les packs sont là.
+3. Fin du jalon 0 : nouvelle livraison en préproduction, lien au propriétaire avec les quatre demandes de `PLAN.md`.
 
 ## Commandes
 
@@ -56,6 +55,7 @@ Copie de travail git (worktree ou clone) : `node_modules` n'est pas dans git. Re
 | Vague | Agents | Tokens (d'après `/usage`) | Remarque |
 |---|---|---|---|
 | préparation du 2026-12-06 | 4 recherches | environ 430 000 au total (55 000 à 180 000 chacune) | faite par la session précédente, sur un autre compte |
+| 0.1 | J0-A, J0-C (+ 3 agents perdus au changement de compte) | J0-A 62 000, J0-C 56 000 | J0-B en cours |
 
 ## Pièges déjà payés (ne pas les repayer)
 
@@ -71,4 +71,10 @@ Copie de travail git (worktree ou clone) : `node_modules` n'est pas dans git. Re
 - **Chemins Windows dans les expressions régulières** : un `/\/g` écrit par un agent est arrivé corrompu (`/\/g`) et a cassé `verif`. Utiliser `path.sep` et `split/join`, jamais d'antislash littéral.
 - **Un message de commit avec des guillemets doubles** passé à git depuis PowerShell 5 casse la commande : pas de guillemets doubles
   dans le message, ou `git commit -F fichier`.
+- **Changement de compte Claude en cours de vague** : les agents en arrière-plan meurent ou survivent sans prévenir.
+  Avant de relancer un lot, arrêter l'ancien agent (sinon deux agents écrivent les mêmes fichiers).
+- **Copies de travail automatiques de l'outil Agent refusées** (comparaison `c:` / `C:`). Créer la copie à la main :
+  `git worktree add -b <lot> .claude/worktrees/<lot>` et donner le chemin absolu dans le brief.
+- **Adresse électronique dans les commits** : la config globale de git porte l'adresse personnelle ; le dépôt a sa propre
+  adresse noreply. Vérifier `git log --format=%ae` avant tout push.
 - **Un site qui bloque les robots ne se contourne pas** : on le note et on demande un clic au propriétaire.
