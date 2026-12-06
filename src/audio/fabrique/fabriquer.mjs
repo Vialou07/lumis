@@ -14,6 +14,7 @@ const RACINE = resolve(ICI, '../../..');
 const DEPOT = [resolve(RACINE, '../../../ressources/_depot'), resolve(RACINE, 'ressources/_depot')].find(existsSync);
 const TMP = mkdtempSync(join(tmpdir(), 'lumis-audio-'));
 const CIBLE_RMS = -19; // dBFS, tous les morceaux
+const DEBIT_CANDIDATE = 64000; // bit/s : les candidates sont à écouter, pas à livrer telles quelles
 const DATE = '2026-12-06';
 const sortie = {
   pistes: join(RACINE, 'public/ecoute/pistes'), effetsPage: join(RACINE, 'public/ecoute/pistes/effets'),
@@ -28,9 +29,9 @@ function ecrireWav(chemin, x) {
   for (let i = 0; i < x.length; i++) b.writeInt16LE(Math.round(Math.max(-1, Math.min(1, x[i])) * 32767), 44 + i * 2);
   writeFileSync(chemin, b);
 }
-function encoder(id, x, qualite) {
+function encoder(id, x, qualite, debit = 0) {
   const wav = join(TMP, id + '.wav'); ecrireWav(wav, x);
-  const r = spawnSync('powershell', ['-NoProfile', '-File', join(ICI, 'encoder.ps1'), wav, join(TMP, id), qualite], { encoding: 'utf8' });
+  const r = spawnSync('powershell', ['-NoProfile', '-File', join(ICI, 'encoder.ps1'), wav, join(TMP, id), qualite, String(debit)], { encoding: 'utf8' });
   if (r.status !== 0 || !existsSync(join(TMP, id + '.m4a')) || !statSync(join(TMP, id + '.m4a')).size || !statSync(join(TMP, id + '.mp3')).size) throw new Error(`encodage ${id} : ${r.stdout}${r.stderr}`);
 }
 const premier = (x, seuil) => { for (let i = 0; i < x.length; i++) if (Math.abs(x[i]) > seuil) return i; return x.length; };
@@ -83,6 +84,24 @@ for (const sp of SYNTH) {
     ligneCredit(id, 'Kenney Vleugels (Kenney.nl)', 'https://kenney.nl/assets/music-jingles', 'CC0 1.0', `extrait de ${v.n}.ogg (pack Music Jingles, zip sha256 ${hash(PACKS.jingles)}), rogne et normalise`);
   });
 }
+// 2b. musiques composées de l'extrait Ninja Adventure (CC0 déclaré sur la page itch.io de l'auteur)
+{
+  const dir = [resolve(RACINE, '../../../ressources/_depot/ninja-adventure-github/audio/music'), resolve(RACINE, 'ressources/_depot/ninja-adventure-github/audio/music')].find(existsSync);
+  const tempo = (x) => { // estimation du tempo par autocorrélation de l'enveloppe d'énergie (fenêtres de 10 ms, 60 à 180 bpm)
+    const f = Math.round(0.01 * SR), n = Math.floor(x.length / f), e = new Float32Array(n);
+    for (let i = 0; i < n; i++) { let s = 0; for (let k = 0; k < f; k++) s += x[i * f + k] ** 2; e[i] = Math.sqrt(s / f); }
+    const o = new Float32Array(n); for (let i = 1; i < n; i++) o[i] = Math.max(0, e[i] - e[i - 1]);
+    let best = 0, bl = 0; for (let l = 33; l <= 100; l++) { let s = 0; for (let i = l; i < n; i++) s += o[i] * o[i - l]; if (s > best) { best = s; bl = l; } }
+    return Math.round(6000 / bl);
+  };
+  const NINJA = [['theme_dream', 'titre_d', 'titre', 'Reve (Ninja Adventure)'], ['theme_lost_village', 'village_d', 'village', 'Village perdu (Ninja Adventure)'],
+    ['theme_plain', 'route_d', 'route', 'Plaine (Ninja Adventure)'], ['theme_swamp', 'grotte_d', 'grotte', 'Marais (Ninja Adventure)']];
+  for (const [f, id, sit, titre] of NINJA) {
+    const brut = readFileSync(join(dir, f + '.ogg')); const x = normaliser(await decoder(brut), CIBLE_RMS);
+    candidates.push({ id, situation: sit, titre, bpm: tempo(x), boucle: true, x, couche: null, origine: 'ninja', raccord: raccord(x) });
+    ligneCredit(id, 'Pixel-boy et AAA (Ninja Adventure)', 'https://pixel-boy.itch.io/ninja-adventure-asset-pack', 'CC0 (déclarée sur la page itch.io ; aucun fichier de licence dans le dépôt)', `extrait de ${f}.ogg (https://github.com/pixel-boy/NinjaAdventure, commit 6ac7823, sha256 ${createHash('sha256').update(brut).digest('hex').slice(0, 12)}), decode, niveau ramene a -19 dBFS, recode en m4a et mp3`);
+  }
+}
 // 3. bruitages
 const effets = [];
 const normSfx = (x) => { const a = premier(x, 0.004); const y = x.slice(a); let s = 0, n = 0; for (const v of y) if (Math.abs(v) > 0.01) { s += v * v; n++; }
@@ -106,7 +125,7 @@ async function mesurer(id, x) {
   return res;
 }
 for (const c of candidates) {
-  encoder(c.id, c.x, 'Low'); if (c.couche) encoder(c.id + '_couche', c.couche, 'Low');
+  encoder(c.id, c.x, 'Low', DEBIT_CANDIDATE); if (c.couche) encoder(c.id + '_couche', c.couche, 'Low', DEBIT_CANDIDATE);
   c.formats = await mesurer(c.id, c.x);
 }
 for (const e of effets) { encoder('fx_' + e.id, e.x, 'Medium'); e.formats = await mesurer('fx_' + e.id, e.x); }
@@ -119,7 +138,7 @@ writeFileSync(fichierChoix, JSON.stringify(choix, null, 2) + '\n');
 for (const d of [sortie.pistes, sortie.musique, sortie.effets, sortie.effetsPage]) for (const f of readdirSync(d)) if (/\.(m4a|mp3)$/.test(f)) rmSync(join(d, f));
 const garder = new Set(Object.values(choix));
 for (const c of candidates) for (const suf of c.couche ? ['', '_couche'] : ['']) for (const f of ['m4a', 'mp3']) {
-  copyFileSync(join(TMP, `${c.id}${suf}.${f}`), join(sortie.pistes, `${c.id}${suf}.${f}`));
+  if (f === 'm4a') copyFileSync(join(TMP, `${c.id}${suf}.${f}`), join(sortie.pistes, `${c.id}${suf}.${f}`)); // page d'écoute : m4a seul (poids) ; le mp3 n'est livré que pour les morceaux retenus
   if (garder.has(c.id)) copyFileSync(join(TMP, `${c.id}${suf}.${f}`), join(sortie.musique, `${c.id}${suf}.${f}`));
 }
 for (const e of effets) for (const f of ['m4a', 'mp3']) { copyFileSync(join(TMP, `fx_${e.id}.${f}`), join(sortie.effets, `${e.id}.${f}`)); copyFileSync(join(TMP, `fx_${e.id}.${f}`), join(sortie.effetsPage, `${e.id}.${f}`)); }
