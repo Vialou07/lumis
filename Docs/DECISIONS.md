@@ -17,3 +17,4 @@ Une ligne par décision : la date, ce qui est décidé, pourquoi, et ce qu'il en
 
 | 2026-12-06 | Commits signés avec l adresse noreply GitHub du propriétaire (config locale) | son adresse personnelle aurait été publiée par le dépôt public | remettre une autre adresse dans .git/config |
 | 2026-12-06 | Images de base : packs Kenney (Tiny Town, Roguelike RPG) en attendant Ninja Adventure | itch.io inaccessible depuis le PC, propriétaire sur téléphone ; il a trouvé les formes provisoires « moches, façon Minecraft » | basculer sur Ninja Adventure quand l'archive est dans ressources/_depot/ |
+| 2026-12-06 | Pixel art 16 px écarté par le propriétaire (« on dirait Pokémon Rouge, on est en 2026 ») ; six propositions de style en image pour qu'il tranche | son verdict | la base Kenney reste utilisable pour les tests de moteur seulement |
