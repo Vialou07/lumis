@@ -1,0 +1,54 @@
+# Crédits des ressources
+
+Aucune ressource sans licence notée ici.
+
+<!-- audio:debut -->
+## Audio (généré par src/audio/fabrique/fabriquer.mjs, ne pas éditer à la main)
+
+Chaque identifiant existe en .m4a et en .mp3 (encodage par le transcodeur Windows). Aucune licence non commerciale.
+
+| Fichier (m4a + mp3) | Auteur | Adresse | Licence | Date | Note |
+|---|---|---|---|---|---|
+| `victoire_c` | Kenney Vleugels (Kenney.nl) | https://kenney.nl/assets/music-jingles | CC0 1.0 | 2026-12-06 | extrait de jingles_NES00.ogg (pack Music Jingles, zip sha256 b729ba57959b), rogne et normalise |
+| `victoire_d` | Kenney Vleugels (Kenney.nl) | https://kenney.nl/assets/music-jingles | CC0 1.0 | 2026-12-06 | extrait de jingles_NES13.ogg (pack Music Jingles, zip sha256 b729ba57959b), rogne et normalise |
+| `pas` | Kenney Vleugels (Kenney.nl) | https://kenney.nl/assets/rpg-audio | CC0 1.0 | 2026-12-06 | extrait de footstep02.ogg (pack RPG Audio, zip sha256 6dbeaf8544da), rogne et normalise |
+| `porte` | Kenney Vleugels (Kenney.nl) | https://kenney.nl/assets/rpg-audio | CC0 1.0 | 2026-12-06 | extrait de doorOpen_1.ogg (pack RPG Audio, zip sha256 6dbeaf8544da), rogne et normalise |
+| `porte_fermee` | Kenney Vleugels (Kenney.nl) | https://kenney.nl/assets/rpg-audio | CC0 1.0 | 2026-12-06 | extrait de doorClose_1.ogg (pack RPG Audio, zip sha256 6dbeaf8544da), rogne et normalise |
+| `livre` | Kenney Vleugels (Kenney.nl) | https://kenney.nl/assets/rpg-audio | CC0 1.0 | 2026-12-06 | extrait de bookOpen.ogg (pack RPG Audio, zip sha256 6dbeaf8544da), rogne et normalise |
+| `page` | Kenney Vleugels (Kenney.nl) | https://kenney.nl/assets/rpg-audio | CC0 1.0 | 2026-12-06 | extrait de bookFlip2.ogg (pack RPG Audio, zip sha256 6dbeaf8544da), rogne et normalise |
+| `objet` | Kenney Vleugels (Kenney.nl) | https://kenney.nl/assets/rpg-audio | CC0 1.0 | 2026-12-06 | extrait de handleCoins.ogg (pack RPG Audio, zip sha256 6dbeaf8544da), rogne et normalise |
+| `equiper` | Kenney Vleugels (Kenney.nl) | https://kenney.nl/assets/rpg-audio | CC0 1.0 | 2026-12-06 | extrait de clothBelt.ogg (pack RPG Audio, zip sha256 6dbeaf8544da), rogne et normalise |
+| `taille` | Kenney Vleugels (Kenney.nl) | https://kenney.nl/assets/rpg-audio | CC0 1.0 | 2026-12-06 | extrait de chop.ogg (pack RPG Audio, zip sha256 6dbeaf8544da), rogne et normalise |
+| `titre_a` | Lumis (composition procédurale) | src/audio/fabrique/composer.mjs | original, propriété du projet | 2026-12-06 | aucune ressource externe |
+| `titre_b` | Lumis (composition procédurale) | src/audio/fabrique/composer.mjs | original, propriété du projet | 2026-12-06 | aucune ressource externe |
+| `titre_c` | Lumis (composition procédurale) | src/audio/fabrique/composer.mjs | original, propriété du projet | 2026-12-06 | aucune ressource externe |
+| `village_a (+ _couche)` | Lumis (composition procédurale) | src/audio/fabrique/composer.mjs | original, propriété du projet | 2026-12-06 | aucune ressource externe |
+| `village_b (+ _couche)` | Lumis (composition procédurale) | src/audio/fabrique/composer.mjs | original, propriété du projet | 2026-12-06 | aucune ressource externe |
+| `village_c (+ _couche)` | Lumis (composition procédurale) | src/audio/fabrique/composer.mjs | original, propriété du projet | 2026-12-06 | aucune ressource externe |
+| `route_a` | Lumis (composition procédurale) | src/audio/fabrique/composer.mjs | original, propriété du projet | 2026-12-06 | aucune ressource externe |
+| `route_b` | Lumis (composition procédurale) | src/audio/fabrique/composer.mjs | original, propriété du projet | 2026-12-06 | aucune ressource externe |
+| `route_c` | Lumis (composition procédurale) | src/audio/fabrique/composer.mjs | original, propriété du projet | 2026-12-06 | aucune ressource externe |
+| `combat_a` | Lumis (composition procédurale) | src/audio/fabrique/composer.mjs | original, propriété du projet | 2026-12-06 | aucune ressource externe |
+| `combat_b` | Lumis (composition procédurale) | src/audio/fabrique/composer.mjs | original, propriété du projet | 2026-12-06 | aucune ressource externe |
+| `combat_c` | Lumis (composition procédurale) | src/audio/fabrique/composer.mjs | original, propriété du projet | 2026-12-06 | aucune ressource externe |
+| `chef_a` | Lumis (composition procédurale) | src/audio/fabrique/composer.mjs | original, propriété du projet | 2026-12-06 | aucune ressource externe |
+| `chef_b` | Lumis (composition procédurale) | src/audio/fabrique/composer.mjs | original, propriété du projet | 2026-12-06 | aucune ressource externe |
+| `chef_c` | Lumis (composition procédurale) | src/audio/fabrique/composer.mjs | original, propriété du projet | 2026-12-06 | aucune ressource externe |
+| `victoire_a` | Lumis (composition procédurale) | src/audio/fabrique/composer.mjs | original, propriété du projet | 2026-12-06 | aucune ressource externe |
+| `victoire_b` | Lumis (composition procédurale) | src/audio/fabrique/composer.mjs | original, propriété du projet | 2026-12-06 | aucune ressource externe |
+| `grotte_a` | Lumis (composition procédurale) | src/audio/fabrique/composer.mjs | original, propriété du projet | 2026-12-06 | aucune ressource externe |
+| `grotte_b` | Lumis (composition procédurale) | src/audio/fabrique/composer.mjs | original, propriété du projet | 2026-12-06 | aucune ressource externe |
+| `grotte_c` | Lumis (composition procédurale) | src/audio/fabrique/composer.mjs | original, propriété du projet | 2026-12-06 | aucune ressource externe |
+| `tap` | Lumis (synthèse procédurale) | src/audio/fabrique/composer.mjs | original, propriété du projet | 2026-12-06 | aucune ressource externe |
+| `valider` | Lumis (synthèse procédurale) | src/audio/fabrique/composer.mjs | original, propriété du projet | 2026-12-06 | aucune ressource externe |
+| `retour` | Lumis (synthèse procédurale) | src/audio/fabrique/composer.mjs | original, propriété du projet | 2026-12-06 | aucune ressource externe |
+| `ouvrir` | Lumis (synthèse procédurale) | src/audio/fabrique/composer.mjs | original, propriété du projet | 2026-12-06 | aucune ressource externe |
+| `fermer` | Lumis (synthèse procédurale) | src/audio/fabrique/composer.mjs | original, propriété du projet | 2026-12-06 | aucune ressource externe |
+| `dialogue` | Lumis (synthèse procédurale) | src/audio/fabrique/composer.mjs | original, propriété du projet | 2026-12-06 | aucune ressource externe |
+| `erreur` | Lumis (synthèse procédurale) | src/audio/fabrique/composer.mjs | original, propriété du projet | 2026-12-06 | aucune ressource externe |
+| `soin` | Lumis (synthèse procédurale) | src/audio/fabrique/composer.mjs | original, propriété du projet | 2026-12-06 | aucune ressource externe |
+| `capture` | Lumis (synthèse procédurale) | src/audio/fabrique/composer.mjs | original, propriété du projet | 2026-12-06 | aucune ressource externe |
+| `niveau` | Lumis (synthèse procédurale) | src/audio/fabrique/composer.mjs | original, propriété du projet | 2026-12-06 | aucune ressource externe |
+| `fanal` | Lumis (synthèse procédurale) | src/audio/fabrique/composer.mjs | original, propriété du projet | 2026-12-06 | aucune ressource externe |
+| `coup` | Lumis (synthèse procédurale) | src/audio/fabrique/composer.mjs | original, propriété du projet | 2026-12-06 | aucune ressource externe |
+<!-- audio:fin -->

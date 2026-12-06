@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumis - page d ecoute</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; font: 16px/1.4 system-ui, sans-serif; background: #0b0d14; color: #e8e8f0; padding: 12px 12px 120px; }
+  h1 { font-size: 20px; margin: 4px 0 2px; } h2 { font-size: 17px; margin: 22px 0 6px; border-bottom: 1px solid #2a2e44; padding-bottom: 4px; }
+  p.aide { color: #9aa0bd; margin: 2px 0 8px; font-size: 14px; }
+  .carte { background: #151826; border: 2px solid #232842; border-radius: 10px; padding: 10px; margin: 8px 0; }
+  .carte.garde { border-color: #f2c14e; background: #1d1c14; }
+  .tete { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+  .nom { font-weight: 600; } .info { color: #9aa0bd; font-size: 13px; }
+  audio { width: 100%; margin: 8px 0 4px; }
+  button { font: inherit; min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 0; background: #2f6fed; color: #fff; }
+  button.garde { background: #f2c14e; color: #111; } button.gris { background: #2a2e44; }
+  .effets { display: flex; flex-wrap: wrap; gap: 8px; }
+  #export { position: fixed; left: 0; right: 0; bottom: 0; background: #10131f; border-top: 1px solid #2a2e44; padding: 8px 12px; }
+  #export textarea { width: 100%; height: 56px; box-sizing: border-box; background: #0b0d14; color: #e8e8f0; border: 1px solid #2a2e44; border-radius: 6px; font: 12px monospace; }
+</style>
+</head>
+<body>
+<h1>Page d ecoute</h1>
+<p class="aide">Pour chaque situation, ecoute les candidates (le morceau tourne en boucle), puis touche « je garde » sur celle que tu preferes. Le texte en bas se copie et se colle dans la discussion. Les volumes sont egalises : si une candidate te parait plus forte, dis-le.</p>
+<div id="contenu">Chargement…</div>
+<div id="export"><button id="copier">Copier mes choix</button> <span id="etat" class="info"></span><textarea id="texte" readonly></textarea></div>
+<script src="ecoute.js"></script>
+</body>
+</html>
