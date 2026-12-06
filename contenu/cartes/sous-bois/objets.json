@@ -1,0 +1,120 @@
+{
+ "depart": {
+  "x": 10,
+  "y": 34
+ },
+ "portes": [],
+ "etapes": [
+  {
+   "id": "debut",
+   "ouvre": [],
+   "atteint": [
+    {
+     "x": 10,
+     "y": 34
+    },
+    {
+     "x": 8,
+     "y": 9
+    },
+    {
+     "x": 9,
+     "y": 8
+    }
+   ],
+   "interdit": []
+  }
+ ],
+ "legende": {
+  "a": "arbre",
+  "j": "arbre_jaune",
+  "F": "foret_dense",
+  "B": "buisson",
+  "T": "arbre_grand_h",
+  "t": "arbre_grand_b",
+  "p": "pousse",
+  "c": "champignon",
+  "x": "toit_bleu",
+  "y": "toit_bleu_pignon",
+  "z": "toit_bleu_cheminee",
+  "X": "toit_rouge",
+  "Y": "toit_rouge_pignon",
+  "Z": "toit_rouge_cheminee",
+  "m": "mur",
+  "d": "porte",
+  "f": "fenetre",
+  "u": "puits",
+  "P": "panneau_quete",
+  "k": "cloture_h",
+  "b": "buche",
+  "r": "tonneau"
+ },
+ "sols": {
+  "sombre": [
+   "herbe_sombre",
+   "herbe_sombre_2"
+  ],
+  "clair": [
+   "herbe",
+   "herbe_2",
+   "herbe_fleurs"
+  ],
+  "chemin": "chemin",
+  "pave": "pave"
+ },
+ "zones": {
+  "pave": [
+   {
+    "x0": 4,
+    "y0": 5,
+    "x1": 15,
+    "y1": 9
+   }
+  ],
+  "clair": [
+   {
+    "x0": 0,
+    "y0": 0,
+    "x1": 19,
+    "y1": 11
+   }
+  ]
+ },
+ "personnages": [
+  {
+   "id": "mirabelle",
+   "x": 12,
+   "y": 32,
+   "dir": "gauche",
+   "raison": "Elle attend au depart : un visage connu avant que la nuit ne se referme. Premier dialogue."
+  },
+  {
+   "id": "bruyere",
+   "x": 5,
+   "y": 27,
+   "dir": "bas",
+   "raison": "Cueille des champignons hors du chemin : montre que la foret cache des choses, et que le detour paie."
+  },
+  {
+   "id": "quinquet",
+   "x": 13,
+   "y": 20,
+   "dir": "gauche",
+   "raison": "Gardien de lanterne au tournant : repere lumineux qui dit que le village est proche."
+  },
+  {
+   "id": "aubette",
+   "x": 11,
+   "y": 7,
+   "dir": "bas",
+   "raison": "Accueille a l entree du village : premiere vraie conversation, ouvre la quete."
+  },
+  {
+   "id": "cierge",
+   "x": 6,
+   "y": 6,
+   "dir": "droite",
+   "raison": "Veille pres des maisons : on lui parle apres Aubette pour comprendre le village."
+  }
+ ]
+}
