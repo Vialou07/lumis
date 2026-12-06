@@ -48,16 +48,18 @@
      "origine": "synthese",
      "formats": {
       "m4a": {
-       "octets": 177728,
-       "decalageMs": 42,
-       "dureeS": 21.873,
-       "rmsDb": -19
+       "octets": 354262,
+       "decalageMs": 9,
+       "dureeS": 21.824,
+       "rmsDb": -18.9,
+       "debitKbps": 130
       },
       "mp3": {
-       "octets": 262412,
-       "decalageMs": 12,
+       "octets": 350255,
+       "decalageMs": 11,
        "dureeS": 21.818,
-       "rmsDb": -19
+       "rmsDb": -19,
+       "debitKbps": 128
       }
      }
     },
@@ -286,16 +288,18 @@
      "origine": "ninja",
      "formats": {
       "m4a": {
-       "octets": 292551,
-       "decalageMs": 42,
-       "dureeS": 36.084,
-       "rmsDb": -18.9
+       "octets": 583894,
+       "decalageMs": 10,
+       "dureeS": 36.011,
+       "rmsDb": -18.9,
+       "debitKbps": 130
       },
       "mp3": {
-       "octets": 431119,
-       "decalageMs": 12,
-       "dureeS": 35.929,
-       "rmsDb": -18.9
+       "octets": 577199,
+       "decalageMs": 11,
+       "dureeS": 36,
+       "rmsDb": -18.9,
+       "debitKbps": 128
       }
      }
     },
@@ -356,9 +360,9 @@
        "rmsDb": -18.9
       },
       "mp3": {
-       "octets": 743806,
+       "octets": 742554,
        "decalageMs": 12,
-       "dureeS": 62,
+       "dureeS": 61.921,
        "rmsDb": -18.9
       }
      }
@@ -500,16 +504,18 @@
      "manche": 2,
      "formats": {
       "m4a": {
-       "octets": 575364,
-       "decalageMs": 43,
-       "dureeS": 71.053,
-       "rmsDb": -19
+       "octets": 1150385,
+       "decalageMs": 9,
+       "dureeS": 70.997,
+       "rmsDb": -18.9,
+       "debitKbps": 130
       },
       "mp3": {
-       "octets": 851791,
-       "decalageMs": 9,
+       "octets": 1137071,
+       "decalageMs": 10,
        "dureeS": 70.989,
-       "rmsDb": -19
+       "rmsDb": -19,
+       "debitKbps": 128
       }
      }
     },
@@ -532,16 +538,18 @@
      "manche": 2,
      "formats": {
       "m4a": {
-       "octets": 752665,
-       "decalageMs": 37,
-       "dureeS": 92.973,
-       "rmsDb": -19
+       "octets": 1505101,
+       "decalageMs": 9,
+       "dureeS": 92.907,
+       "rmsDb": -18.9,
+       "debitKbps": 130
       },
       "mp3": {
-       "octets": 1114085,
-       "decalageMs": 8,
+       "octets": 1487663,
+       "decalageMs": 7,
        "dureeS": 92.903,
-       "rmsDb": -19
+       "rmsDb": -19,
+       "debitKbps": 128
       }
      }
     }
@@ -654,16 +662,18 @@
      "manche": 2,
      "formats": {
       "m4a": {
-       "octets": 440974,
-       "decalageMs": 42,
-       "dureeS": 54.428,
-       "rmsDb": -19
-      },
-      "mp3": {
-       "octets": 652410,
+       "octets": 880995,
        "decalageMs": 9,
        "dureeS": 54.357,
-       "rmsDb": -19
+       "rmsDb": -19,
+       "debitKbps": 130
+      },
+      "mp3": {
+       "octets": 870959,
+       "decalageMs": 8,
+       "dureeS": 54.357,
+       "rmsDb": -19,
+       "debitKbps": 128
       }
      }
     },
@@ -686,16 +696,18 @@
      "manche": 2,
      "formats": {
       "m4a": {
-       "octets": 915534,
-       "decalageMs": 43,
-       "dureeS": 113.128,
-       "rmsDb": -19
+       "octets": 1831306,
+       "decalageMs": 10,
+       "dureeS": 113.067,
+       "rmsDb": -19,
+       "debitKbps": 130
       },
       "mp3": {
-       "octets": 1355721,
+       "octets": 1809839,
        "decalageMs": 10,
        "dureeS": 113.048,
-       "rmsDb": -19.1
+       "rmsDb": -19,
+       "debitKbps": 128
       }
      }
     },
@@ -718,16 +730,18 @@
      "manche": 2,
      "formats": {
       "m4a": {
-       "octets": 1006111,
-       "decalageMs": 42,
-       "dureeS": 124.32,
-       "rmsDb": -19
+       "octets": 2012297,
+       "decalageMs": 9,
+       "dureeS": 124.245,
+       "rmsDb": -19,
+       "debitKbps": 130
       },
       "mp3": {
-       "octets": 1489685,
+       "octets": 1988783,
        "decalageMs": 10,
        "dureeS": 124.235,
-       "rmsDb": -19
+       "rmsDb": -19,
+       "debitKbps": 128
       }
      }
     },
@@ -750,16 +764,18 @@
      "manche": 2,
      "formats": {
       "m4a": {
-       "octets": 303136,
-       "decalageMs": 33,
-       "dureeS": 37.384,
-       "rmsDb": -19
-      },
-      "mp3": {
-       "octets": 448334,
+       "octets": 605529,
        "decalageMs": 10,
        "dureeS": 37.333,
-       "rmsDb": -19.1
+       "rmsDb": -19,
+       "debitKbps": 130
+      },
+      "mp3": {
+       "octets": 598703,
+       "decalageMs": 10,
+       "dureeS": 37.333,
+       "rmsDb": -19.1,
+       "debitKbps": 128
       }
      }
     }
@@ -872,16 +888,18 @@
      "manche": 2,
      "formats": {
       "m4a": {
-       "octets": 999427,
-       "decalageMs": 27,
-       "dureeS": 123.484,
-       "rmsDb": -19
+       "octets": 1999026,
+       "decalageMs": 10,
+       "dureeS": 123.435,
+       "rmsDb": -19,
+       "debitKbps": 130
       },
       "mp3": {
-       "octets": 1479982,
-       "decalageMs": 9,
+       "octets": 1976111,
+       "decalageMs": 8,
        "dureeS": 123.429,
-       "rmsDb": -19.1
+       "rmsDb": -19.1,
+       "debitKbps": 128
       }
      }
     },
@@ -904,16 +922,18 @@
      "manche": 2,
      "formats": {
       "m4a": {
-       "octets": 717953,
-       "decalageMs": 28,
-       "dureeS": 88.7,
-       "rmsDb": -19.1
+       "octets": 1435592,
+       "decalageMs": 9,
+       "dureeS": 88.619,
+       "rmsDb": -19,
+       "debitKbps": 130
       },
       "mp3": {
-       "octets": 1062753,
+       "octets": 1418927,
        "decalageMs": 9,
        "dureeS": 88.615,
-       "rmsDb": -19.1
+       "rmsDb": -19.1,
+       "debitKbps": 128
       }
      }
     },
@@ -936,16 +956,18 @@
      "manche": 2,
      "formats": {
       "m4a": {
-       "octets": 1388007,
-       "decalageMs": 42,
-       "dureeS": 171.549,
-       "rmsDb": -19
+       "octets": 2776795,
+       "decalageMs": 10,
+       "dureeS": 171.477,
+       "rmsDb": -19,
+       "debitKbps": 130
       },
       "mp3": {
-       "octets": 2055589,
+       "octets": 2744495,
        "decalageMs": 10,
        "dureeS": 171.458,
-       "rmsDb": -19
+       "rmsDb": -19,
+       "debitKbps": 128
       }
      }
     },
@@ -968,16 +990,18 @@
      "manche": 2,
      "formats": {
       "m4a": {
-       "octets": 474658,
-       "decalageMs": 44,
-       "dureeS": 58.607,
-       "rmsDb": -19
+       "octets": 948641,
+       "decalageMs": 10,
+       "dureeS": 58.539,
+       "rmsDb": -19,
+       "debitKbps": 130
       },
       "mp3": {
-       "octets": 702490,
-       "decalageMs": 8,
+       "octets": 937775,
+       "decalageMs": 11,
        "dureeS": 58.537,
-       "rmsDb": -19
+       "rmsDb": -19,
+       "debitKbps": 128
       }
      }
     }
@@ -1118,16 +1142,18 @@
      "manche": 2,
      "formats": {
       "m4a": {
-       "octets": 96122,
-       "decalageMs": 40,
-       "dureeS": 11.796,
-       "rmsDb": -19.1
+       "octets": 190497,
+       "decalageMs": 7,
+       "dureeS": 11.712,
+       "rmsDb": -19,
+       "debitKbps": 130
       },
       "mp3": {
-       "octets": 141281,
-       "decalageMs": 12,
+       "octets": 188591,
+       "decalageMs": 11,
        "dureeS": 11.711,
-       "rmsDb": -19.1
+       "rmsDb": -19.1,
+       "debitKbps": 129
       }
      }
     },
@@ -1156,9 +1182,9 @@
        "rmsDb": -19
       },
       "mp3": {
-       "octets": 678702,
+       "octets": 679954,
        "decalageMs": 10,
-       "dureeS": 56.592,
+       "dureeS": 56.665,
        "rmsDb": -19.1
       }
      }
@@ -1182,16 +1208,18 @@
      "manche": 2,
      "formats": {
       "m4a": {
-       "octets": 87456,
-       "decalageMs": 37,
-       "dureeS": 10.728,
-       "rmsDb": -19
+       "octets": 173342,
+       "decalageMs": 10,
+       "dureeS": 10.645,
+       "rmsDb": -19,
+       "debitKbps": 130
       },
       "mp3": {
-       "octets": 128448,
+       "octets": 171311,
        "decalageMs": 9,
        "dureeS": 10.639,
-       "rmsDb": -19
+       "rmsDb": -19,
+       "debitKbps": 129
       }
      }
     },
@@ -1214,16 +1242,18 @@
      "manche": 2,
      "formats": {
       "m4a": {
-       "octets": 31504,
-       "decalageMs": 37,
-       "dureeS": 3.808,
-       "rmsDb": -19.1
+       "octets": 61622,
+       "decalageMs": 9,
+       "dureeS": 3.733,
+       "rmsDb": -19,
+       "debitKbps": 132
       },
       "mp3": {
-       "octets": 45816,
+       "octets": 60719,
        "decalageMs": 9,
        "dureeS": 3.729,
-       "rmsDb": -19
+       "rmsDb": -19,
+       "debitKbps": 130
       }
      }
     }
@@ -1332,16 +1362,18 @@
      "origine": "ninja",
      "formats": {
       "m4a": {
-       "octets": 486378,
-       "decalageMs": 43,
-       "dureeS": 60.047,
-       "rmsDb": -19
+       "octets": 972516,
+       "decalageMs": 10,
+       "dureeS": 60.011,
+       "rmsDb": -18.9,
+       "debitKbps": 130
       },
       "mp3": {
-       "octets": 718453,
-       "decalageMs": 12,
-       "dureeS": 59.91,
-       "rmsDb": -19
+       "octets": 961199,
+       "decalageMs": 11,
+       "dureeS": 60,
+       "rmsDb": -19,
+       "debitKbps": 128
       }
      }
     },
@@ -1370,9 +1402,9 @@
        "rmsDb": -19
       },
       "mp3": {
-       "octets": 714071,
+       "octets": 712506,
        "decalageMs": 10,
-       "dureeS": 59.5,
+       "dureeS": 59.413,
        "rmsDb": -19
       }
      }
@@ -1532,10 +1564,10 @@
      "rmsDb": -24.2
     },
     "mp3": {
-     "octets": 2933,
+     "octets": 1682,
      "decalageMs": 10,
-     "dureeS": 0.115,
-     "rmsDb": -21.8
+     "dureeS": 0.063,
+     "rmsDb": -19.2
     }
    }
   },
