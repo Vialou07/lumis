@@ -1,0 +1,23 @@
+node_modules/
+dist/
+.vite/
+coverage/
+test-results/
+playwright-report/
+captures/
+
+# Copies de travail des agents
+.claude/worktrees/
+.claude/settings.local.json
+
+# Jetons et secrets : jamais dans git
+.secrets/
+.env
+.env.*
+
+# Archives téléchargées (licences : ne pas redistribuer les archives brutes)
+ressources/_depot/
+
+# Fichiers de travail
+*.log
+Thumbs.db
