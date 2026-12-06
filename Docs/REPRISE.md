@@ -17,7 +17,10 @@ Mis à jour le 2026-12-06 (session 1, vague 0.2 en cours). À tenir à jour à c
 - Propriétaire sur son téléphone (remote control), plus au PC. Il a trouvé les formes provisoires « moches, façon Minecraft ».
 - Extrait officiel Ninja Adventure récupéré depuis GitHub (`ressources/_depot/ninja-adventure-github`, 5 tuiles, 5 persos, 4 musiques) ;
   pack complet toujours derrière itch.io.
-- En cours : J0-F2 (vraies images dans la carte, copie `j0m`), J0-H2 (4 musiques Ninja dans la page d'écoute, copie `j0h2`).
+- Fait aussi : J0-F2 (carte sous-bois de nuit avec tuiles Kenney, marche animée), J0-H2 (4 musiques Ninja dans l'écoute).
+- **Le propriétaire a rejeté le pixel art 16 px** (« Pokémon Rouge, on est en 2026 »). En cours : six propositions de style
+  générées en local (SDXL sur la carte graphique, venv `Desktop/Code/_ia_locale`, hors dépôt), copie `.claude/worktrees/styles`.
+  Le moteur (carte en texte, marche, nuit, collisions) reste valable quel que soit le style.
 
 ## Prochaine action
 
@@ -83,6 +86,8 @@ Copie de travail git (worktree ou clone) : `node_modules` n'est pas dans git. Re
 - **Capture Playwright sans écran d'une page WebGL** : le 2026-12-06, la capture de la préproduction était uniformément vide (ni
   canevas ni HTML) alors que le vrai Chrome affichait tout. Une capture vide ne prouve pas un bug : vérifier dans Chrome avant.
 - **Extension Chrome** : kenney.nl passe ; itch.io est refusé (« Navigation to this domain is not allowed »).
+- **Vitest échoue au premier lancement après une fusion** (« Cannot read properties of undefined (reading 'config') », 7 fichiers
+  en échec, « no tests ») puis passe aux relances. Vu deux fois le 2026-12-06. Relancer une fois avant de conclure ; cause à trouver (lot outils).
 - **Un site qui bloque les robots ne se contourne pas** : on le note et on demande un clic au propriétaire.
 
 ## Livraison (J0-I)
