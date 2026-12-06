@@ -65,7 +65,7 @@ Rends : 15 lignes — ce qu'on a, ce qui manque, ce qui demande le propriétaire
 
 ### Vague 0.2 (après la fusion de J0-A)
 
-- [ ] **J0-E** `dev-outils` — compilateur de cartes en texte, calcul de ce qui est atteignable, robot joueur et frise du rythme (squelettes)
+- [x] **J0-E** `dev-outils` — compilateur de cartes en texte, calcul de ce qui est atteignable, robot joueur et frise du rythme (squelettes)
 - [x] **J0-F** `dev-monde` — une carte affichée, déplacement au toucher, caméra, obscurité et lueur ; mesure du coût des lumières
 - [x] **J0-G** `dev-interface` — écran-titre, barre du bas, boîte de dialogue, manifeste d'installation, message d'installation pour iPhone
 - [ ] **J0-H** `audio` — lecteur de musique et de sons (déblocage au premier toucher, formats m4a et mp3), page d'écoute des candidates
