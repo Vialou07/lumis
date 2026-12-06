@@ -10,7 +10,7 @@ for (const lum of ['masque', 'lumieres']) {
   await c.send('Emulation.setCPUThrottlingRate', { rate: Number(process.argv[2] ?? 4) });
   await p.goto(`http://127.0.0.1:5198/?lum=${lum}`);
   await p.waitForFunction(() => window.__lumis?.pret, null, { timeout: 30000 });
-  await p.evaluate(() => window.__lumis.allerA(22, 16));
+  await p.evaluate(() => window.__lumis.allerA(8, 9));
   const r = await p.evaluate(() => new Promise((res) => {
     const d = []; let t0 = performance.now(); const fin = t0 + 4000;
     const f = (t) => { d.push(t - t0); t0 = t; t < fin ? requestAnimationFrame(f) : res(d); };
