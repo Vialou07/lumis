@@ -2068,10 +2068,10 @@
      "rmsDb": -20.4
     },
     "mp3": {
-     "octets": 4601,
+     "octets": 2516,
      "decalageMs": 8,
-     "dureeS": 0.2,
-     "rmsDb": -20.2
+     "dureeS": 0.115,
+     "rmsDb": -17.9
     }
    }
   },
@@ -2156,6 +2156,342 @@
      "decalageMs": 12,
      "dureeS": 1.918,
      "rmsDb": -18
+    }
+   }
+  },
+  {
+   "id": "geste_braises",
+   "titre": "Geste Cendrelet : gerbe de braises (crepitement qui s envole)",
+   "dureeS": 0.55,
+   "picDb": -2.2,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 9722,
+     "decalageMs": 9,
+     "dureeS": 0.557,
+     "rmsDb": -19.2
+    },
+    "mp3": {
+     "octets": 10022,
+     "decalageMs": 12,
+     "dureeS": 0.55,
+     "rmsDb": -19.3
+    }
+   }
+  },
+  {
+   "id": "geste_fouet",
+   "titre": "Geste Pousselin : fouet de lierre (sifflement puis claque)",
+   "dureeS": 0.4,
+   "picDb": -2.2,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 7469,
+     "decalageMs": 10,
+     "dureeS": 0.418,
+     "rmsDb": -20.7
+    },
+    "mp3": {
+     "octets": 5852,
+     "decalageMs": 12,
+     "dureeS": 0.324,
+     "rmsDb": -19.8
+    }
+   }
+  },
+  {
+   "id": "geste_vague",
+   "titre": "Geste Bruinet : vague qui se leve et roule",
+   "dureeS": 0.8,
+   "picDb": -3.7,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 13853,
+     "decalageMs": 10,
+     "dureeS": 0.813,
+     "rmsDb": -19.3
+    },
+    "mp3": {
+     "octets": 12107,
+     "decalageMs": 12,
+     "dureeS": 0.716,
+     "rmsDb": -18.8
+    }
+   }
+  },
+  {
+   "id": "elan_vif",
+   "titre": "Elan vif : petit fwip",
+   "dureeS": 0.16,
+   "picDb": -5.8,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 3338,
+     "decalageMs": 9,
+     "dureeS": 0.163,
+     "rmsDb": -19.7
+    },
+    "mp3": {
+     "octets": 3767,
+     "decalageMs": 11,
+     "dureeS": 0.16,
+     "rmsDb": -19.8
+    }
+   }
+  },
+  {
+   "id": "elan_lourd",
+   "titre": "Elan lourd : le corps se ramasse",
+   "dureeS": 0.4,
+   "picDb": -5.2,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 7469,
+     "decalageMs": 10,
+     "dureeS": 0.418,
+     "rmsDb": -19.5
+    },
+    "mp3": {
+     "octets": 5852,
+     "decalageMs": 12,
+     "dureeS": 0.324,
+     "rmsDb": -18.4
+    }
+   }
+  },
+  {
+   "id": "impact_solide_1",
+   "titre": "Impact solide, variante 1",
+   "dureeS": 0.28,
+   "picDb": -1.7,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 5591,
+     "decalageMs": 10,
+     "dureeS": 0.302,
+     "rmsDb": -21.4
+    },
+    "mp3": {
+     "octets": 3767,
+     "decalageMs": 8,
+     "dureeS": 0.194,
+     "rmsDb": -18.4
+    }
+   }
+  },
+  {
+   "id": "impact_solide_2",
+   "titre": "Impact solide, variante 2",
+   "dureeS": 0.28,
+   "picDb": -1.9,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 5591,
+     "decalageMs": 10,
+     "dureeS": 0.302,
+     "rmsDb": -21.8
+    },
+    "mp3": {
+     "octets": 3767,
+     "decalageMs": 8,
+     "dureeS": 0.194,
+     "rmsDb": -18.5
+    }
+   }
+  },
+  {
+   "id": "impact_faible_1",
+   "titre": "Impact faible, variante 1",
+   "dureeS": 0.16,
+   "picDb": -2,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 3338,
+     "decalageMs": 10,
+     "dureeS": 0.163,
+     "rmsDb": -23.6
+    },
+    "mp3": {
+     "octets": 3767,
+     "decalageMs": 8,
+     "dureeS": 0.16,
+     "rmsDb": -21
+    }
+   }
+  },
+  {
+   "id": "impact_faible_2",
+   "titre": "Impact faible, variante 2",
+   "dureeS": 0.16,
+   "picDb": -4.7,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 3338,
+     "decalageMs": 10,
+     "dureeS": 0.163,
+     "rmsDb": -23.4
+    },
+    "mp3": {
+     "octets": 3767,
+     "decalageMs": 8,
+     "dureeS": 0.16,
+     "rmsDb": -20.8
+    }
+   }
+  },
+  {
+   "id": "ko_lumiere",
+   "titre": "KO : la creature se dissout en lumiere",
+   "dureeS": 1.7,
+   "picDb": -5.5,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 28498,
+     "decalageMs": 10,
+     "dureeS": 1.718,
+     "rmsDb": -19.1
+    },
+    "mp3": {
+     "octets": 26702,
+     "decalageMs": 12,
+     "dureeS": 1.63,
+     "rmsDb": -18.8
+    }
+   }
+  },
+  {
+   "id": "joie",
+   "titre": "Joie : petit arpege qui rebondit",
+   "dureeS": 0.95,
+   "picDb": -5.2,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 16106,
+     "decalageMs": 10,
+     "dureeS": 0.952,
+     "rmsDb": -19.2
+    },
+    "mp3": {
+     "octets": 16277,
+     "decalageMs": 12,
+     "dureeS": 0.95,
+     "rmsDb": -19.1
+    }
+   }
+  },
+  {
+   "id": "touche_cendrelet",
+   "titre": "Toucher Cendrelet : petit bond pétillant",
+   "dureeS": 0.45,
+   "picDb": -3,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 8220,
+     "decalageMs": 10,
+     "dureeS": 0.464,
+     "rmsDb": -20.1
+    },
+    "mp3": {
+     "octets": 8354,
+     "decalageMs": 12,
+     "dureeS": 0.45,
+     "rmsDb": -19.7
+    }
+   }
+  },
+  {
+   "id": "touche_pousselin",
+   "titre": "Toucher Pousselin : la fleur se ferme (boing, ploc)",
+   "dureeS": 0.4,
+   "picDb": -8.1,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 7469,
+     "decalageMs": 10,
+     "dureeS": 0.418,
+     "rmsDb": -21.1
+    },
+    "mp3": {
+     "octets": 5852,
+     "decalageMs": 11,
+     "dureeS": 0.324,
+     "rmsDb": -19.7
+    }
+   }
+  },
+  {
+   "id": "touche_bruinet",
+   "titre": "Toucher Bruinet : grognement doux et brume",
+   "dureeS": 0.75,
+   "picDb": -6.9,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 13102,
+     "decalageMs": 10,
+     "dureeS": 0.766,
+     "rmsDb": -20.5
+    },
+    "mp3": {
+     "octets": 13358,
+     "decalageMs": 12,
+     "dureeS": 0.75,
+     "rmsDb": -20.2
+    }
+   }
+  },
+  {
+   "id": "veiller",
+   "titre": "Veiller : lueur qui baisse, coeur lent (2,4 s, finit en silence : se rejoue en boucle)",
+   "dureeS": 2.4,
+   "picDb": -2,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 39764,
+     "decalageMs": 10,
+     "dureeS": 2.415,
+     "rmsDb": -21.9
+    },
+    "mp3": {
+     "octets": 37544,
+     "decalageMs": 12,
+     "dureeS": 2.31,
+     "rmsDb": -21.7
+    }
+   }
+  },
+  {
+   "id": "cri_goutte",
+   "titre": "Cri de goutte : cri timide d une creature d eau",
+   "dureeS": 0.4,
+   "picDb": -9.1,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 7469,
+     "decalageMs": 10,
+     "dureeS": 0.418,
+     "rmsDb": -19.9
+    },
+    "mp3": {
+     "octets": 6269,
+     "decalageMs": 12,
+     "dureeS": 0.35,
+     "rmsDb": -18.6
     }
    }
   }
