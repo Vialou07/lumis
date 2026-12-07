@@ -1864,6 +1864,258 @@
      "rmsDb": -21.4
     }
    }
+  },
+  {
+   "id": "rythme_juste",
+   "titre": "Rythme : juste (clochette montante)",
+   "dureeS": 0.75,
+   "picDb": -4.8,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 13102,
+     "decalageMs": 10,
+     "dureeS": 0.766,
+     "rmsDb": -19.3
+    },
+    "mp3": {
+     "octets": 13358,
+     "decalageMs": 12,
+     "dureeS": 0.75,
+     "rmsDb": -19
+    }
+   }
+  },
+  {
+   "id": "rythme_tot",
+   "titre": "Rythme : trop tot (petit bruit sourd)",
+   "dureeS": 0.2,
+   "picDb": -8.9,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 4089,
+     "decalageMs": 10,
+     "dureeS": 0.209,
+     "rmsDb": -22.5
+    },
+    "mp3": {
+     "octets": 2516,
+     "decalageMs": 12,
+     "dureeS": 0.115,
+     "rmsDb": -19.1
+    }
+   }
+  },
+  {
+   "id": "rythme_tard",
+   "titre": "Rythme : trop tard (souffle qui retombe)",
+   "dureeS": 0.55,
+   "picDb": -3.8,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 9722,
+     "decalageMs": 10,
+     "dureeS": 0.557,
+     "rmsDb": -19.5
+    },
+    "mp3": {
+     "octets": 10022,
+     "decalageMs": 10,
+     "dureeS": 0.55,
+     "rmsDb": -19.6
+    }
+   }
+  },
+  {
+   "id": "recrue",
+   "titre": "Recrue : accord lumineux",
+   "dureeS": 1.15,
+   "picDb": -5.4,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 19854,
+     "decalageMs": 10,
+     "dureeS": 1.161,
+     "rmsDb": -18.7
+    },
+    "mp3": {
+     "octets": 19613,
+     "decalageMs": 12,
+     "dureeS": 1.15,
+     "rmsDb": -18.6
+    }
+   }
+  },
+  {
+   "id": "cri_pip",
+   "titre": "Cri de Pousselin : pip",
+   "dureeS": 0.3,
+   "picDb": -11.3,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 5591,
+     "decalageMs": 10,
+     "dureeS": 0.302,
+     "rmsDb": -21.6
+    },
+    "mp3": {
+     "octets": 4184,
+     "decalageMs": 12,
+     "dureeS": 0.22,
+     "rmsDb": -19.6
+    }
+   }
+  },
+  {
+   "id": "cri_plouf",
+   "titre": "Cri de Pousselin : plouf",
+   "dureeS": 0.3,
+   "picDb": -7.7,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 5591,
+     "decalageMs": 10,
+     "dureeS": 0.302,
+     "rmsDb": -23.6
+    },
+    "mp3": {
+     "octets": 4184,
+     "decalageMs": 12,
+     "dureeS": 0.22,
+     "rmsDb": -21.3
+    }
+   }
+  },
+  {
+   "id": "cri_pop",
+   "titre": "Cri de Pousselin : pop",
+   "dureeS": 0.3,
+   "picDb": -5.1,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 5591,
+     "decalageMs": 10,
+     "dureeS": 0.302,
+     "rmsDb": -21.6
+    },
+    "mp3": {
+     "octets": 4184,
+     "decalageMs": 9,
+     "dureeS": 0.22,
+     "rmsDb": -19.1
+    }
+   }
+  },
+  {
+   "id": "tamiser",
+   "titre": "Tamiser : lueur qui s eteint, yeux qui s ouvrent",
+   "dureeS": 1.3,
+   "picDb": -6.1,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 21739,
+     "decalageMs": 10,
+     "dureeS": 1.3,
+     "rmsDb": -19
+    },
+    "mp3": {
+     "octets": 20447,
+     "decalageMs": 12,
+     "dureeS": 1.239,
+     "rmsDb": -18.6
+    }
+   }
+  },
+  {
+   "id": "haie",
+   "titre": "Haie : epines qui crepitent, braises qui s ouvrent",
+   "dureeS": 1.29,
+   "picDb": -6.8,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 22014,
+     "decalageMs": 71,
+     "dureeS": 1.3,
+     "rmsDb": -20.9
+    },
+    "mp3": {
+     "octets": 20030,
+     "decalageMs": 10,
+     "dureeS": 1.213,
+     "rmsDb": -20.7
+    }
+   }
+  },
+  {
+   "id": "pas_herbe_1",
+   "titre": "Pas dans l herbe 1",
+   "dureeS": 0.2,
+   "picDb": -11.1,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 4089,
+     "decalageMs": 10,
+     "dureeS": 0.209,
+     "rmsDb": -27.6
+    },
+    "mp3": {
+     "octets": 4601,
+     "decalageMs": 10,
+     "dureeS": 0.2,
+     "rmsDb": -27.1
+    }
+   }
+  },
+  {
+   "id": "pas_herbe_2",
+   "titre": "Pas dans l herbe 2",
+   "dureeS": 0.2,
+   "picDb": -11,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 4089,
+     "decalageMs": 10,
+     "dureeS": 0.209,
+     "rmsDb": -27.8
+    },
+    "mp3": {
+     "octets": 4601,
+     "decalageMs": 10,
+     "dureeS": 0.2,
+     "rmsDb": -27.3
+    }
+   }
+  },
+  {
+   "id": "pas_herbe_3",
+   "titre": "Pas dans l herbe 3",
+   "dureeS": 0.2,
+   "picDb": -12.7,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 4089,
+     "decalageMs": 10,
+     "dureeS": 0.209,
+     "rmsDb": -27.7
+    },
+    "mp3": {
+     "octets": 4601,
+     "decalageMs": 11,
+     "dureeS": 0.2,
+     "rmsDb": -27.1
+    }
+   }
   }
  ]
 }
