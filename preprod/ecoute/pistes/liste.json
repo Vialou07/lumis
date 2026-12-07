@@ -2494,6 +2494,322 @@
      "rmsDb": -18.6
     }
    }
+  },
+  {
+   "id": "frou",
+   "titre": "Frou : fuite dans l herbe (froissement qui s eloigne)",
+   "dureeS": 0.45,
+   "picDb": -4.9,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 8220,
+     "decalageMs": 10,
+     "dureeS": 0.464,
+     "rmsDb": -22
+    },
+    "mp3": {
+     "octets": 8354,
+     "decalageMs": 9,
+     "dureeS": 0.45,
+     "rmsDb": -21.9
+    }
+   }
+  },
+  {
+   "id": "pff",
+   "titre": "Pff : bouffee d air ratee (combat)",
+   "dureeS": 0.3,
+   "picDb": -7.8,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 5591,
+     "decalageMs": 10,
+     "dureeS": 0.302,
+     "rmsDb": -22.7
+    },
+    "mp3": {
+     "octets": 4184,
+     "decalageMs": 9,
+     "dureeS": 0.22,
+     "rmsDb": -21.3
+    }
+   }
+  },
+  {
+   "id": "touche_gouttelin",
+   "titre": "Toucher Gouttelin : sursaut timide, plic de goutte",
+   "dureeS": 0.5,
+   "picDb": -6,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 8971,
+     "decalageMs": 10,
+     "dureeS": 0.511,
+     "rmsDb": -20.1
+    },
+    "mp3": {
+     "octets": 7520,
+     "decalageMs": 12,
+     "dureeS": 0.429,
+     "rmsDb": -18.9
+    }
+   }
+  },
+  {
+   "id": "touche_bondine",
+   "titre": "Toucher Bondine : bond leger puis reception",
+   "dureeS": 0.5,
+   "picDb": -5.9,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 8971,
+     "decalageMs": 10,
+     "dureeS": 0.511,
+     "rmsDb": -20.3
+    },
+    "mp3": {
+     "octets": 7520,
+     "decalageMs": 12,
+     "dureeS": 0.429,
+     "rmsDb": -19.2
+    }
+   }
+  },
+  {
+   "id": "touche_lumignon",
+   "titre": "Toucher Lumignon : bourdonnement vif et etincelle",
+   "dureeS": 0.6,
+   "picDb": -5.5,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 10473,
+     "decalageMs": 10,
+     "dureeS": 0.604,
+     "rmsDb": -19.8
+    },
+    "mp3": {
+     "octets": 9188,
+     "decalageMs": 12,
+     "dureeS": 0.533,
+     "rmsDb": -19.1
+    }
+   }
+  },
+  {
+   "id": "cri_bzi",
+   "titre": "Cri de Lumignon : bzi",
+   "dureeS": 0.45,
+   "picDb": -7.6,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 8220,
+     "decalageMs": 10,
+     "dureeS": 0.464,
+     "rmsDb": -21.2
+    },
+    "mp3": {
+     "octets": 8354,
+     "decalageMs": 12,
+     "dureeS": 0.45,
+     "rmsDb": -20.9
+    }
+   }
+  },
+  {
+   "id": "cri_zip",
+   "titre": "Cri de Lumignon : zip",
+   "dureeS": 0.4,
+   "picDb": -7.7,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 7469,
+     "decalageMs": 10,
+     "dureeS": 0.418,
+     "rmsDb": -21.3
+    },
+    "mp3": {
+     "octets": 5852,
+     "decalageMs": 12,
+     "dureeS": 0.324,
+     "rmsDb": -20.1
+    }
+   }
+  },
+  {
+   "id": "cri_zou",
+   "titre": "Cri de Lumignon : zou",
+   "dureeS": 0.5,
+   "picDb": -5.5,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 8971,
+     "decalageMs": 10,
+     "dureeS": 0.511,
+     "rmsDb": -19.9
+    },
+    "mp3": {
+     "octets": 7520,
+     "decalageMs": 12,
+     "dureeS": 0.429,
+     "rmsDb": -19
+    }
+   }
+  },
+  {
+   "id": "ambiance_nuit",
+   "titre": "Ambiance de nuit en boucle (vent, grillons lointains, une chouette) : 36 s",
+   "dureeS": 36,
+   "picDb": -7.6,
+   "origine": "synthese",
+   "boucle": true,
+   "formats": {
+    "m4a": {
+     "octets": 583481,
+     "decalageMs": 10,
+     "dureeS": 36.014,
+     "rmsDb": -23
+    },
+    "mp3": {
+     "octets": 574223,
+     "decalageMs": 12,
+     "dureeS": 35.929,
+     "rmsDb": -23.1
+    }
+   }
+  },
+  {
+   "id": "cri_petit_1",
+   "titre": "Cri de petite bete 1 : deux piaulements qui montent",
+   "dureeS": 0.5,
+   "picDb": -9.8,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 8971,
+     "decalageMs": 10,
+     "dureeS": 0.511,
+     "rmsDb": -23.3
+    },
+    "mp3": {
+     "octets": 7520,
+     "decalageMs": 12,
+     "dureeS": 0.429,
+     "rmsDb": -22.1
+    }
+   }
+  },
+  {
+   "id": "cri_petit_2",
+   "titre": "Cri de petite bete 2 : couinement qui descend",
+   "dureeS": 0.5,
+   "picDb": -7.6,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 8971,
+     "decalageMs": 10,
+     "dureeS": 0.511,
+     "rmsDb": -24
+    },
+    "mp3": {
+     "octets": 7520,
+     "decalageMs": 10,
+     "dureeS": 0.429,
+     "rmsDb": -22.3
+    }
+   }
+  },
+  {
+   "id": "cri_petit_3",
+   "titre": "Cri de petite bete 3 : petit trille a trois notes",
+   "dureeS": 0.5,
+   "picDb": -9.8,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 8971,
+     "decalageMs": 10,
+     "dureeS": 0.511,
+     "rmsDb": -22.3
+    },
+    "mp3": {
+     "octets": 7520,
+     "decalageMs": 10,
+     "dureeS": 0.429,
+     "rmsDb": -21.2
+    }
+   }
+  },
+  {
+   "id": "cri_hop",
+   "titre": "Cri de Bondine : hop",
+   "dureeS": 0.5,
+   "picDb": -7.8,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 8971,
+     "decalageMs": 10,
+     "dureeS": 0.511,
+     "rmsDb": -23.8
+    },
+    "mp3": {
+     "octets": 7520,
+     "decalageMs": 9,
+     "dureeS": 0.429,
+     "rmsDb": -22.3
+    }
+   }
+  },
+  {
+   "id": "cri_hip",
+   "titre": "Cri de Bondine : hip",
+   "dureeS": 0.5,
+   "picDb": -8.3,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 8971,
+     "decalageMs": 10,
+     "dureeS": 0.511,
+     "rmsDb": -24.5
+    },
+    "mp3": {
+     "octets": 7520,
+     "decalageMs": 9,
+     "dureeS": 0.429,
+     "rmsDb": -23
+    }
+   }
+  },
+  {
+   "id": "cri_hup",
+   "titre": "Cri de Bondine : hup",
+   "dureeS": 0.5,
+   "picDb": -7.3,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 8971,
+     "decalageMs": 10,
+     "dureeS": 0.511,
+     "rmsDb": -22.7
+    },
+    "mp3": {
+     "octets": 7520,
+     "decalageMs": 11,
+     "dureeS": 0.429,
+     "rmsDb": -21.3
+    }
+   }
   }
  ]
 }
