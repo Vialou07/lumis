@@ -2058,20 +2058,20 @@
    "id": "pas_herbe_1",
    "titre": "Pas dans l herbe 1",
    "dureeS": 0.2,
-   "picDb": -11.1,
+   "picDb": -4.8,
    "origine": "synthese",
    "formats": {
     "m4a": {
      "octets": 4089,
      "decalageMs": 10,
      "dureeS": 0.209,
-     "rmsDb": -27.6
+     "rmsDb": -20.4
     },
     "mp3": {
      "octets": 4601,
-     "decalageMs": 10,
+     "decalageMs": 8,
      "dureeS": 0.2,
-     "rmsDb": -27.1
+     "rmsDb": -20.2
     }
    }
   },
@@ -2079,20 +2079,20 @@
    "id": "pas_herbe_2",
    "titre": "Pas dans l herbe 2",
    "dureeS": 0.2,
-   "picDb": -11,
+   "picDb": -5.7,
    "origine": "synthese",
    "formats": {
     "m4a": {
      "octets": 4089,
      "decalageMs": 10,
      "dureeS": 0.209,
-     "rmsDb": -27.8
+     "rmsDb": -20.4
     },
     "mp3": {
      "octets": 4601,
-     "decalageMs": 10,
+     "decalageMs": 9,
      "dureeS": 0.2,
-     "rmsDb": -27.3
+     "rmsDb": -20
     }
    }
   },
@@ -2100,20 +2100,62 @@
    "id": "pas_herbe_3",
    "titre": "Pas dans l herbe 3",
    "dureeS": 0.2,
-   "picDb": -12.7,
+   "picDb": -4.9,
    "origine": "synthese",
    "formats": {
     "m4a": {
      "octets": 4089,
      "decalageMs": 10,
      "dureeS": 0.209,
-     "rmsDb": -27.7
+     "rmsDb": -20.4
     },
     "mp3": {
-     "octets": 4601,
-     "decalageMs": 11,
-     "dureeS": 0.2,
-     "rmsDb": -27.1
+     "octets": 2516,
+     "decalageMs": 9,
+     "dureeS": 0.115,
+     "rmsDb": -17.8
+    }
+   }
+  },
+  {
+   "id": "bourrasque",
+   "titre": "Bourrasque : rafale qui monte et retombe",
+   "dureeS": 1.49,
+   "picDb": -4.4,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 25118,
+     "decalageMs": 0,
+     "dureeS": 1.509,
+     "rmsDb": -18.9
+    },
+    "mp3": {
+     "octets": 23366,
+     "decalageMs": 12,
+     "dureeS": 1.421,
+     "rmsDb": -18.8
+    }
+   }
+  },
+  {
+   "id": "cascade",
+   "titre": "Cascade : fanaux qui se rallument en chaine",
+   "dureeS": 2,
+   "picDb": -5.4,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 33692,
+     "decalageMs": 10,
+     "dureeS": 2.02,
+     "rmsDb": -18.3
+    },
+    "mp3": {
+     "octets": 31289,
+     "decalageMs": 12,
+     "dureeS": 1.918,
+     "rmsDb": -18
     }
    }
   }
