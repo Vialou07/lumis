@@ -1,0 +1,22 @@
+[
+ {
+  "id": "cendrelet_c",
+  "nom": "Cendrelet",
+  "note": "base, Hunyuan (HY)"
+ },
+ {
+  "id": "cendrelet_a",
+  "nom": "Cendrelet A",
+  "note": "esprit de braise (SF3D)"
+ },
+ {
+  "id": "cendrelet_b",
+  "nom": "Cendrelet B",
+  "note": "renard de braise (SF3D)"
+ },
+ {
+  "id": "cendrelet_c_sf3d",
+  "nom": "Cendrelet C",
+  "note": "même dessin, SF3D"
+ }
+]
