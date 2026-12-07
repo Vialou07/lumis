@@ -2810,6 +2810,174 @@
      "rmsDb": -21.3
     }
    }
+  },
+  {
+   "id": "trouvaille_1",
+   "titre": "Trouvaille 1 : petite lueur qui monte (deux notes)",
+   "dureeS": 0.6,
+   "picDb": -5.8,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 10473,
+     "decalageMs": 10,
+     "dureeS": 0.604,
+     "rmsDb": -19.1
+    },
+    "mp3": {
+     "octets": 9188,
+     "decalageMs": 12,
+     "dureeS": 0.533,
+     "rmsDb": -18.4
+    }
+   }
+  },
+  {
+   "id": "trouvaille_2",
+   "titre": "Trouvaille 2 : petite lueur qui monte (trois notes)",
+   "dureeS": 0.6,
+   "picDb": -5.6,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 10540,
+     "decalageMs": 10,
+     "dureeS": 0.604,
+     "rmsDb": -18.9
+    },
+    "mp3": {
+     "octets": 9188,
+     "decalageMs": 12,
+     "dureeS": 0.533,
+     "rmsDb": -18.2
+    }
+   }
+  },
+  {
+   "id": "enigme",
+   "titre": "Enigme : les fleurs-lanternes sortent (balayage lumineux)",
+   "dureeS": 0.9,
+   "picDb": -4.2,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 15355,
+     "decalageMs": 10,
+     "dureeS": 0.906,
+     "rmsDb": -19.1
+    },
+    "mp3": {
+     "octets": 14192,
+     "decalageMs": 12,
+     "dureeS": 0.847,
+     "rmsDb": -18.8
+    }
+   }
+  },
+  {
+   "id": "enigme_1",
+   "titre": "Enigme : note de la fleur 1",
+   "dureeS": 0.55,
+   "picDb": -4.5,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 9722,
+     "decalageMs": 10,
+     "dureeS": 0.557,
+     "rmsDb": -19.4
+    },
+    "mp3": {
+     "octets": 10022,
+     "decalageMs": 11,
+     "dureeS": 0.55,
+     "rmsDb": -19
+    }
+   }
+  },
+  {
+   "id": "enigme_2",
+   "titre": "Enigme : note de la fleur 2",
+   "dureeS": 0.55,
+   "picDb": -5,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 9722,
+     "decalageMs": 10,
+     "dureeS": 0.557,
+     "rmsDb": -19.4
+    },
+    "mp3": {
+     "octets": 10022,
+     "decalageMs": 11,
+     "dureeS": 0.55,
+     "rmsDb": -19
+    }
+   }
+  },
+  {
+   "id": "enigme_3",
+   "titre": "Enigme : note de la fleur 3",
+   "dureeS": 0.55,
+   "picDb": -5.5,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 9722,
+     "decalageMs": 10,
+     "dureeS": 0.557,
+     "rmsDb": -19.4
+    },
+    "mp3": {
+     "octets": 10022,
+     "decalageMs": 10,
+     "dureeS": 0.55,
+     "rmsDb": -18.9
+    }
+   }
+  },
+  {
+   "id": "enigme_fin",
+   "titre": "Enigme resolue : accord lumineux qui s ouvre (1,2 s)",
+   "dureeS": 1.2,
+   "picDb": -4.2,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 20237,
+     "decalageMs": 10,
+     "dureeS": 1.207,
+     "rmsDb": -18.8
+    },
+    "mp3": {
+     "octets": 18779,
+     "decalageMs": 12,
+     "dureeS": 1.134,
+     "rmsDb": -18.5
+    }
+   }
+  },
+  {
+   "id": "nouveau_journal",
+   "titre": "Nouvelle au journal : page qui se tourne et clochette",
+   "dureeS": 0.99,
+   "picDb": -2,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 17017,
+     "decalageMs": 6,
+     "dureeS": 0.998,
+     "rmsDb": -19.5
+    },
+    "mp3": {
+     "octets": 15860,
+     "decalageMs": 12,
+     "dureeS": 0.951,
+     "rmsDb": -19.3
+    }
+   }
   }
  ]
 }
