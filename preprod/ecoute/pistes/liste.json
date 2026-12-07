@@ -2978,6 +2978,553 @@
      "rmsDb": -19.3
     }
    }
+  },
+  {
+   "id": "ambiance_nuit_voile",
+   "titre": "Ambiance de nuit sourde (voile mis) : vent etouffe, 36 s",
+   "dureeS": 36,
+   "picDb": -10.4,
+   "origine": "synthese",
+   "boucle": true,
+   "formats": {
+    "m4a": {
+     "octets": 583379,
+     "decalageMs": 11,
+     "dureeS": 36.014,
+     "rmsDb": -25
+    },
+    "mp3": {
+     "octets": 574223,
+     "decalageMs": 12,
+     "dureeS": 35.929,
+     "rmsDb": -25
+    }
+   }
+  },
+  {
+   "id": "pas_terre_1",
+   "titre": "Pas candidat A, terre feutree, prise 1",
+   "dureeS": 0.3,
+   "picDb": -15.9,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 5591,
+     "decalageMs": 9,
+     "dureeS": 0.302,
+     "rmsDb": -32.5
+    },
+    "mp3": {
+     "octets": 4184,
+     "decalageMs": 12,
+     "dureeS": 0.22,
+     "rmsDb": -31.2
+    }
+   }
+  },
+  {
+   "id": "pas_terre_2",
+   "titre": "Pas candidat A, terre feutree, prise 2",
+   "dureeS": 0.3,
+   "picDb": -17.4,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 5591,
+     "decalageMs": 9,
+     "dureeS": 0.302,
+     "rmsDb": -32.4
+    },
+    "mp3": {
+     "octets": 4184,
+     "decalageMs": 12,
+     "dureeS": 0.22,
+     "rmsDb": -31.1
+    }
+   }
+  },
+  {
+   "id": "pas_terre_3",
+   "titre": "Pas candidat A, terre feutree, prise 3",
+   "dureeS": 0.3,
+   "picDb": -16.6,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 5591,
+     "decalageMs": 9,
+     "dureeS": 0.302,
+     "rmsDb": -32.2
+    },
+    "mp3": {
+     "octets": 4184,
+     "decalageMs": 12,
+     "dureeS": 0.22,
+     "rmsDb": -31.1
+    }
+   }
+  },
+  {
+   "id": "pas_feuilles_1",
+   "titre": "Pas candidat B, feuilles seches discretes, prise 1",
+   "dureeS": 0.34,
+   "picDb": -18.7,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 6342,
+     "decalageMs": 4,
+     "dureeS": 0.348,
+     "rmsDb": -34.4
+    },
+    "mp3": {
+     "octets": 6686,
+     "decalageMs": 11,
+     "dureeS": 0.34,
+     "rmsDb": -34.4
+    }
+   }
+  },
+  {
+   "id": "pas_feuilles_2",
+   "titre": "Pas candidat B, feuilles seches discretes, prise 2",
+   "dureeS": 0.34,
+   "picDb": -16.5,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 6342,
+     "decalageMs": 6,
+     "dureeS": 0.348,
+     "rmsDb": -34.6
+    },
+    "mp3": {
+     "octets": 6686,
+     "decalageMs": 12,
+     "dureeS": 0.34,
+     "rmsDb": -34.6
+    }
+   }
+  },
+  {
+   "id": "pas_feuilles_3",
+   "titre": "Pas candidat B, feuilles seches discretes, prise 3",
+   "dureeS": 0.34,
+   "picDb": -16,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 6342,
+     "decalageMs": 3,
+     "dureeS": 0.348,
+     "rmsDb": -35.3
+    },
+    "mp3": {
+     "octets": 6686,
+     "decalageMs": 13,
+     "dureeS": 0.34,
+     "rmsDb": -35.3
+    }
+   }
+  },
+  {
+   "id": "pas_mousse_1",
+   "titre": "Pas candidat C, mousse humide, prise 1",
+   "dureeS": 0.33,
+   "picDb": -17.5,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 6342,
+     "decalageMs": 0,
+     "dureeS": 0.348,
+     "rmsDb": -33.3
+    },
+    "mp3": {
+     "octets": 6686,
+     "decalageMs": 12,
+     "dureeS": 0.332,
+     "rmsDb": -33.2
+    }
+   }
+  },
+  {
+   "id": "pas_mousse_2",
+   "titre": "Pas candidat C, mousse humide, prise 2",
+   "dureeS": 0.33,
+   "picDb": -17.9,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 6342,
+     "decalageMs": 0,
+     "dureeS": 0.348,
+     "rmsDb": -33.2
+    },
+    "mp3": {
+     "octets": 6686,
+     "decalageMs": 12,
+     "dureeS": 0.333,
+     "rmsDb": -33.2
+    }
+   }
+  },
+  {
+   "id": "pas_mousse_3",
+   "titre": "Pas candidat C, mousse humide, prise 3",
+   "dureeS": 0.33,
+   "picDb": -17.2,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 6342,
+     "decalageMs": 0,
+     "dureeS": 0.348,
+     "rmsDb": -33.2
+    },
+    "mp3": {
+     "octets": 6686,
+     "decalageMs": 13,
+     "dureeS": 0.333,
+     "rmsDb": -33.1
+    }
+   }
+  },
+  {
+   "id": "nuit_lanterne",
+   "titre": "Nuit : allumage de la lanterne (frottement, flamme qui s ouvre)",
+   "dureeS": 1.5,
+   "picDb": -5.7,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 25118,
+     "decalageMs": 10,
+     "dureeS": 1.509,
+     "rmsDb": -22.7
+    },
+    "mp3": {
+     "octets": 23366,
+     "decalageMs": 10,
+     "dureeS": 1.421,
+     "rmsDb": -22.6
+    }
+   }
+  },
+  {
+   "id": "nuit_fil_orange",
+   "titre": "Nuit : fil orange, un battement lent (a repeter toutes les 1,6 s)",
+   "dureeS": 0.45,
+   "picDb": -13.6,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 8220,
+     "decalageMs": 10,
+     "dureeS": 0.464,
+     "rmsDb": -29.1
+    },
+    "mp3": {
+     "octets": 8354,
+     "decalageMs": 12,
+     "dureeS": 0.45,
+     "rmsDb": -28.3
+    }
+   }
+  },
+  {
+   "id": "nuit_fil_rouge",
+   "titre": "Nuit : fil rouge, double battement pressant (a repeter toutes les 0,7 s)",
+   "dureeS": 0.42,
+   "picDb": -14.3,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 7844,
+     "decalageMs": 10,
+     "dureeS": 0.441,
+     "rmsDb": -28.9
+    },
+    "mp3": {
+     "octets": 7937,
+     "decalageMs": 12,
+     "dureeS": 0.42,
+     "rmsDb": -28
+    }
+   }
+  },
+  {
+   "id": "nuit_voile_on",
+   "titre": "Nuit : voile mis sur la lanterne (etoffe qui retombe, lueur qui baisse)",
+   "dureeS": 0.7,
+   "picDb": -9.6,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 12351,
+     "decalageMs": 10,
+     "dureeS": 0.72,
+     "rmsDb": -25.7
+    },
+    "mp3": {
+     "octets": 10439,
+     "decalageMs": 12,
+     "dureeS": 0.612,
+     "rmsDb": -25.2
+    }
+   }
+  },
+  {
+   "id": "nuit_voile_off",
+   "titre": "Nuit : voile retire (etoffe qui se leve, lueur qui revient)",
+   "dureeS": 0.78,
+   "picDb": -8.5,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 13477,
+     "decalageMs": 2,
+     "dureeS": 0.789,
+     "rmsDb": -25
+    },
+    "mp3": {
+     "octets": 11690,
+     "decalageMs": 12,
+     "dureeS": 0.69,
+     "rmsDb": -24.6
+    }
+   }
+  },
+  {
+   "id": "nuit_cache",
+   "titre": "Nuit : cache eclairee (arpege de clochettes, poussiere de lueur)",
+   "dureeS": 1.4,
+   "picDb": -7.8,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 23616,
+     "decalageMs": 10,
+     "dureeS": 1.416,
+     "rmsDb": -24.1
+    },
+    "mp3": {
+     "octets": 21698,
+     "decalageMs": 12,
+     "dureeS": 1.317,
+     "rmsDb": -23.7
+    }
+   }
+  },
+  {
+   "id": "nuit_prise",
+   "titre": "Nuit : creature prise (accord chaud qui monte, etincelle)",
+   "dureeS": 1.7,
+   "picDb": -6.7,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 28498,
+     "decalageMs": 10,
+     "dureeS": 1.718,
+     "rmsDb": -23.4
+    },
+    "mp3": {
+     "octets": 26702,
+     "decalageMs": 12,
+     "dureeS": 1.63,
+     "rmsDb": -23.2
+    }
+   }
+  },
+  {
+   "id": "nuit_tour",
+   "titre": "Nuit : combat, Cendrelet fonce (souffle bref qui file)",
+   "dureeS": 0.3,
+   "picDb": -10.6,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 5591,
+     "decalageMs": 10,
+     "dureeS": 0.302,
+     "rmsDb": -25.8
+    },
+    "mp3": {
+     "octets": 4184,
+     "decalageMs": 12,
+     "dureeS": 0.22,
+     "rmsDb": -24.5
+    }
+   }
+  },
+  {
+   "id": "nuit_coup",
+   "titre": "Nuit : combat, le coup porte (choc sourd, etincelle)",
+   "dureeS": 0.4,
+   "picDb": -5,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 7469,
+     "decalageMs": 10,
+     "dureeS": 0.418,
+     "rmsDb": -26
+    },
+    "mp3": {
+     "octets": 5852,
+     "decalageMs": 9,
+     "dureeS": 0.324,
+     "rmsDb": -24.2
+    }
+   }
+  },
+  {
+   "id": "nuit_amadoue",
+   "titre": "Nuit : creature amadouee (trois notes douces, ronronnement qui s apaise)",
+   "dureeS": 2,
+   "picDb": -9.7,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 33380,
+     "decalageMs": 10,
+     "dureeS": 2.02,
+     "rmsDb": -23.5
+    },
+    "mp3": {
+     "octets": 31289,
+     "decalageMs": 12,
+     "dureeS": 1.918,
+     "rmsDb": -23.2
+    }
+   }
+  },
+  {
+   "id": "nuit_sentinelle",
+   "titre": "Nuit : la sentinelle te repere (note froide, deux notes qui se frottent)",
+   "dureeS": 1.1,
+   "picDb": -7.5,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 18734,
+     "decalageMs": 10,
+     "dureeS": 1.115,
+     "rmsDb": -24.5
+    },
+    "mp3": {
+     "octets": 17111,
+     "decalageMs": 12,
+     "dureeS": 1.03,
+     "rmsDb": -23.8
+    }
+   }
+  },
+  {
+   "id": "nuit_racines",
+   "titre": "Nuit : les racines jaillissent (craquements secs, secousse sourde)",
+   "dureeS": 0.88,
+   "picDb": -6.1,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 14979,
+     "decalageMs": 8,
+     "dureeS": 0.882,
+     "rmsDb": -24.4
+    },
+    "mp3": {
+     "octets": 13358,
+     "decalageMs": 12,
+     "dureeS": 0.795,
+     "rmsDb": -24
+    }
+   }
+  },
+  {
+   "id": "nuit_marais",
+   "titre": "Nuit : le marais, bulles et succion",
+   "dureeS": 0.99,
+   "picDb": -9.4,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 16857,
+     "decalageMs": 0,
+     "dureeS": 0.998,
+     "rmsDb": -25.9
+    },
+    "mp3": {
+     "octets": 15026,
+     "decalageMs": 12,
+     "dureeS": 0.899,
+     "rmsDb": -25.5
+    }
+   }
+  },
+  {
+   "id": "nuit_puits",
+   "titre": "Nuit : retour au puits (goutte dans l eau, echos qui s eloignent)",
+   "dureeS": 2.2,
+   "picDb": -8.2,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 36384,
+     "decalageMs": 10,
+     "dureeS": 2.206,
+     "rmsDb": -24.7
+    },
+    "mp3": {
+     "octets": 34625,
+     "decalageMs": 12,
+     "dureeS": 2.127,
+     "rmsDb": -24.4
+    }
+   }
+  },
+  {
+   "id": "nuit_flamme_eteinte",
+   "titre": "Nuit : la flamme s eteint (souffle, note qui tombe, silence)",
+   "dureeS": 1.8,
+   "picDb": -5,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 30000,
+     "decalageMs": 10,
+     "dureeS": 1.811,
+     "rmsDb": -24.4
+    },
+    "mp3": {
+     "octets": 27953,
+     "decalageMs": 11,
+     "dureeS": 1.709,
+     "rmsDb": -24.1
+    }
+   }
+  },
+  {
+   "id": "nuit_bilan",
+   "titre": "Nuit : bilan, petit theme qui se pose (quatre cloches puis accord)",
+   "dureeS": 2.6,
+   "picDb": -6,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 42768,
+     "decalageMs": 9,
+     "dureeS": 2.601,
+     "rmsDb": -24.6
+    },
+    "mp3": {
+     "octets": 40880,
+     "decalageMs": 12,
+     "dureeS": 2.519,
+     "rmsDb": -24.4
+    }
+   }
   }
  ]
 }

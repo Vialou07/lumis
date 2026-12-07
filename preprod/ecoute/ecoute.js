@@ -37,8 +37,17 @@ fetch('pistes/liste.json').then((r) => r.json()).then((liste) => {
   }
   if (liste.effets?.length) {
     cont.append(el('h2', '', 'Bruitages'), el('p', 'aide', 'Un bruitage par action : touche pour ecouter. Dis lesquels changer.'));
+    const PAS = [['terre', 'A : terre feutree'], ['feuilles', 'B : feuilles seches discretes'], ['mousse', 'C : mousse humide']];
+    const estPas = (e) => PAS.some(([k]) => e.id.startsWith(`pas_${k}_`));
+    const ext = new Audio().canPlayType('audio/mp4') ? 'm4a' : 'mp3';
+    if (liste.effets.some(estPas)) {
+      cont.append(el('h2', '', 'Pas de la nuit (candidats, rien n est branche dans le jeu)'), el('p', 'aide', 'Chaque bouton joue six pas de suite, trois prises tirees a tour de role, tres bas (les ecouter avec le volume du telephone un peu plus haut que d habitude). Dis A, B ou C, ou aucun.'));
+      const pe = el('div', 'effets'); let minuteur = 0;
+      for (const [k, nom] of PAS) { const b = el('button', 'gris', nom); b.onclick = () => { clearInterval(minuteur); let i = 0; const pas = () => { if (i >= 6) { clearInterval(minuteur); return; } new Audio(`pistes/effets/pas_${k}_${[1, 2, 3, 2, 1, 3][i++]}.${ext}`).play(); }; pas(); minuteur = setInterval(pas, 520); }; pe.append(b); }
+      cont.append(pe); cont.append(el('h2', '', 'Autres bruitages'));
+    }
     const ef = el('div', 'effets');
-    for (const e of liste.effets) { const b = el('button', 'gris', e.titre); b.onclick = () => { const a = new Audio(`pistes/effets/${e.id}.${new Audio().canPlayType('audio/mp4') ? 'm4a' : 'mp3'}`); a.play(); }; ef.append(b); }
+    for (const e of liste.effets.filter((e) => !estPas(e))) { const b = el('button', 'gris', e.titre); b.onclick = () => { const a = new Audio(`pistes/effets/${e.id}.${new Audio().canPlayType('audio/mp4') ? 'm4a' : 'mp3'}`); a.play(); }; ef.append(b); }
     cont.append(ef);
   }
   exporter();
