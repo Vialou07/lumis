@@ -3547,6 +3547,972 @@
      "rmsDb": -23.1
     }
    }
+  },
+  {
+   "id": "cb_ann_griffe",
+   "titre": "Combat : annonce Griffe (trois grattements aigus qui filent)",
+   "dureeS": 0.5,
+   "picDb": -13.3,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 8971,
+     "decalageMs": 10,
+     "dureeS": 0.511,
+     "rmsDb": -29.3
+    },
+    "mp3": {
+     "octets": 7520,
+     "decalageMs": 12,
+     "dureeS": 0.429,
+     "rmsDb": -28.6
+    }
+   }
+  },
+  {
+   "id": "cb_ann_croc",
+   "titre": "Combat : annonce Croc lourd (grondement grave, deux coups sourds)",
+   "dureeS": 0.95,
+   "picDb": -6,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 16106,
+     "decalageMs": 10,
+     "dureeS": 0.952,
+     "rmsDb": -25.3
+    },
+    "mp3": {
+     "octets": 16277,
+     "decalageMs": 12,
+     "dureeS": 0.95,
+     "rmsDb": -25.2
+    }
+   }
+  },
+  {
+   "id": "cb_ann_couvrir",
+   "titre": "Combat : annonce Se couvrir (deux notes sourdes qui descendent, souffle qui se ferme)",
+   "dureeS": 1,
+   "picDb": -9.1,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 17232,
+     "decalageMs": 10,
+     "dureeS": 1.022,
+     "rmsDb": -25
+    },
+    "mp3": {
+     "octets": 15443,
+     "decalageMs": 12,
+     "dureeS": 0.925,
+     "rmsDb": -24.6
+    }
+   }
+  },
+  {
+   "id": "cb_ann_fuir",
+   "titre": "Combat : annonce Fuir (petites touches qui montent vite)",
+   "dureeS": 0.55,
+   "picDb": -16.9,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 9722,
+     "decalageMs": 10,
+     "dureeS": 0.557,
+     "rmsDb": -29.9
+    },
+    "mp3": {
+     "octets": 10022,
+     "decalageMs": 12,
+     "dureeS": 0.55,
+     "rmsDb": -29.4
+    }
+   }
+  },
+  {
+   "id": "cb_ann_appeler",
+   "titre": "Combat : annonce Appeler (deux cris qui montent, puis leur echo)",
+   "dureeS": 1.5,
+   "picDb": -11.9,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 25542,
+     "decalageMs": 10,
+     "dureeS": 1.509,
+     "rmsDb": -24.1
+    },
+    "mp3": {
+     "octets": 23366,
+     "decalageMs": 12,
+     "dureeS": 1.421,
+     "rmsDb": -23.7
+    }
+   }
+  },
+  {
+   "id": "cb_ann_jouer",
+   "titre": "Combat : annonce Jouer (trois notes qui rebondissent)",
+   "dureeS": 0.6,
+   "picDb": -16.7,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 10473,
+     "decalageMs": 10,
+     "dureeS": 0.604,
+     "rmsDb": -27.1
+    },
+    "mp3": {
+     "octets": 8771,
+     "decalageMs": 12,
+     "dureeS": 0.507,
+     "rmsDb": -26.1
+    }
+   }
+  },
+  {
+   "id": "cb_ann_marquer",
+   "titre": "Combat : annonce Marquer (deux notes voisines qui se frottent et montent, froides)",
+   "dureeS": 1.2,
+   "picDb": -13.2,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 20237,
+     "decalageMs": 10,
+     "dureeS": 1.207,
+     "rmsDb": -25.6
+    },
+    "mp3": {
+     "octets": 18362,
+     "decalageMs": 12,
+     "dureeS": 1.108,
+     "rmsDb": -25
+    }
+   }
+  },
+  {
+   "id": "cb_fige",
+   "titre": "Combat : elle est figee (clic sec, note glacee)",
+   "dureeS": 0.6,
+   "picDb": -8,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 10473,
+     "decalageMs": 10,
+     "dureeS": 0.604,
+     "rmsDb": -31.3
+    },
+    "mp3": {
+     "octets": 10856,
+     "decalageMs": 8,
+     "dureeS": 0.6,
+     "rmsDb": -29.8
+    }
+   }
+  },
+  {
+   "id": "cb_choix",
+   "titre": "Combat : toucher une capacite (tic doux)",
+   "dureeS": 0.2,
+   "picDb": -16.7,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 4089,
+     "decalageMs": 10,
+     "dureeS": 0.209,
+     "rmsDb": -30.2
+    },
+    "mp3": {
+     "octets": 4601,
+     "decalageMs": 12,
+     "dureeS": 0.2,
+     "rmsDb": -29
+    }
+   }
+  },
+  {
+   "id": "cb_tenir",
+   "titre": "Combat : le doigt se pose, le geste commence (note qui monte)",
+   "dureeS": 0.3,
+   "picDb": -16.4,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 5591,
+     "decalageMs": 10,
+     "dureeS": 0.302,
+     "rmsDb": -28.7
+    },
+    "mp3": {
+     "octets": 4184,
+     "decalageMs": 12,
+     "dureeS": 0.22,
+     "rmsDb": -26.9
+    }
+   }
+  },
+  {
+   "id": "cb_frappe",
+   "titre": "Combat : Frappe (large coup de lumiere qui fend l air)",
+   "dureeS": 0.4,
+   "picDb": -9.2,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 7469,
+     "decalageMs": 7,
+     "dureeS": 0.418,
+     "rmsDb": -25.6
+    },
+    "mp3": {
+     "octets": 5852,
+     "decalageMs": 13,
+     "dureeS": 0.324,
+     "rmsDb": -24.6
+    }
+   }
+  },
+  {
+   "id": "cb_franc",
+   "titre": "Combat : Franc (trait net, plus mince et clair)",
+   "dureeS": 0.3,
+   "picDb": -11.9,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 5591,
+     "decalageMs": 9,
+     "dureeS": 0.302,
+     "rmsDb": -28.6
+    },
+    "mp3": {
+     "octets": 4184,
+     "decalageMs": 11,
+     "dureeS": 0.22,
+     "rmsDb": -27.2
+    }
+   }
+  },
+  {
+   "id": "cb_net",
+   "titre": "Combat : coup net (choc plein et cloche claire)",
+   "dureeS": 1,
+   "picDb": -5,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 17232,
+     "decalageMs": 10,
+     "dureeS": 1.022,
+     "rmsDb": -28
+    },
+    "mp3": {
+     "octets": 15443,
+     "decalageMs": 9,
+     "dureeS": 0.925,
+     "rmsDb": -26.9
+    }
+   }
+  },
+  {
+   "id": "cb_hors",
+   "titre": "Combat : coup hors de l arc (souffle mince qui retombe)",
+   "dureeS": 0.35,
+   "picDb": -15,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 6718,
+     "decalageMs": 9,
+     "dureeS": 0.372,
+     "rmsDb": -29.9
+    },
+    "mp3": {
+     "octets": 6686,
+     "decalageMs": 12,
+     "dureeS": 0.35,
+     "rmsDb": -29.8
+    }
+   }
+  },
+  {
+   "id": "cb_talent",
+   "titre": "Combat : Talent (houle qui monte, trois etincelles)",
+   "dureeS": 1.2,
+   "picDb": -10.5,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 20398,
+     "decalageMs": 10,
+     "dureeS": 1.207,
+     "rmsDb": -24.2
+    },
+    "mp3": {
+     "octets": 18362,
+     "decalageMs": 12,
+     "dureeS": 1.108,
+     "rmsDb": -23.8
+    }
+   }
+  },
+  {
+   "id": "cb_garde",
+   "titre": "Combat : Garde (voile de lumiere qui se dresse, deux cloches rondes)",
+   "dureeS": 1.2,
+   "picDb": -7.3,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 20237,
+     "decalageMs": 10,
+     "dureeS": 1.207,
+     "rmsDb": -24.7
+    },
+    "mp3": {
+     "octets": 18362,
+     "decalageMs": 12,
+     "dureeS": 1.108,
+     "rmsDb": -24.4
+    }
+   }
+  },
+  {
+   "id": "cb_releve",
+   "titre": "Combat : Releve (deux souffles qui se croisent, note de bienvenue)",
+   "dureeS": 0.79,
+   "picDb": -10.2,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 13853,
+     "decalageMs": 6,
+     "dureeS": 0.813,
+     "rmsDb": -25
+    },
+    "mp3": {
+     "octets": 12107,
+     "decalageMs": 12,
+     "dureeS": 0.716,
+     "rmsDb": -24.6
+    }
+   }
+  },
+  {
+   "id": "cb_pare",
+   "titre": "Combat : parade (tintement net de la lanterne)",
+   "dureeS": 0.7,
+   "picDb": -6,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 12351,
+     "decalageMs": 10,
+     "dureeS": 0.72,
+     "rmsDb": -31.7
+    },
+    "mp3": {
+     "octets": 10439,
+     "decalageMs": 8,
+     "dureeS": 0.612,
+     "rmsDb": -29.1
+    }
+   }
+  },
+  {
+   "id": "cb_patte",
+   "titre": "Combat : une patte lache (coup sourd, note qui tombe)",
+   "dureeS": 0.6,
+   "picDb": -8.2,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 10473,
+     "decalageMs": 10,
+     "dureeS": 0.604,
+     "rmsDb": -25.2
+    },
+    "mp3": {
+     "octets": 8771,
+     "decalageMs": 8,
+     "dureeS": 0.507,
+     "rmsDb": -24
+    }
+   }
+  },
+  {
+   "id": "cb_tele",
+   "titre": "Combat : la riposte vient, pare ! (deux tics clairs)",
+   "dureeS": 0.3,
+   "picDb": -14.5,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 5591,
+     "decalageMs": 10,
+     "dureeS": 0.302,
+     "rmsDb": -28.2
+    },
+    "mp3": {
+     "octets": 4601,
+     "decalageMs": 12,
+     "dureeS": 0.246,
+     "rmsDb": -26.7
+    }
+   }
+  },
+  {
+   "id": "cb_eteint",
+   "titre": "Combat : la braise s eteint (sifflement, quelques bulles)",
+   "dureeS": 0.9,
+   "picDb": -12.2,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 15355,
+     "decalageMs": 10,
+     "dureeS": 0.906,
+     "rmsDb": -27.2
+    },
+    "mp3": {
+     "octets": 13775,
+     "decalageMs": 12,
+     "dureeS": 0.821,
+     "rmsDb": -26.8
+    }
+   }
+  },
+  {
+   "id": "cb_brulure",
+   "titre": "Combat : la brulure ronge (crepitement bref)",
+   "dureeS": 0.4,
+   "picDb": -10.8,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 7469,
+     "decalageMs": 9,
+     "dureeS": 0.418,
+     "rmsDb": -30.6
+    },
+    "mp3": {
+     "octets": 5852,
+     "decalageMs": 12,
+     "dureeS": 0.324,
+     "rmsDb": -29.6
+    }
+   }
+  },
+  {
+   "id": "cb_part",
+   "titre": "Combat : elle s enfuit (souffle qui file, pas qui s eloignent)",
+   "dureeS": 0.9,
+   "picDb": -9.9,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 15355,
+     "decalageMs": 9,
+     "dureeS": 0.906,
+     "rmsDb": -28.6
+    },
+    "mp3": {
+     "octets": 13775,
+     "decalageMs": 12,
+     "dureeS": 0.821,
+     "rmsDb": -28.3
+    }
+   }
+  },
+  {
+   "id": "cb_appelle",
+   "titre": "Combat : elle appelle du renfort (cri bref, deux pas lourds en reponse)",
+   "dureeS": 1,
+   "picDb": -13.7,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 17232,
+     "decalageMs": 10,
+     "dureeS": 1.022,
+     "rmsDb": -25.4
+    },
+    "mp3": {
+     "octets": 15443,
+     "decalageMs": 12,
+     "dureeS": 0.925,
+     "rmsDb": -24.8
+    }
+   }
+  },
+  {
+   "id": "cb_etat_trempe",
+   "titre": "Etat Trempee : eclaboussure, gouttes",
+   "dureeS": 1,
+   "picDb": -9.4,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 17232,
+     "decalageMs": 10,
+     "dureeS": 1.022,
+     "rmsDb": -29
+    },
+    "mp3": {
+     "octets": 15443,
+     "decalageMs": 11,
+     "dureeS": 0.925,
+     "rmsDb": -28.6
+    }
+   }
+  },
+  {
+   "id": "cb_etat_brule",
+   "titre": "Etat Brulee : la flamme prend (souffle chaud, crepitement)",
+   "dureeS": 1,
+   "picDb": -8,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 17232,
+     "decalageMs": 11,
+     "dureeS": 1.022,
+     "rmsDb": -27.3
+    },
+    "mp3": {
+     "octets": 15443,
+     "decalageMs": 12,
+     "dureeS": 0.925,
+     "rmsDb": -26.9
+    }
+   }
+  },
+  {
+   "id": "cb_etat_ebloui",
+   "titre": "Etat Eblouie : eclat clair (cloches aigues, balayage brillant)",
+   "dureeS": 0.9,
+   "picDb": -10.6,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 15355,
+     "decalageMs": 10,
+     "dureeS": 0.906,
+     "rmsDb": -27.1
+    },
+    "mp3": {
+     "octets": 13775,
+     "decalageMs": 12,
+     "dureeS": 0.821,
+     "rmsDb": -26.6
+    }
+   }
+  },
+  {
+   "id": "cb_etat_enracine",
+   "titre": "Etat Enracinee : racines qui craquent, terre sourde",
+   "dureeS": 1,
+   "picDb": -6,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 16857,
+     "decalageMs": 7,
+     "dureeS": 0.998,
+     "rmsDb": -25.6
+    },
+    "mp3": {
+     "octets": 15443,
+     "decalageMs": 13,
+     "dureeS": 0.925,
+     "rmsDb": -25.4
+    }
+   }
+  },
+  {
+   "id": "cb_etat_apaise",
+   "titre": "Etat Apaisee : deux notes douces qui se posent, souffle lent",
+   "dureeS": 1.6,
+   "picDb": -10.6,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 26831,
+     "decalageMs": 9,
+     "dureeS": 1.602,
+     "rmsDb": -25
+    },
+    "mp3": {
+     "octets": 25034,
+     "decalageMs": 12,
+     "dureeS": 1.526,
+     "rmsDb": -24.7
+    }
+   }
+  },
+  {
+   "id": "cb_etat_marque",
+   "titre": "Etat Marquee : sceau froid (note frottee, goutte de lumiere)",
+   "dureeS": 1.1,
+   "picDb": -10.3,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 18734,
+     "decalageMs": 10,
+     "dureeS": 1.115,
+     "rmsDb": -26.5
+    },
+    "mp3": {
+     "octets": 17111,
+     "decalageMs": 12,
+     "dureeS": 1.03,
+     "rmsDb": -26.1
+    }
+   }
+  },
+  {
+   "id": "cb_etat_paralyse",
+   "titre": "Combinaison Paralysee : lumiere sur l eau, tout se fige (craquement de givre, note cristalline)",
+   "dureeS": 1.17,
+   "picDb": -6,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 19861,
+     "decalageMs": 10,
+     "dureeS": 1.184,
+     "rmsDb": -28.6
+    },
+    "mp3": {
+     "octets": 20030,
+     "decalageMs": 9,
+     "dureeS": 1.165,
+     "rmsDb": -28.1
+    }
+   }
+  },
+  {
+   "id": "cb_etat_flambe",
+   "titre": "Combinaison Flambee : seve et feu, grand souffle de flamme",
+   "dureeS": 1.3,
+   "picDb": -8.1,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 21739,
+     "decalageMs": 10,
+     "dureeS": 1.3,
+     "rmsDb": -24.2
+    },
+    "mp3": {
+     "octets": 20030,
+     "decalageMs": 12,
+     "dureeS": 1.213,
+     "rmsDb": -24.1
+    }
+   }
+  },
+  {
+   "id": "cb_etat_endormi",
+   "titre": "Combinaison Endormie : berceuse (trois notes qui descendent, souffle de sommeil)",
+   "dureeS": 2,
+   "picDb": -11,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 33721,
+     "decalageMs": 10,
+     "dureeS": 2.02,
+     "rmsDb": -24.8
+    },
+    "mp3": {
+     "octets": 31289,
+     "decalageMs": 12,
+     "dureeS": 1.918,
+     "rmsDb": -24.6
+    }
+   }
+  },
+  {
+   "id": "cb_coeur",
+   "titre": "Accorder : battement de coeur net (deux coups : lub-dub)",
+   "dureeS": 0.4,
+   "picDb": -7.4,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 7469,
+     "decalageMs": 10,
+     "dureeS": 0.418,
+     "rmsDb": -23.7
+    },
+    "mp3": {
+     "octets": 5852,
+     "decalageMs": 8,
+     "dureeS": 0.324,
+     "rmsDb": -21.8
+    }
+   }
+  },
+  {
+   "id": "cb_note_1",
+   "titre": "Accorder : noeud reussi 1 (do)",
+   "dureeS": 1,
+   "picDb": -10.1,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 17232,
+     "decalageMs": 10,
+     "dureeS": 1.022,
+     "rmsDb": -26
+    },
+    "mp3": {
+     "octets": 15443,
+     "decalageMs": 12,
+     "dureeS": 0.925,
+     "rmsDb": -25.3
+    }
+   }
+  },
+  {
+   "id": "cb_note_2",
+   "titre": "Accorder : noeud reussi 2 (re)",
+   "dureeS": 1,
+   "picDb": -9.9,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 17232,
+     "decalageMs": 10,
+     "dureeS": 1.022,
+     "rmsDb": -26
+    },
+    "mp3": {
+     "octets": 15443,
+     "decalageMs": 12,
+     "dureeS": 0.925,
+     "rmsDb": -25.3
+    }
+   }
+  },
+  {
+   "id": "cb_note_3",
+   "titre": "Accorder : noeud reussi 3 (mi)",
+   "dureeS": 1,
+   "picDb": -9.8,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 17232,
+     "decalageMs": 10,
+     "dureeS": 1.022,
+     "rmsDb": -26
+    },
+    "mp3": {
+     "octets": 15443,
+     "decalageMs": 12,
+     "dureeS": 0.925,
+     "rmsDb": -25.2
+    }
+   }
+  },
+  {
+   "id": "cb_note_4",
+   "titre": "Accorder : noeud reussi 4 (sol)",
+   "dureeS": 1,
+   "picDb": -10.2,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 17232,
+     "decalageMs": 10,
+     "dureeS": 1.022,
+     "rmsDb": -26
+    },
+    "mp3": {
+     "octets": 15443,
+     "decalageMs": 12,
+     "dureeS": 0.925,
+     "rmsDb": -25.2
+    }
+   }
+  },
+  {
+   "id": "cb_note_5",
+   "titre": "Accorder : noeud reussi 5 (la)",
+   "dureeS": 1,
+   "picDb": -10.1,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 17232,
+     "decalageMs": 10,
+     "dureeS": 1.022,
+     "rmsDb": -26
+    },
+    "mp3": {
+     "octets": 15443,
+     "decalageMs": 12,
+     "dureeS": 0.925,
+     "rmsDb": -25.2
+    }
+   }
+  },
+  {
+   "id": "cb_note_6",
+   "titre": "Accorder : noeud reussi 6 (do aigu)",
+   "dureeS": 1,
+   "picDb": -10.4,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 17232,
+     "decalageMs": 10,
+     "dureeS": 1.022,
+     "rmsDb": -25.9
+    },
+    "mp3": {
+     "octets": 15443,
+     "decalageMs": 12,
+     "dureeS": 0.925,
+     "rmsDb": -25.2
+    }
+   }
+  },
+  {
+   "id": "cb_acc_rate",
+   "titre": "Accorder : rate (note ronde qui s affaisse, tres doux)",
+   "dureeS": 0.5,
+   "picDb": -15.5,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 8971,
+     "decalageMs": 10,
+     "dureeS": 0.511,
+     "rmsDb": -29.3
+    },
+    "mp3": {
+     "octets": 7520,
+     "decalageMs": 12,
+     "dureeS": 0.429,
+     "rmsDb": -28.1
+    }
+   }
+  },
+  {
+   "id": "cb_acc_debut",
+   "titre": "Accorder : on ecoute (souffle retenu, note tenue)",
+   "dureeS": 0.81,
+   "picDb": -11.7,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 14228,
+     "decalageMs": 0,
+     "dureeS": 0.836,
+     "rmsDb": -27.8
+    },
+    "mp3": {
+     "octets": 14192,
+     "decalageMs": 21,
+     "dureeS": 0.814,
+     "rmsDb": -27.9
+    }
+   }
+  },
+  {
+   "id": "cb_acc_echec",
+   "titre": "Accorder : le lien se perd (deux notes lentes qui descendent)",
+   "dureeS": 1.6,
+   "picDb": -10.9,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 26821,
+     "decalageMs": 10,
+     "dureeS": 1.602,
+     "rmsDb": -25.8
+    },
+    "mp3": {
+     "octets": 25034,
+     "decalageMs": 12,
+     "dureeS": 1.526,
+     "rmsDb": -25.4
+    }
+   }
+  },
+  {
+   "id": "cb_acc_fin",
+   "titre": "Accorder : l accord final (quatre cloches qui s empilent, longue resonance)",
+   "dureeS": 2.8,
+   "picDb": -7,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 46147,
+     "decalageMs": 9,
+     "dureeS": 2.81,
+     "rmsDb": -22.9
+    },
+    "mp3": {
+     "octets": 44216,
+     "decalageMs": 12,
+     "dureeS": 2.728,
+     "rmsDb": -22.8
+    }
+   }
+  },
+  {
+   "id": "cb_offre_ok",
+   "titre": "Accorder : l offrande plait (trois etincelles qui montent)",
+   "dureeS": 0.9,
+   "picDb": -11.4,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 15355,
+     "decalageMs": 10,
+     "dureeS": 0.906,
+     "rmsDb": -25.9
+    },
+    "mp3": {
+     "octets": 13775,
+     "decalageMs": 12,
+     "dureeS": 0.821,
+     "rmsDb": -25.4
+    }
+   }
+  },
+  {
+   "id": "cb_offre_non",
+   "titre": "Accorder : l offrande est refusee (note sourde, rien de dur)",
+   "dureeS": 0.5,
+   "picDb": -15.6,
+   "origine": "synthese",
+   "formats": {
+    "m4a": {
+     "octets": 8971,
+     "decalageMs": 10,
+     "dureeS": 0.511,
+     "rmsDb": -30.3
+    },
+    "mp3": {
+     "octets": 7520,
+     "decalageMs": 12,
+     "dureeS": 0.429,
+     "rmsDb": -29
+    }
+   }
   }
  ]
 }
