@@ -6,7 +6,20 @@
 <title>Lumis — Bordemur</title>
 <meta name="theme-color" content="#03050b">
 <style>html,body{touch-action:none;overscroll-behavior:none;background:#03050b;height:100%;margin:0;overflow:hidden}</style>
-  <script type="module" crossorigin src="/lumis/preprod/assets/bordemur-BdgGpMBb.js"></script>
+<script>
+// Reprise : un ami qui revient retrouve la dernière étape commencée (la nuit de la forêt ou du marais), jamais Bordemur depuis le début.
+// ?recommencer=1 efface tout et repart de zéro. (Même règle que src/monde/journal.ts, adresseReprise.)
+(function () { try {
+  var q = new URLSearchParams(location.search), L = localStorage;
+  if (q.get('recommencer') === '1') { ['lumis.demo.etape', 'lumis.demo.journal', 'lumis.demo.v1', 'lumis.nuit.progres', 'lumis.nuit.encours', 'lumis.tuto.notes'].forEach(function (k) { L.removeItem(k); }); history.replaceState(null, '', location.pathname); return; }
+  if (q.get('sansnuit')) return;
+  var e = JSON.parse(L.getItem('lumis.demo.etape') || 'null'); if (!e || e.v !== 1) return;
+  var p = ''; try { p = String(JSON.parse(L.getItem('lumis.nuit.progres') || '{}').prenom || '').slice(0, 12); } catch (x) {}
+  var d = e.page === 'foret' ? 'nuit.html?allume=1' : e.page === 'marais' ? 'marais.html?demo=1' + (e.nuit === 'B' ? '&reprise=B' : '') + (p ? '&prenom=' + encodeURIComponent(p) : '') : null;
+  if (d) location.replace(d);
+} catch (x) { /* sans stockage : on joue depuis le début */ } })();
+</script>
+  <script type="module" crossorigin src="/lumis/preprod/assets/bordemur-C5GaozRa.js"></script>
   <link rel="modulepreload" crossorigin href="/lumis/preprod/assets/modulepreload-polyfill-P2Xu9kJm.js">
   <link rel="modulepreload" crossorigin href="/lumis/preprod/assets/GLTFLoader-B0-56LqV.js">
   <link rel="modulepreload" crossorigin href="/lumis/preprod/assets/fx-CHsNWiCM.js">
@@ -15,8 +28,9 @@
   <link rel="modulepreload" crossorigin href="/lumis/preprod/assets/ui-C8fVDsVA.js">
   <link rel="modulepreload" crossorigin href="/lumis/preprod/assets/audio-B3tUwCnI.js">
   <link rel="modulepreload" crossorigin href="/lumis/preprod/assets/commande-DPN7_yuk.js">
-  <link rel="modulepreload" crossorigin href="/lumis/preprod/assets/regles-Bmsbvgzr.js">
-  <link rel="modulepreload" crossorigin href="/lumis/preprod/assets/progres-BWcXFTsY.js">
+  <link rel="modulepreload" crossorigin href="/lumis/preprod/assets/regles-COtKdoH3.js">
+  <link rel="modulepreload" crossorigin href="/lumis/preprod/assets/progres-Bkq-jh7M.js">
+  <link rel="modulepreload" crossorigin href="/lumis/preprod/assets/journal-Beff6Uh2.js">
   <link rel="modulepreload" crossorigin href="/lumis/preprod/assets/garde-mo-bOnti.js">
   <link rel="modulepreload" crossorigin href="/lumis/preprod/assets/bati-ZkgEIea7.js">
   <link rel="stylesheet" crossorigin href="/lumis/preprod/assets/bordemur-iqOAdOZY.css">
