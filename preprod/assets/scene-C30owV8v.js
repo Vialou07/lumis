@@ -1,0 +1,1 @@
+export{t as jouerCombat}from"./scene-BM_w0MRB.js";
