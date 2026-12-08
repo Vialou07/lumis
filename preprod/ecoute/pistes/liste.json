@@ -3525,6 +3525,28 @@
      "rmsDb": -24.4
     }
    }
+  },
+  {
+   "id": "ambiance_ville",
+   "titre": "Ambiance de Bordemur en boucle (vent sur le mur, voix lointaines, pas sur les paves) : 36 s",
+   "dureeS": 36,
+   "picDb": -6.4,
+   "origine": "synthese",
+   "boucle": true,
+   "formats": {
+    "m4a": {
+     "octets": 583490,
+     "decalageMs": 10,
+     "dureeS": 36.014,
+     "rmsDb": -23
+    },
+    "mp3": {
+     "octets": 574223,
+     "decalageMs": 12,
+     "dureeS": 35.929,
+     "rmsDb": -23.1
+    }
+   }
   }
  ]
 }
