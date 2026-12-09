@@ -1,1 +1,0 @@
-import"./modulepreload-polyfill-P2Xu9kJm.js";import{n as e}from"./scene-BM_w0MRB.js";var t=e=>document.querySelector(e);e({cadre:t(`#cadre`),ui:t(`#ui`),canvas:t(`#gl`),essai:!0});
