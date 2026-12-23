@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Lumis · Quel combat préfères-tu ?</title>
+<meta name="claude:search" content="Lumis : des petits combats de créatures à jouer au doigt sur téléphone, une minute chacun, pour choisir la direction du jeu. Cases et tours dans le désert, duel dans la neige, équipe automatique dans une forêt la nuit, boss en temps réel sur un volcan, fronde au fond de la mer. Une page de choix en images, puis un avis à donner sur le combat et le dessin préférés.">
+<link rel="artifact-thumbnail" href="thumb.jpg">
+<meta name="robots" content="noindex,nofollow"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Lumis"><link rel="apple-touch-icon" href="icone.png"><link rel="icon" href="icone.png"><link rel="manifest" href="app.webmanifest"><meta property="og:title" content="Lumis : quel combat préfères-tu ?"><meta property="og:description" content="Une minute par combat, puis ton avis."><meta property="og:image" content="https://vialou07.github.io/lumis/essais/thumb.jpg">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&display=swap">
+<style>
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html{height:100%;background:#14121f;color-scheme:dark;-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100%;color:#fff;font:600 18px/1.25 "Barlow Condensed","Arial Narrow",Arial,sans-serif}
+header{padding:14px 16px 12px;display:grid;grid-template-columns:1fr auto;gap:4px 14px;align-items:center}
+h1,h2{margin:0;font-size:32px;font-weight:800;line-height:1}
+p{margin:0;color:#cfcbe2}header p{grid-column:1/-1}
+button{font:inherit;color:#fff;cursor:pointer;touch-action:manipulation}
+button:focus-visible,a:focus-visible,textarea:focus-visible{outline:4px solid #fff;outline-offset:-4px}
+#plein{min-height:44px;padding:0 16px;border:2px solid #fff6;border-radius:24px;background:none}
+main{display:grid;gap:3px;grid-auto-rows:112px}
+main a{background:var(--c);position:relative;overflow:hidden;color:#fff;text-decoration:none;display:flex;touch-action:manipulation}
+main img{position:absolute;right:0;top:0;width:66%;height:100%;object-fit:cover}
+main a::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--c) 34%,transparent 66%)}
+main a:active img{transform:scale(1.03)}
+.t{position:relative;z-index:1;align-self:center;max-width:270px;padding:8px 14px;display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center;text-shadow:0 1px 6px #000a}
+.t b{grid-row:1/3;font-size:60px;line-height:.8;font-weight:800}
+.t strong{font-size:26px;line-height:1;font-weight:800}
+.t span{font-size:17px;color:#f1eeff}
+.vu::before{content:"Joué";position:absolute;z-index:2;right:10px;top:10px;background:#fff;color:#14121f;border-radius:20px;padding:3px 11px;font-size:15px}
+#avis{padding:30px 16px 40px;max-width:640px;margin:auto;display:grid;gap:14px}
+#votes{display:grid;gap:3px}
+#votes div{display:grid;grid-template-columns:1fr auto auto;gap:6px;align-items:center;background:#221f33;padding:6px 6px 6px 12px}
+#votes span{line-height:1.05}
+#votes button{min-width:92px;height:46px;border:2px solid #fff3;border-radius:8px;background:none}
+#votes button[aria-pressed=true]{background:#ffd23f;border-color:#ffd23f;color:#14121f}
+textarea{width:100%;min-height:76px;padding:12px;border:2px solid #fff3;border-radius:8px;background:#221f33;color:#fff;font:inherit;resize:vertical}
+#envoie{min-height:56px;border:0;border-radius:8px;background:#ffd23f;color:#14121f;font-size:22px;font-weight:800}
+@media(orientation:landscape){main{grid-template-columns:repeat(5,1fr);grid-auto-rows:minmax(256px,calc(100vh - 96px))}main img{width:100%;height:72%}main a::after{background:linear-gradient(0deg,var(--c) 28%,transparent 54%)}.t{align-self:flex-end;padding:12px;grid-template-columns:1fr;row-gap:3px}.t b{grid-row:auto}.t strong{font-size:23px}}
+@media(orientation:landscape) and (min-height:700px){main{grid-auto-rows:380px}}
+#jeu{position:fixed;inset:0;background:#14121f;display:none;z-index:5}
+#jeu.la{display:block}
+#jeu iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+#charge{position:absolute;inset:0;display:grid;place-items:center;font-size:24px}
+#retour{position:absolute;left:8px;top:8px;width:48px;height:48px;border:2px solid #fff8;border-radius:50%;background:#14121fcc;padding:0;display:grid;place-items:center;z-index:2}
+#retour svg{width:24px;height:24px}
+</style></head><body data-site="1">
+<header><h1>Quel combat préfères-tu ?</h1><button id="plein" hidden>Plein écran</button><p>Un jeu de créatures se prépare. Joue une minute à chacun, puis donne ton avis en bas.</p><p id="iphone" hidden>Sur iPhone, pour jouer en plein écran : Partager, puis « Sur l’écran d’accueil ».</p></header>
+<main></main>
+<section id="avis"><h2>Ton avis</h2><p>Touche les combats et les dessins que tu as aimés. Tu peux en choisir plusieurs.</p><div id="votes"></div><textarea id="mot" aria-label="Un mot en plus" placeholder="Un mot en plus ? Ce qui t’a plu, ce qui t’a énervé…" maxlength="600"></textarea><button id="envoie">Envoyer mon avis</button><p id="dit" role="status"></p></section>
+<div id="jeu"><div id="charge">Ça arrive…</div><button id="retour" aria-label="Revenir au choix"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M14 5l-7 7 7 7"/></svg></button></div>
+<script>
+{
+const E=[
+ {f:'1-tactique',k:'#8a3f1c',n:'Cases et pièges',g:'À la Dofus, dans le désert',s:'landscape',p:'35% 60%',c:'18% 50%'},
+ {f:'2-duel',k:'#4a3d80',n:'Face à face',g:'À la Pokémon, dans la neige',s:'landscape',p:'50% 75%',c:'72% 50%'},
+ {f:'3-equipe',k:'#0f4440',n:'Ton équipe se bat seule',g:'À la AFK Arena, en forêt',s:'portrait',p:'50% 22%',c:'38% 50%'},
+ {f:'4-action',k:'#64200f',n:'Esquive et frappe',g:'En temps réel, sur un volcan',s:'landscape',p:'50% 45%',c:'82% 50%'},
+ {f:'5-fronde',k:'#123c6b',n:'Tire et lâche',g:'Une fronde, au fond de la mer',s:'portrait',p:'50% 88%',c:'50% 50%'}];
+const $=q=>document.querySelector(q),jeu=$('#jeu'),D=document.documentElement,couche=matchMedia('(orientation:landscape)');
+const lit=(c,d)=>{try{return JSON.parse(localStorage.getItem(c))||d}catch{return d}},ecrit=(c,v)=>{try{localStorage.setItem(c,JSON.stringify(v))}catch{}};
+let vus=lit('lumis-vus',[]),avis=lit('lumis-avis',{combat:[],dessin:[],mot:''}),cadre=null;
+const demande=D.requestFullscreen||D.webkitRequestFullscreen,estPlein=()=>document.fullscreenElement||document.webkitFullscreenElement;
+const plein=sens=>{try{const r=estPlein()?Promise.resolve():demande?.call(D,{navigationUI:'hide'});r?.then?.(()=>sens&&screen.orientation?.lock?.(sens)?.catch?.(()=>{}))?.catch?.(()=>{})}catch{}};
+$('#plein').hidden=!demande;$('#plein').addEventListener('click',()=>estPlein()?(document.exitFullscreen||document.webkitExitFullscreen)?.call(document):plein());
+for(const n of['fullscreenchange','webkitfullscreenchange'])document.addEventListener(n,()=>{$('#plein').textContent=estPlein()?'Quitter le plein écran':'Plein écran'});
+$('#iphone').hidden=!(document.body.dataset.site&&/iPhone/.test(navigator.userAgent)&&!navigator.standalone);
+const liste=()=>{$('main').innerHTML=E.map((e,i)=>`<a href="#combat-${i+1}" class="${vus.includes(e.f)?'vu':''}" style="--c:${e.k}"><img src="${e.f}.jpg" alt="" style="object-position:${couche.matches?e.c:e.p}"><div class="t"><b>${i+1}</b><strong>${e.n}</strong><span>${e.g}, téléphone ${e.s==='portrait'?'debout':'couché'}</span></div></a>`).join('')};
+liste();couche.addEventListener('change',liste);
+$('main').addEventListener('click',ev=>{const a=ev.target.closest('a');if(a&&navigator.maxTouchPoints&&Math.min(screen.width,screen.height)<900)plein(E[a.hash.slice(8)-1].s)});
+const votes=()=>{$('#votes').innerHTML=E.map((e,i)=>`<div><span>${i+1}. ${e.n}</span>${['combat','dessin'].map(q=>`<button data-q="${q}" data-f="${e.f}" aria-pressed="${avis[q].includes(e.f)}">${q==='combat'?'Combat':'Dessin'}</button>`).join('')}</div>`).join('')};
+votes();$('#mot').value=avis.mot;
+$('#votes').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;const l=avis[b.dataset.q],i=l.indexOf(b.dataset.f);i<0?l.push(b.dataset.f):l.splice(i,1);b.setAttribute('aria-pressed',i<0);ecrit('lumis-avis',avis);$('#dit').textContent=''});
+$('#mot').addEventListener('input',ev=>{avis.mot=ev.target.value;ecrit('lumis-avis',avis)});
+$('#envoie').addEventListener('click',async()=>{const l=q=>E.map((e,i)=>avis[q].includes(e.f)?`${i+1} (${e.n})`:'').filter(Boolean).join(', ')||'aucun';
+ if(!avis.combat.length&&!avis.dessin.length&&!avis.mot.trim()){$('#dit').textContent='Choisis d’abord au moins un combat ou un dessin.';return}
+ const t=`Mon avis sur Lumis\nCombats préférés : ${l('combat')}\nDessins préférés : ${l('dessin')}${avis.mot.trim()?'\n'+avis.mot.trim():''}`;
+ if(navigator.share&&navigator.maxTouchPoints)try{await navigator.share({text:t});$('#dit').textContent='Merci !';return}catch(e){if(e.name==='AbortError')return}
+ try{await navigator.clipboard.writeText(t);$('#dit').textContent='Copié. Colle-le dans un message à la personne qui t’a envoyé ce lien.'}catch{$('#dit').textContent=t}});
+const va=()=>{const i=+(location.hash.match(/^#combat-(\d+)$/)||[])[1]-1,e=E[i];cadre?.remove();cadre=null;
+  if(!e){jeu.classList.remove('la');try{screen.orientation?.unlock?.()}catch{}liste();return}
+  if(!vus.includes(e.f)){vus.push(e.f);ecrit('lumis-vus',vus)}
+  cadre=document.createElement('iframe');cadre.title=e.n;cadre.allow="autoplay; fullscreen 'none'";cadre.src=e.f+'.html';cadre.addEventListener('load',ev=>ev.target.focus());$('#charge').after(cadre);jeu.classList.add('la')};
+addEventListener('hashchange',va);$('#retour').addEventListener('click',()=>{location.hash='choix'});va();
+}
+</script></body></html>
